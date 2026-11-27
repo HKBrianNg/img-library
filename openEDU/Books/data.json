@@ -1,0 +1,20 @@
+{
+  "title": "书籍",
+  "titleEn": "Books",
+  "description": "图书馆",
+  "descriptionEn": "Library",
+  "books": [
+        {
+        "name": "幼稚园中文课程1",
+        "en": "Kindergarten Chinese Lesson 1",
+        "icon": "",
+        "contentLink": "幼稚园中文课程1.json"
+        },
+         {
+        "name": "幼稚园中文课程2",
+        "en": "Kindergarten Chinese Lesson 2",
+        "icon": "",
+        "contentLink": "幼稚园中文课程2.json"
+        }
+    ]
+}
