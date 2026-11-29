@@ -1,12 +1,97 @@
-[
-  {
-    "title": {
-      "zh": "",
-      "en": ""
-    },
-    "content": {
-      "zh": "",
-      "en": ""
-    }
-  }
-]
+{
+    "title": "目錄",
+    "titleEn": "Topics",
+    "description": "\n第一課 我愛幼稚園\n第二課 我是誰\n第三課 親親一家人\n第四課 親親好朋友\n第五課 衣服王國\n第六課 歡樂的節日",
+    "descriptionEn":"",
+    "imageLink":"1.jpeg",
+    "chapters": [
+      {
+        "title": {
+          "zh":"第一課 - 我愛幼稚園",
+          "en":"Lesson 1 - I love Kindergarten"
+        },
+        "imageLink": "3.jpeg, 2.jpeg, 4.jpeg, 5.jpeg",
+        "description":"老師，小朋友\n明明，文文，健健， 英英，圆圆，康康，同學\n書包，杯子，毛巾 ",
+        "descriptionEn":"",
+        "content": [
+          {
+            "title": {
+              "zh": "打招呼",
+              "en": "Greeting"
+            },
+            "content": {
+              "zh": "老師早上好!,老師下午好！\n小朋友早上好！小朋友下午好！\n老师再見！\n小朋友再見",
+              "en": "",
+              "imageLink": "6.jpeg"
+            }
+          },
+          {
+            "title": {
+              "zh": "上學校",
+              "en": "Going to School"
+            },
+            "content": {
+              "zh": "小書包，背背好，開開心心上學校。",
+              "en": "Back the little schoolbag, do it well, and go to school with joy.",
+              "imageLink": "7.jpeg"
+            }
+          },
+          {
+            "title": {
+              "zh": "我上幼稚園",
+              "en": "I Go to Kindergarten"
+            },
+            "content": {
+              "zh": "爸爸媽媽去上班，我上幼稚園。笑一笑，揮揮手，說聲老師早！",
+              "en": "Mommy and Daddy go to work, and I go to kindergarten. Smile a smile, wave a wave, and say 'Good morning, teacher!'",
+              "imageLink": "8.jpeg"
+            }
+          }
+        ]
+      },
+        {
+        "title": {
+          "zh":"第二課 - 我是誰",
+          "en":"Lesson 2 - Who am I"
+        },
+        "imageLink": "9.jpeg, 10.jpeg, 11.jpeg, 12.jpeg",
+        "description":"男孩子，女孩子",
+        "descriptionEn":"Boy, Girl",
+        "content": [
+          {
+            "title": {
+              "zh": "我會做",
+              "en": ""
+            },
+            "content": {
+              "zh": "眼睛眼睛眨眨眨,\n鼻子鼻子唔唔唔,\n耳朵耳朵聽聽聽,\n嘴巴嘴巴叭叭叭,",
+              "en": "",
+              "imageLink": "13.jpeg"
+            }
+          },
+          {
+            "title": {
+              "zh": "好孩子",
+              "en": ""
+            },
+            "content": {
+              "zh": "我是男孩子,我是女孩子.\n 我們都是好孩子。\n我是男孩子,我是女孩子.\n 我們都是好孩子。",
+              "en": "",
+              "imageLink": "14.jpeg"
+            }
+          },
+          {
+            "title": {
+              "zh": "",
+              "en": ""
+            },
+            "content": {
+              "zh": "",
+              "en": "",
+              "imageLink": ""
+            }
+          }
+        ]
+      }
+    ]
+}
