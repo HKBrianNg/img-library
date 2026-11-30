@@ -1,0 +1,9 @@
+{
+  "title": "体育短片 (WeChat)",
+  "titleEn": "Sports Shorts (WeChat)",
+  "description": "微信视频号短片；视频号不支持站内内嵌，点击后在微信或浏览器中观看。",
+  "descriptionEn": "WeChat Channels clips; WeChat does not allow inline embedding, so tapping opens them in your browser or WeChat.",
+  "chapters": [
+    { "name": "高尔夫球", "en": "Golf", "contentLink": "Golf/GolfWeChat.json" }
+  ]
+}

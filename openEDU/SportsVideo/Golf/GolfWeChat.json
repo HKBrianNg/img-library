@@ -1,0 +1,41 @@
+{
+  "title": "体育短片 (WeChat)",
+  "titleEn": "Sports Shorts (WeChat)",
+  "description": "微信视频号短片；视频号不支持站内内嵌，点击后用系统浏览器或微信打开观看。",
+  "descriptionEn": "Clips from WeChat Channels; WeChat does not allow inline embedding, so tapping opens them in your browser or WeChat.",
+  "items": [
+    {
+      "id": 1,
+      "englishName": "How to Hit with a Hybrid Club",
+      "chineseName": "小鸡腿怎么打",
+      "channel": "秋婵教练",
+      "platform": "WeChat",
+      "durationPerEpisode": "",
+      "url": "https://weixin.qq.com/sph/AbpsYM7XIC",
+      "description": "高尔夫教学短片：小鸡腿（混合杆）的握杆、站姿与下杆动作讲解。",
+      "descriptionEn": "Golf lesson: grip, posture and downswing for a hybrid club."
+    },
+    {
+      "id": 2,
+      "englishName": "The Correct Downswing",
+      "chineseName": "正确的下杆",
+      "channel": "秋婵教练",
+      "platform": "WeChat",
+      "durationPerEpisode": "",
+      "url": "https://weixin.qq.com/sph/AqW9511FXc",
+      "description": "高尔夫下杆教学：用右肘启动、下沉杆头，避免外下杆。",
+      "descriptionEn": "Golf downswing lesson: start with the right elbow and drop the clubhead to avoid an outside downswing."
+    },
+    {
+      "id": 3,
+      "englishName": "Why the Ball Goes High but Not Far",
+      "chineseName": "8字头女学员击球见高不见远",
+      "channel": "秋婵教练",
+      "platform": "WeChat",
+      "durationPerEpisode": "",
+      "url": "https://weixin.qq.com/sph/AJrYGtu8O2",
+      "description": "击球见高不见远：避免身体上仰，保持下压并完成 U 形送杆。",
+      "descriptionEn": "Why the ball goes high but not far: stay down through the ball and complete the U-shaped release."
+    }
+  ]
+}
