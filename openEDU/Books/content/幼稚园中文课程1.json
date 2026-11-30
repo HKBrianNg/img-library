@@ -3,7 +3,7 @@
     "titleEn": "Topics",
     "description": "\n第一課 我愛幼稚園\n第二課 我是誰\n第三課 親親一家人\n第四課 親親好朋友\n第五課 衣服王國\n第六課 歡樂的節日",
     "descriptionEn":"",
-    "imageLink":"1.jpeg",
+    "imageLink":"0.jpeg, 1.jpeg",
     "chapters": [
       {
         "title": {
@@ -11,7 +11,7 @@
           "en":"Lesson 1 - I love Kindergarten"
         },
         "imageLink": "3.jpeg, 2.jpeg, 4.jpeg, 5.jpeg",
-        "description":"老師，小朋友\n明明，文文，健健， 英英，圆圆，康康，同學\n書包，杯子，毛巾 ",
+        "description":"\n老師，小朋友\n明明，文文，健健， 英英，圆圆，康康，同學\n書包，杯子，毛巾 ",
         "descriptionEn":"",
         "content": [
           {
@@ -20,7 +20,7 @@
               "en": "Greeting"
             },
             "content": {
-              "zh": "老師早上好!,老師下午好！\n小朋友早上好！小朋友下午好！\n老师再見！\n小朋友再見",
+              "zh": "\n老師早上好! 老師下午好！\n小朋友早上好！小朋友下午好！\n老师再見！\n小朋友再見",
               "en": "",
               "imageLink": "6.jpeg"
             }
@@ -42,14 +42,14 @@
               "en": "I Go to Kindergarten"
             },
             "content": {
-              "zh": "爸爸媽媽去上班，我上幼稚園。笑一笑，揮揮手，說聲老師早！",
+              "zh": "\n爸爸媽媽去上班，\n我上幼稚園。\n笑一笑，揮揮手，\n說聲老師好！",
               "en": "Mommy and Daddy go to work, and I go to kindergarten. Smile a smile, wave a wave, and say 'Good morning, teacher!'",
               "imageLink": "8.jpeg"
             }
           }
         ]
       },
-        {
+      {
         "title": {
           "zh":"第二課 - 我是誰",
           "en":"Lesson 2 - Who am I"
@@ -64,7 +64,7 @@
               "en": ""
             },
             "content": {
-              "zh": "眼睛眼睛眨眨眨,\n鼻子鼻子唔唔唔,\n耳朵耳朵聽聽聽,\n嘴巴嘴巴叭叭叭,",
+              "zh": "\n眼睛眼睛眨眨眨,\n鼻子鼻子唔唔唔,\n耳朵耳朵聽聽聽,\n嘴巴嘴巴叭叭叭,",
               "en": "",
               "imageLink": "13.jpeg"
             }
@@ -75,20 +75,130 @@
               "en": ""
             },
             "content": {
-              "zh": "我是男孩子,我是女孩子.\n 我們都是好孩子。\n我是男孩子,我是女孩子.\n 我們都是好孩子。",
+              "zh": "\n我是男孩子,我是女孩子.\n 我們都是好孩子。\n我是男孩子,我是女孩子.\n 我們都是好孩子。",
               "en": "",
               "imageLink": "14.jpeg"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh":"第三課 - 親親一家人",
+          "en":"Lesson 3 - Love your famliy"
+        },
+        "imageLink": "15.jpeg, 16.jpeg, 17.jpeg, 18.jpeg",
+        "description":"爸爸，我，媽媽\n我爱爸爸！我爱媽媽!\n爸爸,我，我有，媽媽，姐姐，哥哥。",
+        "descriptionEn":"Father, I, Mother",
+        "content": [
+          {
+            "title": {
+              "zh": "我爱我的家",
+              "en": ""
+            },
+            "content": {
+              "zh": "\n我有一個家，\n有爸爸，有媽媽。\n爸媽都爱我。\n我爱我的家。",
+              "en": "",
+              "imageLink": "19.jpeg"
             }
           },
           {
             "title": {
-              "zh": "",
+              "zh": "不要媽媽抱",
               "en": ""
             },
             "content": {
-              "zh": "",
+              "zh": "\n小鳥自己飛，\n小猫自己跑，\n我们都是好孩子，\n不要媽媽抱，\n不要媽媽抱。",
               "en": "",
-              "imageLink": ""
+              "imageLink": "20.jpeg"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh":"第四課 - 親親好朋友",
+          "en":"Lesson 4 - "
+        },
+        "imageLink": "21.jpeg, 22.jpeg, 23.jpeg, 24.jpeg",
+        "description":"朋友， 拍手，拉手\n謝老師！，謝謝小朋友！,\n我有()個好朋友。",
+        "descriptionEn":"",
+        "content": [
+          {
+            "title": {
+              "zh": "找朋友",
+              "en": ""
+            },
+            "content": {
+              "zh": "\n拍拍手，走走走，\n拍拍手，走走走，\n拉拉手，找朋友，\n找到一個好朋友。",
+              "en": "",
+              "imageLink": "25.jpeg"
+            }
+          },
+          {
+            "title": {
+              "zh": "手拉手",
+              "en": ""
+            },
+            "content": {
+              "zh": "\n你伸手，我伸手，\n小朋友們手拉手，\n你點頭，我點頭，\n我們都是好朋友。",
+              "en": "",
+              "imageLink": "26.jpeg"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh":"第五課 - 衣服王國",
+          "en":"Lesson 5 - "
+        },
+        "imageLink": "27.jpeg, 28.jpeg, 29.jpeg, 30.jpeg",
+        "description":"\n衣服，鞋子，裙子，褲子\n我會穿衣服。\n我會穿鞋子。\n請幫他(她)們穿上事適合的衣服。",
+        "descriptionEn":"",
+        "content": [
+          {
+            "title": {
+              "zh": "真能幹",
+              "en": ""
+            },
+            "content": {
+              "zh": "\n我會穿鞋子，\n我會穿褲子，\n衣服穿好了，\n寶寶真能幹。",
+              "en": "",
+              "imageLink": "31.jpeg"
+            }
+          },
+          {
+            "title": {
+              "zh": "快樂拍手歌",
+              "en": ""
+            },
+            "content": {
+              "zh": "\n如果快樂請你拍拍手，\n如果快樂請你拍拍手，\n如果快樂請你拍拍手,拍拍手，\n我們大家一起来拍拍手。",
+              "en": "",
+              "imageLink": "32.jpeg"
+            }
+          }
+        ]
+      },
+      {
+        "title": {
+          "zh":"第六課 - 歡樂的節日",
+          "en":"Lesson 6 - "
+        },
+        "imageLink": "33.jpeg, 34.jpeg, 35.jpeg, 36.jpeg",
+        "description":"\n聖誕節，聖誕老人，禮物\n新年，糖果，红包\n爸爸，媽媽，聖誕快樂！\n爸爸，媽媽，新年好！\n請將聖誕節的東西涂上綠色，新年的東西涂上綠色。\n聖誕禮物，红包，糖果，聖誕老人。",
+        "descriptionEn":"",
+        "content": [
+          {
+            "title": {
+              "zh": "聖誕節",
+              "en": ""
+            },
+            "content": {
+              "zh": "\n叮叮噹，誰来了？\n聖誕老人送禮物，\n送給我，送給你，聖誕老人笑哈哈。",
+              "en": "",
+              "imageLink": "37.jpeg"
             }
           }
         ]
