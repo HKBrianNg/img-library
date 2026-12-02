@@ -1,0 +1,10 @@
+{
+  "name": "admin",
+  "email": "123@qq.com",
+  "role": "admin",
+  "password": "scrypt$19bf2e6d38fe725b0232b70512c4e1cb$7b5c74de4581dccd6774ea9d5c2842058da5f69ca202582a2a4287f6b2aae3db039f8c621d92189c3707010c12d126d4f3eb3e740f7d0157e25b6168ec669b38",
+  "preference": {
+    "language": "zh-CN",
+    "theme": "light"
+  }
+}
