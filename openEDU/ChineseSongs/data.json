@@ -156,6 +156,13 @@
           "artist": "王力宏",
           "audio": "/audio/爱的就是你.mp3",
           "lyric": "/lyric/爱的就是你.lrc"
+        },
+        {
+          "name": "背对背拥抱",
+          "en": "",
+          "artist": "林俊杰",
+          "audio": "/audio/背对背拥抱.m4a",
+          "lyric": "/lyric/背对背拥抱.lrc"
         }
       ]
     }
