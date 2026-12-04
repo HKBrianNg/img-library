@@ -142,6 +142,13 @@
           "artist": "薛之谦",
           "audio": "/audio/暧昧.mp3",
           "lyric": "/lyric/暧昧.lrc"
+        },
+        {
+          "name": "永远在线",
+          "en": "Always Online",
+          "artist": "林俊杰",
+          "audio": "/audio/Always Online.mp3",
+          "lyric": "/lyric/Always Online.lrc"
         }
       ]
     }
