@@ -11,10 +11,10 @@
         "contentLink": "幼稚园中文课程1.json"
         },
          {
-        "name": "幼稚园中文课程2",
-        "en": "Kindergarten Chinese Lesson 2",
+        "name": "幼稚园歌曲",
+        "en": "Kindergarten Songs",
         "icon": "",
-        "contentLink": "幼稚园中文课程2.json"
+        "contentLink": "幼稚园歌曲.json"
         }
     ]
 }
