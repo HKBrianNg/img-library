@@ -149,6 +149,13 @@
           "artist": "林俊杰",
           "audio": "/audio/Always Online.mp3",
           "lyric": "/lyric/Always Online.lrc"
+        },
+        {
+          "name": "爱的就是你",
+          "en": "You Are the One I Love",
+          "artist": "王力宏",
+          "audio": "/audio/爱的就是你.mp3",
+          "lyric": "/lyric/爱的就是你.lrc"
         }
       ]
     }
