@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "releases": [
+    {
+      "version": "1.0",
+      "date": "2026-12-05",
+      "title": {
+        "zh": "系统初始版",
+        "zhTW": "系統初始版",
+        "en": "Initial Release"
+      },
+      "description": {
+        "zh": "OpenEDU 初始版本，提供首页学习入口、系统介绍、功能列表与更新历史。",
+        "zhTW": "OpenEDU 初始版本，提供首頁學習入口、系統介紹、功能列表與更新歷史。",
+        "en": "Initial OpenEDU release with home learning entries, system introduction, feature list and update history."
+      }
+    }
+  ]
+}
