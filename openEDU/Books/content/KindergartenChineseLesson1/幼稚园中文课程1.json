@@ -1,9 +1,6 @@
 {
     "title": "目錄",
     "titleEn": "Topics",
-    "description": "\n第一課 我愛幼稚園\n第二課 我是誰\n第三課 親親一家人\n第四課 親親好朋友\n第五課 衣服王國\n第六課 歡樂的節日",
-    "descriptionEn": "\nLesson 1 I Love Kindergarten\nLesson 2 Who Am I\nLesson 3 Dear Family\nLesson 4 Dear Good Friends\nLesson 5 Clothes Kingdom\nLesson 6 Happy Festivals",
-    "imageLink": "0.jpeg, 1.jpeg",
     "chapters": [
         {
             "title": {
