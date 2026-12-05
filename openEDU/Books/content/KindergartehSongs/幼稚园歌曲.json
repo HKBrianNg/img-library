@@ -5,11 +5,11 @@
     {
       "title": {
         "zh": "國際英文幼稚園",
-        "en": ""
+        "en": "International English Kindergarten"
       },
       "imageLink": "1.jpeg",
       "description": "\n國際英文幼稚園\n同學多，同拍手，同唱歌，\n嘻嘻哈哈，呵！呵！呵！",
-      "descriptionEn": "",
+      "descriptionEn": "\nInternational English Kindergarten,\nSo many friends, we clap and sing,\nGiggling and laughing, ha! ha! ha!",
       "content": [
         {
           "title": {
@@ -27,11 +27,11 @@
     {
       "title": {
         "zh": "好寳寳",
-        "en": ""
+        "en": "A Good Little Child"
       },
       "imageLink": "2.jpeg",
       "description": "\n我要做個好寶寶，\n天天上學不遲到，\n留心上課我做到。",
-      "descriptionEn": "",
+      "descriptionEn": "\nI want to be a good little child,\nGo to school on time every day,\nAnd pay attention in class, hooray!",
       "content": [
         {
           "title": {
@@ -49,11 +49,11 @@
     {
       "title": {
         "zh": "兩隻小手",
-        "en": ""
+        "en": "Two Little Hands"
       },
       "imageLink": "3.jpeg",
       "description": "\n我兩隻小手拍拍拍，\n兩隻手指點點點，\n兩隻眼睛眨眨眨，\n一個頭兒搖搖搖，\n一張嘴巴叭叭叭，\n一個鼻子(吸氣三次)。",
-      "descriptionEn": "",
+      "descriptionEn": "\nMy two little hands go clap, clap, clap,\nTwo little fingers go tap, tap, tap,\nTwo little eyes go blink, blink, blink,\nOne little head goes shake, shake, shake,\nOne little mouth goes blab, blab, blab,\nOne little nose (sniff, sniff, sniff).",
       "content": [
         {
           "title": {
@@ -93,11 +93,11 @@
     {
       "title": {
         "zh": "好孩子",
-        "en": ""
+        "en": "A Well-Mannered Child"
       },
       "imageLink": "5.jpeg",
       "description": "\n好孩子，有禮貌，\n見到爸媽要問好，\n見到老師説聲好，\n同學友愛都讚好。",
-      "descriptionEn": "",
+      "descriptionEn": "\nGood children have good manners,\nThey greet Mummy and Daddy hello,\nThey say hello to their teachers too,\nAnd friends all love them so.",
       "content": [
         {
           "title": {
@@ -111,15 +111,15 @@
           }
         }
       ]
-    },   
+    },
     {
       "title": {
         "zh": "玩具",
-        "en": ""
+        "en": "Toys"
       },
       "imageLink": "6.jpeg",
       "description": "\n玩具玩具真好玩，\n小朋友們一起玩，\n分享玩具樂趣多，\n大家開心笑呵呵。",
-      "descriptionEn": "",
+      "descriptionEn": "\nToys and toys are so much fun,\nLittle friends all play as one,\nSharing toys brings joy so true,\nEveryone laughs, ha! ha! ha! too.",
       "content": [
         {
           "title": {
@@ -137,11 +137,11 @@
     {
       "title": {
         "zh": "我的家",
-        "en": ""
+        "en": "My Family"
       },
       "imageLink": "7.jpeg",
       "description": "\n我的家，我的家，\n有爸爸，有媽媽，\n弟弟唱歌我畫畫，\n大家快樂笑哈哈。",
-      "descriptionEn": "",
+      "descriptionEn": "\nMy home, my happy home,\nWith Daddy dear and Mummy too,\nBrother sings and I will draw,\nWe all laugh, ha! ha! ha! ho!",
       "content": [
         {
           "title": {
@@ -178,14 +178,14 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "小插座",
-        "en": ""
+        "en": "Little Socket"
       },
       "imageLink": "9.jpeg",
       "description": "\n小插座 , 方腦袋 ,\n洞裏藏着電乖乖。\n小手不要觸碰它 ,\n女全寶寶人人愛。",
-      "descriptionEn": "",
+      "descriptionEn": "\nLittle socket, square little head,\nTidy little power hides inside.\nLittle hands must never touch,\nSafe little ones are loved by all.",
       "content": [
         {
           "title": {
@@ -200,14 +200,14 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "醫生和護士",
-        "en": ""
+        "en": "Doctors and Nurses"
       },
       "imageLink": "10.jpeg",
       "description": "\n護士護士你真好 ,\n照料病人你做到。\n醫生醫生你真好 ,\n醫治病人你做到。",
-      "descriptionEn": "",
+      "descriptionEn": "\nNurse, dear nurse, you are so kind,\nYou take good care of sick people.\nDoctor, dear doctor, you are so kind,\nYou make the sick all well again.",
       "content": [
         {
           "title": {
@@ -222,14 +222,14 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "消防員",
-        "en": ""
+        "en": "Firefighters"
       },
       "imageLink": "11.jpeg",
       "description": "\n消防員 , 謝謝你,\n不怕危險和困難。\n消防員 , 謝謝你 ,\n救火救人真勇敢。",
-      "descriptionEn": "",
+      "descriptionEn": "\nFirefighters, thank you,\nYou fear no danger or hard times.\nFirefighters, thank you,\nSo brave to fight the fire and save lives.",
       "content": [
         {
           "title": {
@@ -244,14 +244,14 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "警察",
-        "en": ""
+        "en": "Policemen"
       },
       "imageLink": "12.jpeg",
       "description": "\n迷路小孩不用怕 ,\n警察幫你找爸媽 ,\n壞人盜賊最怕他 ,\n英勇警察人人誇。",
-      "descriptionEn": "",
+      "descriptionEn": "\nLost little children need not fear,\nThe policeman helps you find Mummy and Daddy.\nBad guys and thieves are scared of him,\nEveryone praises the brave policeman.",
       "content": [
         {
           "title": {
@@ -266,14 +266,14 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "小司機",
-        "en": ""
+        "en": "Little Driver"
       },
       "imageLink": "13.jpeg",
       "description": "\n我是一個小司機 ,\n交通規則我遵守 ,\n綠燈走 , 紅燈停 ,\n道路安全我做到。",
-      "descriptionEn": "",
+      "descriptionEn": "\nI am a little driver,\nI follow all the traffic rules,\nGreen light, go; red light, stop,\nRoad safety is up to me.",
       "content": [
         {
           "title": {
@@ -288,14 +288,14 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "小手套",
-        "en": ""
+        "en": "Little Mittens"
       },
       "imageLink": "14.jpeg",
       "description": "\n小手套 , 真暖和 ,\n左一隻 , 右一隻, \n戴在手上真漂亮。",
-      "descriptionEn": "",
+      "descriptionEn": "\nLittle mittens, nice and warm,\nOne for the left, one for the right,\nLovely on my little hands.",
       "content": [
         {
           "title": {
@@ -310,14 +310,14 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "聖誕老人",
-        "en": ""
+        "en": "Santa Claus"
       },
       "imageLink": "15.jpeg",
       "description": "\n綠綠的聖誕樹 ,\n紅紅的聖誕花 ,\n叮叮噹 , 叮叮噹 ,\n聖誕老人你好嗎 ?",
-      "descriptionEn": "",
+      "descriptionEn": "\nGreen, green Christmas trees,\nRed, red Christmas flowers,\nJingle bells, jingle bells,\nHello, Santa, how are you?",
       "content": [
         {
           "title": {
@@ -332,7 +332,7 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "",
         "en": "I Like Christmas"
@@ -357,11 +357,11 @@
     {
       "title": {
         "zh": "超級市場",
-        "en": ""
+        "en": "Supermarket"
       },
       "imageLink": "17.jpeg",
       "description": "\n超級市場東西多, \n鮮魚、牛肉和水果 ,\n還有牛奶和麵包，\n你最喜歡買甚麼 ?",
-      "descriptionEn": "",
+      "descriptionEn": "\nThe supermarket has so many things,\nFresh fish, beef and fruit,\nMilk and bread as well,\nWhat do you like to buy?",
       "content": [
         {
           "title": {
@@ -379,11 +379,11 @@
     {
       "title": {
         "zh": "地球是我家",
-        "en": ""
+        "en": "The Earth Is Our Home"
       },
       "imageLink": "18.jpeg",
       "description": "\n地球是我們的家 ,\n一個地球一個家。\n看到垃圾快拾起 ,\n齊心協力保護它。",
-      "descriptionEn": "",
+      "descriptionEn": "\nThe Earth is our home,\nOne Earth, one home.\nSee some rubbish? Pick it up,\nLet's all work together to protect it.",
       "content": [
         {
           "title": {
@@ -398,14 +398,14 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "新年到",
-        "en": ""
+        "en": "New Year Is Here"
       },
       "imageLink": "19.jpeg",
       "description": "\n新年到 , 新年到 ,\n穿新衣 , 戴新帽 ,\n敲鑼打鼓真熱鬧。",
-      "descriptionEn": "",
+      "descriptionEn": "\nNew Year is here, New Year is here,\nNew clothes to wear, new hats to cheer,\nDrums and gongs go loud and clear!",
       "content": [
         {
           "title": {
@@ -420,14 +420,14 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "静夜思",
-        "en": ""
+        "en": "Quiet Night Thoughts"
       },
       "imageLink": "20.jpeg",
       "description": "\n牀前明月光 ,\n疑是地上霜。\n舉頭望明月 ,\n低頭思故鄉。",
-      "descriptionEn": "",
+      "descriptionEn": "\nMoonlight before my bed,\nI fancy it is frost on the ground.\nI raise my head to gaze at the bright moon,\nI lower my head and think of my old home.",
       "content": [
         {
           "title": {
@@ -442,14 +442,14 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "校歌",
-        "en": ""
+        "en": "School Song"
       },
       "imageLink": "21.jpeg",
       "description": "\n開心笑聲裏長大 ,\n尋道理知識 , 學會愛別人,\n天天愛心裏長大\n培育自信心 , 還樂創新。\n大家一起愉快嬉戲, \n在歡欣中過每天每一天，\n齊共勉 ,結伴行, \n挽手實現理想, \n笑聲充滿 St. Catherine's 。",
-      "descriptionEn": "",
+      "descriptionEn": "\nWe grow up in happy laughter,\nSeeking truth and knowledge, learning to love others.\nWe grow up with love in our hearts each day,\nBuilding confidence and joy in creating.\nWe play together merrily,\nAnd spend each and every day in gladness.\nSide by side we cheer and strive,\nHand in hand we make our dreams come true,\nAnd laughter fills St. Catherine's.",
       "content": [
         {
           "title": {
@@ -464,7 +464,7 @@
         }
       ]
     },
-     {
+    {
       "title": {
         "zh": "",
         "en": "School Anthem"
@@ -508,7 +508,7 @@
         }
       ]
     },
-       {
+    {
       "title": {
         "zh": "",
         "en": "One Little Finger"
@@ -552,7 +552,7 @@
         }
       ]
     },
-       {
+    {
       "title": {
         "zh": "",
         "en": "Hickory Dickory Dock"
@@ -574,6 +574,5 @@
         }
       ]
     }
-
   ]
 }
