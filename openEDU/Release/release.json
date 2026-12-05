@@ -1,8 +1,19 @@
 {
-  "version": "1.0",
+  "version": "1.0.0",
+  "downloads": [
+    {
+      "platform": "windows",
+      "label": {
+        "zh": "下载 Windows 安装包（GitHub Releases）",
+        "zhTW": "下載 Windows 安裝程式（GitHub Releases）",
+        "en": "Download Windows Installer (GitHub Releases)"
+      },
+      "url": "https://github.com/HKBrianNg/OpenEDU/releases"
+    }
+  ],
   "releases": [
     {
-      "version": "1.0",
+      "version": "1.0.0",
       "date": "2026-12-05",
       "title": {
         "zh": "系统初始版",
