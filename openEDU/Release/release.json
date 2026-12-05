@@ -4,11 +4,11 @@
     {
       "platform": "windows",
       "label": {
-        "zh": "下载 Windows 安装包（GitHub Releases）",
-        "zhTW": "下載 Windows 安裝程式（GitHub Releases）",
-        "en": "Download Windows Installer (GitHub Releases)"
+        "zh": "下载 Windows 安装包",
+        "zhTW": "下載 Windows 安裝程式",
+        "en": "Download Windows Installer"
       },
-      "url": "https://github.com/HKBrianNg/OpenEDU/releases"
+      "url": "https://1drv.ms/u/c/09d6fb27714de395/IQB8uySb4C32Tpd1JoLJ5AOJAQGcpJNXPXHYokK0iK9mKM0?e=4%3a5926d85040ab4c4692493935f70fe90d&sharingv2=true&fromShare=true&at=9"
     }
   ],
   "releases": [
