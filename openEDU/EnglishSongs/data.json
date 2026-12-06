@@ -81,6 +81,27 @@
           "artist": "Dean Landon",
           "audio": "/audio/humpty-dumpty.mp3",
           "lyric": "/lyric/humpty-dumpty.lrc"
+        },
+        {
+          "name": "走走走",
+          "en": "Walking Walking",
+          "artist": "Super Simple Songs",
+          "audio": "/audio/Walking Walking.mp3",
+          "lyric": "/lyric/Walking Walking.lrc"
+        },
+        {
+          "name": "一根小手指",
+          "en": "One Little Finger",
+          "artist": "Super Simple Songs",
+          "audio": "/audio/One Little Finger.mp3",
+          "lyric": "/lyric/One Little Finger.lrc"
+        },
+        {
+          "name": "有几根手指",
+          "en": "How Many Fingers？",
+          "artist": "Super Simple Songs",
+          "audio": "/audio/How Many Fingers？.mp3",
+          "lyric": "/lyric/How Many Fingers？.lrc"
         }
       ]
     },
