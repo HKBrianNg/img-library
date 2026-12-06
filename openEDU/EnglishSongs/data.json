@@ -116,6 +116,20 @@
           "artist": "Super Simple Songs",
           "audio": "/audio/Put on Your Shoes.mp3",
           "lyric": "/lyric/Put on Your Shoes.lrc"
+        },
+        {
+          "name": "鲨鱼宝宝",
+          "en": "BabyShark",
+          "artist": "Super Simple Songs",
+          "audio": "/audio/BabyShark.mp3",
+          "lyric": "/lyric/BabyShark.lrc"
+        },
+        {
+          "name": "我们去动物园吧",
+          "en": "Let's Go To The Zoo",
+          "artist": "Super Simple Songs",
+          "audio": "/audio/Let's Go To The Zoo.mp3",
+          "lyric": "/lyric/Let's Go To The Zoo.lrc"
         }
       ]
     },
