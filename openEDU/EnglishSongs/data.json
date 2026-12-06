@@ -102,6 +102,20 @@
           "artist": "Super Simple Songs",
           "audio": "/audio/How Many Fingers？.mp3",
           "lyric": "/lyric/How Many Fingers？.lrc"
+        },
+        {
+          "name": "字母吟唱",
+          "en": "The Alphabet Chant",
+          "artist": "Super Simple Songs",
+          "audio": "/audio/The Alphabet Chant.mp3",
+          "lyric": "/lyric/The Alphabet Chant.lrc"
+        },
+        {
+          "name": "穿上你的鞋子",
+          "en": "Put on Your Shoes",
+          "artist": "Super Simple Songs",
+          "audio": "/audio/Put on Your Shoes.mp3",
+          "lyric": "/lyric/Put on Your Shoes.lrc"
         }
       ]
     },
