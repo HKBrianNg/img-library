@@ -1,0 +1,578 @@
+{
+  "title": "目錄",
+  "titleEn": "Topics",
+  "chapters": [
+    {
+      "title": {
+        "zh": "國際英文幼稚園",
+        "en": "International English Kindergarten"
+      },
+      "imageLink": "1.jpeg",
+      "description": "\n國際英文幼稚園\n同學多，同拍手，同唱歌，\n嘻嘻哈哈，呵！呵！呵！",
+      "descriptionEn": "\nInternational English Kindergarten,\nSo many friends, we clap and sing,\nGiggling and laughing, ha! ha! ha!",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "好寳寳",
+        "en": "A Good Little Child"
+      },
+      "imageLink": "2.jpeg",
+      "description": "\n我要做個好寶寶，\n天天上學不遲到，\n留心上課我做到。",
+      "descriptionEn": "\nI want to be a good little child,\nGo to school on time every day,\nAnd pay attention in class, hooray!",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "兩隻小手",
+        "en": "Two Little Hands"
+      },
+      "imageLink": "3.jpeg",
+      "description": "\n我兩隻小手拍拍拍，\n兩隻手指點點點，\n兩隻眼睛眨眨眨，\n一個頭兒搖搖搖，\n一張嘴巴叭叭叭，\n一個鼻子(吸氣三次)。",
+      "descriptionEn": "\nMy two little hands go clap, clap, clap,\nTwo little fingers go tap, tap, tap,\nTwo little eyes go blink, blink, blink,\nOne little head goes shake, shake, shake,\nOne little mouth goes blab, blab, blab,\nOne little nose (take three deep sniffs).",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "每天刷牙",
+        "en": "Brush Your Teeth Each Morning"
+      },
+      "imageLink": "4.jpeg",
+      "description": "\n每天早上刷牙，\n每天晚上刷牙。\n這就是讓牙齒\n強壯潔白的方法。",
+      "descriptionEn": "\nBrush your teeth each morning,\nBrush your teeth at night.\nThat's the way to keep them,\nStrong and shining white.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "好孩子",
+        "en": "Good Child"
+      },
+      "imageLink": "5.jpeg",
+      "description": "\n好孩子，有禮貌，\n見到爸媽要問好，\n見到老師説聲好，\n同學友愛都讚好。",
+      "descriptionEn": "\nGood children have good manners,\nGreet Mummy and Daddy when they're near,\nSay hello to the teachers too,\nLoving classmates — well done, my dear!",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "玩具",
+        "en": "Toys"
+      },
+      "imageLink": "6.jpeg",
+      "description": "\n玩具玩具真好玩，\n小朋友們一起玩，\n分享玩具樂趣多，\n大家開心笑呵呵。",
+      "descriptionEn": "\nToys, toys are so much fun,\nLittle friends all play as one,\nSharing toys brings lots of glee,\nEveryone laughs so happily.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "我的家",
+        "en": "My Home"
+      },
+      "imageLink": "7.jpeg",
+      "description": "\n我的家，我的家，\n有爸爸，有媽媽，\n弟弟唱歌我畫畫，\n大家快樂笑哈哈。",
+      "descriptionEn": "\nMy home, my home,\nDaddy is here, Mummy is here,\nBrother sings and I draw a scene,\nEveryone's happy and laughing hearty.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "這是一所房子",
+        "en": "Here Is a House"
+      },
+      "imageLink": "8.jpeg",
+      "description": "\n這是一所房子，\n這是一扇門，\n這些是小孩子們，\n坐在地板上。",
+      "descriptionEn": "\nHere is a house,\nHere is a door,\nHere are the children,\nSitting on the floor.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "小插座",
+        "en": "Little Socket"
+      },
+      "imageLink": "9.jpeg",
+      "description": "\n小插座 , 方腦袋 ,\n洞裏藏着電乖乖。\n小手不要觸碰它 ,\n安全寶寶人人愛。",
+      "descriptionEn": "\nLittle socket with a square head,\nTidy little electricity hides in its hole instead.\nLittle hands must never touch,\nA safe little one is loved by all so much.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "醫生和護士",
+        "en": "Doctors and Nurses"
+      },
+      "imageLink": "10.jpeg",
+      "description": "\n護士護士你真好 ,\n照料病人你做到。\n醫生醫生你真好 ,\n醫治病人你做到。",
+      "descriptionEn": "\nNurse, nurse, you are so kind,\nYou take such good care of the sick.\nDoctor, doctor, you are so kind,\nYou heal the sick and make them well again.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "消防員",
+        "en": "Firefighters"
+      },
+      "imageLink": "11.jpeg",
+      "description": "\n消防員 , 謝謝你,\n不怕危險和困難。\n消防員 , 謝謝你 ,\n救火救人真勇敢。",
+      "descriptionEn": "\nFirefighter, thank you,\nYou fear no danger, no hardship too.\nFirefighter, thank you,\nSo brave — you save the people and put out the fire.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "警察",
+        "en": "Police Officers"
+      },
+      "imageLink": "12.jpeg",
+      "description": "\n迷路小孩不用怕 ,\n警察幫你找爸媽 ,\n壞人盜賊最怕他 ,\n英勇警察人人誇。",
+      "descriptionEn": "\nLost little child, don't be afraid,\nThe police will help you find Mum and Dad.\nBad men and thieves fear him most of all,\nBrave police officers — everyone cheers!",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "小司機",
+        "en": "Little Driver"
+      },
+      "imageLink": "13.jpeg",
+      "description": "\n我是一個小司機 ,\n交通規則我遵守 ,\n綠燈走 , 紅燈停 ,\n道路安全我做到。",
+      "descriptionEn": "\nI am a little driver,\nI follow the traffic rules.\nGreen light — go, red light — stop,\nRoad safety is what I do.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "小手套",
+        "en": "Little Gloves"
+      },
+      "imageLink": "14.jpeg",
+      "description": "\n小手套 , 真暖和 ,\n左一隻 , 右一隻, \n戴在手上真漂亮。",
+      "descriptionEn": "\nLittle gloves, so warm and snug,\nOne for the left, one for the right,\nWorn on the hands — they look so nice!",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "聖誕老人",
+        "en": "Santa Claus"
+      },
+      "imageLink": "15.jpeg",
+      "description": "\n綠綠的聖誕樹 ,\n紅紅的聖誕花 ,\n叮叮噹 , 叮叮噹 ,\n聖誕老人你好嗎 ?",
+      "descriptionEn": "\nGreen, green Christmas tree,\nRed, red Christmas flower,\nJingle bells, jingle bells,\nSanta Claus, how are you?",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "我喜歡聖誕節",
+        "en": "I Like Christmas"
+      },
+      "imageLink": "16.jpeg",
+      "description": "\n我喜歡拆開聖誕襪，\n我喜歡送禮物，\n我喜歡聽鈴聲，\n我喜歡裝飾聖誕樹，\n我喜歡看見聖誕老人，\n正看着我呢！",
+      "descriptionEn": "\nI like to open the stockings,\nI like to give gifts,\nI like to hear the bells,\nI like to decorate the tree,\nI like to see Santa,\nLooking at me!",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "超級市場",
+        "en": "Supermarket"
+      },
+      "imageLink": "17.jpeg",
+      "description": "\n超級市場東西多, \n鮮魚、牛肉和水果 ,\n還有牛奶和麵包，\n你最喜歡買甚麼 ?",
+      "descriptionEn": "\nThe supermarket has so many things,\nFresh fish, beef and fruit it brings,\nThere's milk and bread as well,\nWhat do you like to buy?",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "地球是我家",
+        "en": "The Earth Is Our Home"
+      },
+      "imageLink": "18.jpeg",
+      "description": "\n地球是我們的家 ,\n一個地球一個家。\n看到垃圾快拾起 ,\n齊心協力保護它。",
+      "descriptionEn": "\nThe earth is our home,\nOne earth, one home.\nSee some litter? Pick it up fast,\nWork together — make it last!",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "新年到",
+        "en": "New Year Has Come"
+      },
+      "imageLink": "19.jpeg",
+      "description": "\n新年到 , 新年到 ,\n穿新衣 , 戴新帽 ,\n敲鑼打鼓真熱鬧。",
+      "descriptionEn": "\nNew Year is here, New Year is here,\nWear new clothes, wear new hats,\nBeating gongs and drums — what a joyful cheer!",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "靜夜思",
+        "en": "Quiet Night Thoughts"
+      },
+      "imageLink": "20.jpeg",
+      "description": "\n牀前明月光 ,\n疑是地上霜。\n舉頭望明月 ,\n低頭思故鄉。",
+      "descriptionEn": "\nBefore my bed the bright moonlight is shining,\nI wonder if it's frost upon the ground.\nI raise my head and gaze at the bright moon,\nI bow my head and think of my old hometown.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "校歌",
+        "en": "School Song"
+      },
+      "imageLink": "21.jpeg",
+      "description": "\n開心笑聲裏長大 ,\n尋道理知識 , 學會愛別人,\n天天愛心裏長大\n培育自信心 , 還樂創新。\n大家一起愉快嬉戲, \n在歡欣中過每天每一天，\n齊共勉 ,結伴行, \n挽手實現理想, \n笑聲充滿 St. Catherine's 。",
+      "descriptionEn": "\nWe grow up in happy laughter,\nSeeking truth and knowledge, learning to love others;\nWe grow up in love every day,\nBuilding up our confidence and loving to create.\nWe all play together joyfully,\nAnd spend every single day in gladness;\nSide by side we encourage one another,\nHand in hand we make our dreams come true,\nAnd laughter fills St. Catherine's.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "校歌（英文版）",
+        "en": "School Anthem"
+      },
+      "imageLink": "22.jpeg",
+      "description": "\n我們愛聖嘉芙蓮，它是那麼好，\n我們趕着上學，迫不及待。\n我們也愛朋友和老師，\n有這麼多要學，有這麼多事可做。\n我們讀的書，我們聽的故事，\n我們和親愛的老師一起創作的作品，\n在所有能盡情歡樂的學校中，\n聖嘉芙蓮，你是最棒的！",
+      "descriptionEn": "\nWe love St. Catherine's, it's so great, \nWe hurry to school, we cannot wait.\nWe love our friends and teachers too, \nThere's so much to learn and lots we can do. \nThe books that we read, the stories we hear,\nThe art we create with our teachers so dear, \nAnd of all the schools where we can have fun,\nSt. Catherine's, you are the best!",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "早安歌",
+        "en": "Good Morning Song"
+      },
+      "imageLink": "23.jpeg",
+      "description": "\n早安！早安！\n祝你早安。\n早安！早安！\n見到你真好！",
+      "descriptionEn": "\nGood Morning! Good morning! \nGood morning to you.\nGood morning! Good morning!\nHow nice to see you!",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "一根小手指",
+        "en": "One Little Finger"
+      },
+      "imageLink": "24.jpeg",
+      "description": "\n一根小手指，一根小手指，\n一根小手指，拍拍拍，\n指指天花板，指指地板，\n再放回你的大腿上，腿上，腿上。",
+      "descriptionEn": "\nOne little finger, one little finger,\nOne little finger, clap, clap, clap,\nPoint to the ceiling, point to the floor,\nAnd put it on your lap, lap, lap.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "五隻棕色泰迪熊",
+        "en": "Five Brown Teddies"
+      },
+      "imageLink": "25.jpeg",
+      "description": "\n五隻棕色泰迪熊坐在牆上，\n五隻棕色泰迪熊坐在牆上，\n如果其中一隻不小心掉了下來，\n就剩四隻棕色泰迪熊坐在牆上。",
+      "descriptionEn": "\nFive brown teddies sitting on a wall,\nFive brown teddies sitting on a wall,\nAnd if one brown teddy should accidentally fall,\nThere'd be four brown teddies sitting on a wall.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "滴答滴答鐘",
+        "en": "Hickory Dickory Dock"
+      },
+      "imageLink": "26.jpeg",
+      "description": "\n滴答，滴答，咚，\n小老鼠爬上了鐘。\n時鐘敲了一下，\n小老鼠跑下來，\n滴答，滴答，咚。",
+      "descriptionEn": "\nHickory, dickory, dock,\nThe mouse ran up the clock.\nThe clock struck one,\nThe mouse ran down,\nHickory, dickory, dock.",
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": ""
+          },
+          "content": {
+            "zh": "",
+            "en": "",
+            "imageLink": ""
+          }
+        }
+      ]
+    }
+  ]
+}
