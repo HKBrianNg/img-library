@@ -27,7 +27,8 @@
       "categories": [
         "games",
         "puzzle"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-tilematching/0.1.0/index.js"
     },
     {
       "id": "games-tictactoe",
@@ -112,7 +113,8 @@
       "categories": [
         "games",
         "strategy"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-xiangqi/0.1.0/index.js"
     },
     {
       "id": "games-checkers",
@@ -140,7 +142,8 @@
       "categories": [
         "games",
         "board"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-checkers/0.1.0/index.js"
     },
     {
       "id": "sports-video",
@@ -198,7 +201,8 @@
       "categories": [
         "games",
         "strategy"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-jungle/0.1.0/index.js"
     },
     {
       "id": "science-knowledge",
