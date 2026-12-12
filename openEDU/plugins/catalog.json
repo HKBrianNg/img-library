@@ -67,7 +67,7 @@
         "zh-TW": "漢字書寫",
         "en": "Chinese Writing"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "chinese",
       "publisher": "OpenEDU Labs",
       "description": "汉字书写插件：1600 个小学常用字，支持笔顺演示、描红、默写、简繁切换与字帖打印。",
@@ -85,7 +85,8 @@
       "categories": [
         "chinese",
         "learning"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/chinese-writing/1.0.0/index.js"
     },
     {
       "id": "games-xiangqi",
@@ -153,7 +154,7 @@
         "zh-TW": "體育短片 (YouTube)",
         "en": "Sports Shorts (YouTube)"
       },
-      "version": "0.1.1",
+      "version": "1.0.0",
       "entitlement": "sports",
       "publisher": "OpenEDU Labs",
       "description": "YouTube 体育短片：按高尔夫、篮球、足球、健身等项目浏览并站内播放。",
@@ -173,7 +174,8 @@
       "categories": [
         "sports",
         "video"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/sports-video/1.0.0/index.js"
     },
     {
       "id": "games-jungle",
@@ -212,7 +214,7 @@
         "zh-TW": "科學知識庫",
         "en": "Science Knowledge Base"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "science",
       "publisher": "OpenEDU Labs",
       "description": "科学知识库：按主题浏览图文知识，支持点读朗读与粤语切换。",
@@ -232,7 +234,8 @@
       "categories": [
         "science",
         "reading"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/science-knowledge/1.0.0/index.js"
     },
     {
       "id": "books-kindergarten-course",
@@ -242,7 +245,7 @@
         "zh-TW": "幼稚園中文課程1",
         "en": "Kindergarten Chinese Lesson 1"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "books",
       "publisher": "OpenEDU Labs",
       "description": "幼稚园中文课程1：按章节阅读，支持点读朗读与单文件 HTML 导出。",
@@ -262,7 +265,8 @@
       "categories": [
         "books",
         "reading"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/books-kindergarten-course/1.0.0/index.js"
     },
     {
       "id": "sports-wechat",
@@ -272,7 +276,7 @@
         "zh-TW": "體育短片 (WeChat)",
         "en": "Sports Shorts (WeChat)"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "sports",
       "publisher": "OpenEDU Labs",
       "description": "微信视频号体育短片：按项目浏览并打开原视频观看。",
@@ -292,7 +296,8 @@
       "categories": [
         "sports",
         "video"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/sports-wechat/1.0.0/index.js"
     },
     {
       "id": "english-wordbank",
@@ -302,7 +307,7 @@
         "zh-TW": "英文字庫",
         "en": "Word Bank"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "english",
       "publisher": "OpenEDU Labs",
       "description": "分级单词，看图记词，单词拼写练习。",
@@ -322,7 +327,8 @@
       "categories": [
         "english",
         "learning"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/english-wordbank/1.0.0/index.js"
     },
     {
       "id": "english-basic300",
@@ -332,7 +338,7 @@
         "zh-TW": "基礎英文300句",
         "en": "300 Basic Sentences"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "english",
       "publisher": "OpenEDU Labs",
       "description": "300句幼儿常用英语。",
@@ -352,7 +358,8 @@
       "categories": [
         "english",
         "learning"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/english-basic300/1.0.0/index.js"
     },
     {
       "id": "science-junior-encyclopedia",
@@ -362,7 +369,7 @@
         "zh-TW": "少兒百科",
         "en": "Junior Encyclopedia"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "science",
       "publisher": "OpenEDU Labs",
       "description": "少儿百科：按分类探索世界，图文详情与浏览器朗读。",
@@ -382,7 +389,8 @@
       "categories": [
         "science",
         "reading"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/science-junior-encyclopedia/1.0.0/index.js"
     },
     {
       "id": "books-kindergarten-songs",
@@ -392,7 +400,7 @@
         "zh-TW": "幼稚園歌曲",
         "en": "Kindergarten Songs"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "books",
       "publisher": "OpenEDU Labs",
       "description": "幼稚园歌曲：按章节浏览歌曲，支持点读朗读与单文件 HTML 导出。",
@@ -412,7 +420,8 @@
       "categories": [
         "books",
         "songs"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/books-kindergarten-songs/1.0.0/index.js"
     },
     {
       "id": "music-cn-nursery",
@@ -422,7 +431,7 @@
         "zh-TW": "中文兒歌",
         "en": "Chinese Nursery Rhymes"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "music",
       "publisher": "OpenEDU Labs",
       "description": "中文儿歌：经典儿歌，听歌学语言，支持歌词同步与音量控制。",
@@ -442,7 +451,8 @@
       "categories": [
         "music",
         "songs"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/music-cn-nursery/1.0.0/index.js"
     },
     {
       "id": "music-en-nursery",
@@ -452,7 +462,7 @@
         "zh-TW": "英文兒歌",
         "en": "English Nursery Rhymes"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "music",
       "publisher": "OpenEDU Labs",
       "description": "英文儿歌：听歌学英语，支持歌词同步与音量控制。",
@@ -472,7 +482,8 @@
       "categories": [
         "music",
         "songs"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/music-en-nursery/1.0.0/index.js"
     },
     {
       "id": "english-video",
@@ -482,7 +493,7 @@
         "zh-TW": "看短片學英文",
         "en": "Learn via Videos"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "english",
       "publisher": "OpenEDU Labs",
       "description": "按年级挑选英文短片，边看边练。",
@@ -502,7 +513,8 @@
       "categories": [
         "english",
         "learning"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/english-video/1.0.0/index.js"
     },
     {
       "id": "music-en-pop",
@@ -512,7 +524,7 @@
         "zh-TW": "英文流行歌",
         "en": "English Pop Songs"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "music",
       "publisher": "OpenEDU Labs",
       "description": "英文流行歌：经典英文流行金曲，支持歌词同步与音量控制。",
@@ -532,7 +544,8 @@
       "categories": [
         "music",
         "songs"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/music-en-pop/1.0.0/index.js"
     },
     {
       "id": "music-cn-pop",
@@ -542,7 +555,7 @@
         "zh-TW": "中文流行歌",
         "en": "Chinese Pop Songs"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "music",
       "publisher": "OpenEDU Labs",
       "description": "中文流行歌：好听的中文流行歌曲，支持歌词同步与音量控制。",
@@ -562,7 +575,8 @@
       "categories": [
         "music",
         "songs"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/music-cn-pop/1.0.0/index.js"
     },
     {
       "id": "english-shorts",
@@ -572,7 +586,7 @@
         "zh-TW": "英文短句",
         "en": "Short Phrases"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "english",
       "publisher": "OpenEDU Labs",
       "description": "native 脱口而出的两三词口语反应。",
@@ -592,7 +606,8 @@
       "categories": [
         "english",
         "learning"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/english-shorts/1.0.0/index.js"
     },
     {
       "id": "data-admin",
@@ -602,7 +617,7 @@
         "zh-TW": "資料管理",
         "en": "Data Admin"
       },
-      "version": "0.1.2",
+      "version": "1.0.0",
       "entitlement": "data-admin",
       "publisher": "OpenEDU Labs",
       "description": "資料管理：本地数据仓库与 CDN 镜像对照，支持目录浏览、CDN 探测、清缓存、预览和文本比对。",
@@ -622,7 +637,8 @@
       "categories": [
         "data-admin",
         "management"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/data-admin/1.0.0/index.js"
     },
     {
       "id": "web-admin",
@@ -632,7 +648,7 @@
         "zh-TW": "使用者管理",
         "en": "User Admin"
       },
-      "version": "0.1.1",
+      "version": "1.0.0",
       "entitlement": "web-admin",
       "publisher": "OpenEDU Labs",
       "description": "用户管理：查看系统用户，编辑角色与状态，支持启用、禁用与删除账户。",
@@ -650,7 +666,8 @@
       "categories": [
         "web-admin",
         "management"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/web-admin/1.0.0/index.js"
     },
     {
       "id": "data-admin-images",
@@ -660,7 +677,7 @@
         "zh-TW": "單字配圖",
         "en": "Word Images Admin"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "data-admin",
       "publisher": "OpenEDU Labs",
       "description": "单词配图：管理 EnglishWord 词条配图与 400px 缩略图。",
@@ -678,7 +695,8 @@
       "categories": [
         "data-admin",
         "management"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/data-admin-images/1.0.0/index.js"
     },
     {
       "id": "data-admin-onedrive",
@@ -688,7 +706,7 @@
         "zh-TW": "OneDrive 瀏覽",
         "en": "OneDrive Browser"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "data-admin",
       "publisher": "OpenEDU Labs",
       "description": "OneDrive 浏览：只读浏览本地同步目录。",
@@ -706,7 +724,8 @@
       "categories": [
         "data-admin",
         "management"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/data-admin-onedrive/1.0.0/index.js"
     },
     {
       "id": "data-admin-phone",
@@ -716,7 +735,7 @@
         "zh-TW": "手機檔案",
         "en": "Phone Files Admin"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "data-admin",
       "publisher": "OpenEDU Labs",
       "description": "手机文件：手机连接、档案传输、图片 OCR 与课程库编辑。",
@@ -734,7 +753,8 @@
       "categories": [
         "data-admin",
         "management"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/data-admin-phone/1.0.0/index.js"
     },
     {
       "id": "data-admin-songs",
@@ -744,7 +764,7 @@
         "zh-TW": "歌曲管理",
         "en": "Songs Admin"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "data-admin",
       "publisher": "OpenEDU Labs",
       "description": "歌曲管理：歌词、音频、搜索与线上导入。",
@@ -762,7 +782,8 @@
       "categories": [
         "data-admin",
         "management"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/data-admin-songs/1.0.0/index.js"
     },
     {
       "id": "data-admin-videos",
@@ -772,7 +793,7 @@
         "zh-TW": "影片管理",
         "en": "Videos Admin"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "data-admin",
       "publisher": "OpenEDU Labs",
       "description": "影片管理：英文视频目录、字幕抓取与在线导入。",
@@ -790,7 +811,8 @@
       "categories": [
         "data-admin",
         "management"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/data-admin-videos/1.0.0/index.js"
     },
     {
       "id": "data-admin-voice",
@@ -800,7 +822,7 @@
         "zh-TW": "語音管理",
         "en": "Voice Admin"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "data-admin",
       "publisher": "OpenEDU Labs",
       "description": "语音管理：批量生成课程朗读音频并即时试听。",
@@ -818,7 +840,8 @@
       "categories": [
         "data-admin",
         "management"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/data-admin-voice/1.0.0/index.js"
     },
     {
       "id": "web-admin-dbtest",
@@ -828,7 +851,7 @@
         "zh-TW": "資料庫測試",
         "en": "DB Connection Test"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "web-admin",
       "publisher": "OpenEDU Labs",
       "description": "数据库测试：一键自检数据库连接，查看状态、延迟与响应详情。",
@@ -846,7 +869,8 @@
       "categories": [
         "web-admin",
         "management"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/web-admin-dbtest/1.0.0/index.js"
     },
     {
       "id": "web-admin-logs",
@@ -856,7 +880,7 @@
         "zh-TW": "API 請求日誌",
         "en": "API Logs"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "web-admin",
       "publisher": "OpenEDU Labs",
       "description": "API 请求日志：按方法与状态码筛选，查看请求/响应详情。",
@@ -874,7 +898,8 @@
       "categories": [
         "web-admin",
         "management"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/web-admin-logs/1.0.0/index.js"
     },
     {
       "id": "chinese-matchingcards",
@@ -884,7 +909,7 @@
         "zh-TW": "認字卡配對",
         "en": "Chinese Matching Cards"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "chinese",
       "publisher": "OpenEDU Labs",
       "description": "儿童认字卡配对游戏：按年级和分类挑选词语，每个词都有对应图案，图片卡与词卡混合配对并记录完成时间。",
@@ -903,7 +928,8 @@
         "chinese",
         "learning",
         "game"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/chinese-matchingcards/1.0.0/index.js"
     }
   ]
 }
