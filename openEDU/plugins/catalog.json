@@ -55,7 +55,8 @@
       "categories": [
         "games",
         "puzzle"
-      ]
+      ],
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-tictactoe/0.1.0/index.js"
     },
     {
       "id": "chinese-writing",
