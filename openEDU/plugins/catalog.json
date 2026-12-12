@@ -28,7 +28,7 @@
         "games",
         "puzzle"
       ],
-      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-tilematching/0.1.0/index.js"
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-tilematching/0.1.0/index.js?v=2"
     },
     {
       "id": "games-tictactoe",
