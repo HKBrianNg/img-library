@@ -1,0 +1,904 @@
+{
+  "version": 1,
+  "plugins": [
+    {
+      "id": "games-tilematching",
+      "name": "Tile Matching",
+      "nameI18n": {
+        "zh-CN": "麻将配对",
+        "zh-TW": "麻將配對",
+        "en": "Tile Matching"
+      },
+      "version": "0.1.0",
+      "entitlement": "games",
+      "publisher": "OpenEDU Labs",
+      "description": "麻将配对插件：找出可配对的牌并清空牌阵。",
+      "descriptionI18n": {
+        "zh-CN": "麻将配对插件：找出可配对的牌并清空牌阵。",
+        "zh-TW": "麻將配對外掛：找出可配對的牌並清空牌陣。",
+        "en": "Match all pairs and clear the board."
+      },
+      "icon": "🀄",
+      "downloads": 15400,
+      "rating": 4.8,
+      "ratingCount": 126,
+      "publishedAt": "2026-03-01",
+      "lastUpdated": "2026-12-09",
+      "categories": [
+        "games",
+        "puzzle"
+      ]
+    },
+    {
+      "id": "games-tictactoe",
+      "name": "TicTacToe",
+      "nameI18n": {
+        "zh-CN": "井字棋",
+        "zh-TW": "井字棋",
+        "en": "Tic Tac Toe"
+      },
+      "version": "0.1.0",
+      "entitlement": "games",
+      "publisher": "OpenEDU Labs",
+      "description": "井字棋插件：支持对战 AI 和双人本地对局。",
+      "descriptionI18n": {
+        "zh-CN": "井字棋插件：支持对战 AI 和双人本地对局。",
+        "zh-TW": "井字棋外掛：支援對戰 AI 和雙人本機對局。",
+        "en": "Play Tic Tac Toe against AI or a local player."
+      },
+      "icon": "❌",
+      "downloads": 12800,
+      "rating": 4.7,
+      "ratingCount": 83,
+      "publishedAt": "2026-01-01",
+      "lastUpdated": "2026-12-08",
+      "categories": [
+        "games",
+        "puzzle"
+      ]
+    },
+    {
+      "id": "chinese-writing",
+      "name": "Chinese Writing",
+      "nameI18n": {
+        "zh-CN": "汉字书写",
+        "zh-TW": "漢字書寫",
+        "en": "Chinese Writing"
+      },
+      "version": "0.1.0",
+      "entitlement": "chinese",
+      "publisher": "OpenEDU Labs",
+      "description": "汉字书写插件：1600 个小学常用字，支持笔顺演示、描红、默写、简繁切换与字帖打印。",
+      "descriptionI18n": {
+        "zh-CN": "汉字书写插件：1600 个小学常用字，支持笔顺演示、描红、默写、简繁切换与字帖打印。",
+        "zh-TW": "漢字書寫外掛：1600 個小學常用字，支援筆順示範、描紅、默寫、簡繁切換與字帖列印。",
+        "en": "Chinese writing plugin: 1600 primary-school characters with stroke animation, tracing, dictation, simplified/traditional scripts and printable copybooks."
+      },
+      "icon": "✏️",
+      "downloads": 9600,
+      "rating": 4.8,
+      "ratingCount": 74,
+      "publishedAt": "2026-12-09",
+      "lastUpdated": "2026-12-09",
+      "categories": [
+        "chinese",
+        "learning"
+      ]
+    },
+    {
+      "id": "games-xiangqi",
+      "name": "Xiangqi",
+      "nameI18n": {
+        "zh-CN": "中国象棋",
+        "zh-TW": "中國象棋",
+        "en": "Chinese Chess"
+      },
+      "version": "0.1.0",
+      "entitlement": "games",
+      "publisher": "OpenEDU Labs",
+      "description": "中国象棋插件：经典棋类对战，支持人机模式和悔棋。",
+      "descriptionI18n": {
+        "zh-CN": "中国象棋插件：经典棋类对战，支持人机模式和悔棋。",
+        "zh-TW": "中國象棋外掛：經典棋類對戰，支援人機模式和悔棋。",
+        "en": "Classic Chinese chess with AI opponent and undo support."
+      },
+      "icon": "♞",
+      "downloads": 9100,
+      "rating": 4.8,
+      "ratingCount": 67,
+      "publishedAt": "2026-02-10",
+      "lastUpdated": "2026-12-09",
+      "categories": [
+        "games",
+        "strategy"
+      ]
+    },
+    {
+      "id": "games-checkers",
+      "name": "Checkers",
+      "nameI18n": {
+        "zh-CN": "波子棋",
+        "zh-TW": "波子棋",
+        "en": "Chinese Checkers"
+      },
+      "version": "0.1.0",
+      "entitlement": "games",
+      "publisher": "OpenEDU Labs",
+      "description": "波子棋插件：与本地 AI 对弈的跳棋游戏。",
+      "descriptionI18n": {
+        "zh-CN": "波子棋插件：与本地 AI 对弈的跳棋游戏。",
+        "zh-TW": "波子棋外掛：與本地 AI 對弈的跳棋遊戲。",
+        "en": "A checkers game against a local AI."
+      },
+      "icon": "🔵",
+      "downloads": 8600,
+      "rating": 4.5,
+      "ratingCount": 52,
+      "publishedAt": "2026-02-01",
+      "lastUpdated": "2026-12-09",
+      "categories": [
+        "games",
+        "board"
+      ]
+    },
+    {
+      "id": "sports-video",
+      "name": "Sports Shorts (YouTube)",
+      "nameI18n": {
+        "zh-CN": "体育短片 (YouTube)",
+        "zh-TW": "體育短片 (YouTube)",
+        "en": "Sports Shorts (YouTube)"
+      },
+      "version": "0.1.1",
+      "entitlement": "sports",
+      "publisher": "OpenEDU Labs",
+      "description": "YouTube 体育短片：按高尔夫、篮球、足球、健身等项目浏览并站内播放。",
+      "descriptionI18n": {
+        "zh-CN": "YouTube 体育短片：按高尔夫、篮球、足球、健身等项目浏览并站内播放。",
+        "zh-TW": "YouTube 體育短片：按高爾夫、籃球、足球、健身等項目瀏覽並站內播放。",
+        "en": "YouTube sports shorts: browse and play inline by golf, basketball, football, fitness and more."
+      },
+      "icon": "▶️",
+      "downloads": 8600,
+      "rating": 4.6,
+      "ratingCount": 57,
+      "publishedAt": "2026-12-09",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/SportsVideo/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/SportsVideo",
+      "categories": [
+        "sports",
+        "video"
+      ]
+    },
+    {
+      "id": "games-jungle",
+      "name": "Jungle",
+      "nameI18n": {
+        "zh-CN": "斗兽棋",
+        "zh-TW": "鬥獸棋",
+        "en": "Jungle"
+      },
+      "version": "0.1.0",
+      "entitlement": "games",
+      "publisher": "OpenEDU Labs",
+      "description": "斗兽棋插件：经典动物棋，支持与本地 AI 对弈。",
+      "descriptionI18n": {
+        "zh-CN": "斗兽棋插件：经典动物棋，支持与本地 AI 对弈。",
+        "zh-TW": "鬥獸棋外掛：經典動物棋，支援與本地 AI 對弈。",
+        "en": "Classic animal chess against a local AI."
+      },
+      "icon": "🐯",
+      "downloads": 6400,
+      "rating": 4.6,
+      "ratingCount": 41,
+      "publishedAt": "2026-01-20",
+      "lastUpdated": "2026-12-09",
+      "categories": [
+        "games",
+        "strategy"
+      ]
+    },
+    {
+      "id": "science-knowledge",
+      "name": "Science Knowledge Base",
+      "nameI18n": {
+        "zh-CN": "科学知识库",
+        "zh-TW": "科學知識庫",
+        "en": "Science Knowledge Base"
+      },
+      "version": "0.1.0",
+      "entitlement": "science",
+      "publisher": "OpenEDU Labs",
+      "description": "科学知识库：按主题浏览图文知识，支持点读朗读与粤语切换。",
+      "descriptionI18n": {
+        "zh-CN": "科学知识库：按主题浏览图文知识，支持点读朗读与粤语切换。",
+        "zh-TW": "科學知識庫：按主題瀏覽圖文知識，支援點讀朗讀與粵語切換。",
+        "en": "Browse illustrated knowledge by topic with tap-to-read audio and Cantonese switching."
+      },
+      "icon": "📚",
+      "downloads": 5800,
+      "rating": 4.8,
+      "ratingCount": 38,
+      "publishedAt": "2026-12-09",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/KnowledgeBase/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/KnowledgeBase/content",
+      "categories": [
+        "science",
+        "reading"
+      ]
+    },
+    {
+      "id": "books-kindergarten-course",
+      "name": "Kindergarten Chinese Lesson 1",
+      "nameI18n": {
+        "zh-CN": "幼稚园中文课程1",
+        "zh-TW": "幼稚園中文課程1",
+        "en": "Kindergarten Chinese Lesson 1"
+      },
+      "version": "0.1.0",
+      "entitlement": "books",
+      "publisher": "OpenEDU Labs",
+      "description": "幼稚园中文课程1：按章节阅读，支持点读朗读与单文件 HTML 导出。",
+      "descriptionI18n": {
+        "zh-CN": "幼稚园中文课程1：按章节阅读，支持点读朗读与单文件 HTML 导出。",
+        "zh-TW": "幼稚園中文課程1：按章節閱讀，支援點讀朗讀與單檔 HTML 匯出。",
+        "en": "Read Kindergarten Chinese Lesson 1 by chapter with tap-to-read audio and single-file HTML export."
+      },
+      "icon": "📖",
+      "downloads": 5200,
+      "rating": 4.6,
+      "ratingCount": 26,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/Books/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/Books/content/KindergartenChineseLesson1",
+      "categories": [
+        "books",
+        "reading"
+      ]
+    },
+    {
+      "id": "sports-wechat",
+      "name": "Sports Shorts (WeChat)",
+      "nameI18n": {
+        "zh-CN": "体育短片 (WeChat)",
+        "zh-TW": "體育短片 (WeChat)",
+        "en": "Sports Shorts (WeChat)"
+      },
+      "version": "0.1.0",
+      "entitlement": "sports",
+      "publisher": "OpenEDU Labs",
+      "description": "微信视频号体育短片：按项目浏览并打开原视频观看。",
+      "descriptionI18n": {
+        "zh-CN": "微信视频号体育短片：按项目浏览并打开原视频观看。",
+        "zh-TW": "微信視頻號體育短片：按項目瀏覽並開啟原影片觀看。",
+        "en": "WeChat Channels sports shorts: browse by topic and open the original clips."
+      },
+      "icon": "📱",
+      "downloads": 5200,
+      "rating": 4.5,
+      "ratingCount": 31,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/SportsVideo/dataWeChat.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/SportsVideo",
+      "categories": [
+        "sports",
+        "video"
+      ]
+    },
+    {
+      "id": "english-wordbank",
+      "name": "Word Bank",
+      "nameI18n": {
+        "zh-CN": "英文字库",
+        "zh-TW": "英文字庫",
+        "en": "Word Bank"
+      },
+      "version": "0.1.0",
+      "entitlement": "english",
+      "publisher": "OpenEDU Labs",
+      "description": "分级单词，看图记词，单词拼写练习。",
+      "descriptionI18n": {
+        "zh-CN": "分级单词，看图记词，单词拼写练习。",
+        "zh-TW": "分級單字，看圖記詞，單字拼寫練習。",
+        "en": "Graded vocabulary, picture word learning and spelling practice."
+      },
+      "icon": "🔤",
+      "downloads": 4200,
+      "rating": 4.8,
+      "ratingCount": 28,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/EnglishWord/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/EnglishWord",
+      "categories": [
+        "english",
+        "learning"
+      ]
+    },
+    {
+      "id": "english-basic300",
+      "name": "300 Basic Sentences",
+      "nameI18n": {
+        "zh-CN": "基础英文300句",
+        "zh-TW": "基礎英文300句",
+        "en": "300 Basic Sentences"
+      },
+      "version": "0.1.0",
+      "entitlement": "english",
+      "publisher": "OpenEDU Labs",
+      "description": "300句幼儿常用英语。",
+      "descriptionI18n": {
+        "zh-CN": "300句幼儿常用英语。",
+        "zh-TW": "300句幼兒常用英語。",
+        "en": "300 common sentences for kids."
+      },
+      "icon": "📖",
+      "downloads": 3600,
+      "rating": 4.7,
+      "ratingCount": 24,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/BasicEnglish300/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/BasicEnglish300/content",
+      "categories": [
+        "english",
+        "learning"
+      ]
+    },
+    {
+      "id": "science-junior-encyclopedia",
+      "name": "Junior Encyclopedia",
+      "nameI18n": {
+        "zh-CN": "少儿百科",
+        "zh-TW": "少兒百科",
+        "en": "Junior Encyclopedia"
+      },
+      "version": "0.1.0",
+      "entitlement": "science",
+      "publisher": "OpenEDU Labs",
+      "description": "少儿百科：按分类探索世界，图文详情与浏览器朗读。",
+      "descriptionI18n": {
+        "zh-CN": "少儿百科：按分类探索世界，图文详情与浏览器朗读。",
+        "zh-TW": "少兒百科：按分類探索世界，圖文詳情與瀏覽器朗讀。",
+        "en": "Explore the world by category with illustrated details and browser read-aloud."
+      },
+      "icon": "🌍",
+      "downloads": 3600,
+      "rating": 4.7,
+      "ratingCount": 26,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/JuniorEncyclopedia/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/JuniorEncyclopedia/content",
+      "categories": [
+        "science",
+        "reading"
+      ]
+    },
+    {
+      "id": "books-kindergarten-songs",
+      "name": "Kindergarten Songs",
+      "nameI18n": {
+        "zh-CN": "幼稚园歌曲",
+        "zh-TW": "幼稚園歌曲",
+        "en": "Kindergarten Songs"
+      },
+      "version": "0.1.0",
+      "entitlement": "books",
+      "publisher": "OpenEDU Labs",
+      "description": "幼稚园歌曲：按章节浏览歌曲，支持点读朗读与单文件 HTML 导出。",
+      "descriptionI18n": {
+        "zh-CN": "幼稚园歌曲：按章节浏览歌曲，支持点读朗读与单文件 HTML 导出。",
+        "zh-TW": "幼稚園歌曲：按章節瀏覽歌曲，支援點讀朗讀與單檔 HTML 匯出。",
+        "en": "Browse Kindergarten Songs by chapter with tap-to-read audio and single-file HTML export."
+      },
+      "icon": "🎶",
+      "downloads": 3400,
+      "rating": 4.7,
+      "ratingCount": 16,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/Books/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/Books/content/KindergartehSongs",
+      "categories": [
+        "books",
+        "songs"
+      ]
+    },
+    {
+      "id": "music-cn-nursery",
+      "name": "Chinese Nursery Rhymes",
+      "nameI18n": {
+        "zh-CN": "中文儿歌",
+        "zh-TW": "中文兒歌",
+        "en": "Chinese Nursery Rhymes"
+      },
+      "version": "0.1.0",
+      "entitlement": "music",
+      "publisher": "OpenEDU Labs",
+      "description": "中文儿歌：经典儿歌，听歌学语言，支持歌词同步与音量控制。",
+      "descriptionI18n": {
+        "zh-CN": "中文儿歌：经典儿歌，听歌学语言，支持歌词同步与音量控制。",
+        "zh-TW": "中文兒歌：經典兒歌，聽歌學語言，支援歌詞同步與音量控制。",
+        "en": "Classic Chinese nursery rhymes with synced lyrics and volume control."
+      },
+      "icon": "🧸",
+      "downloads": 3200,
+      "rating": 4.7,
+      "ratingCount": 21,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/ChineseSongs/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/ChineseSongs",
+      "categories": [
+        "music",
+        "songs"
+      ]
+    },
+    {
+      "id": "music-en-nursery",
+      "name": "English Nursery Rhymes",
+      "nameI18n": {
+        "zh-CN": "英文儿歌",
+        "zh-TW": "英文兒歌",
+        "en": "English Nursery Rhymes"
+      },
+      "version": "0.1.0",
+      "entitlement": "music",
+      "publisher": "OpenEDU Labs",
+      "description": "英文儿歌：听歌学英语，支持歌词同步与音量控制。",
+      "descriptionI18n": {
+        "zh-CN": "英文儿歌：听歌学英语，支持歌词同步与音量控制。",
+        "zh-TW": "英文兒歌：聽歌學英語，支援歌詞同步與音量控制。",
+        "en": "English nursery rhymes with synced lyrics and volume control."
+      },
+      "icon": "🐥",
+      "downloads": 3100,
+      "rating": 4.6,
+      "ratingCount": 18,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/EnglishSongs/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/EnglishSongs",
+      "categories": [
+        "music",
+        "songs"
+      ]
+    },
+    {
+      "id": "english-video",
+      "name": "Learn via Videos",
+      "nameI18n": {
+        "zh-CN": "看短片学英文",
+        "zh-TW": "看短片學英文",
+        "en": "Learn via Videos"
+      },
+      "version": "0.1.0",
+      "entitlement": "english",
+      "publisher": "OpenEDU Labs",
+      "description": "按年级挑选英文短片，边看边练。",
+      "descriptionI18n": {
+        "zh-CN": "按年级挑选英文短片，边看边练。",
+        "zh-TW": "按年級挑選英文短片，邊看邊練。",
+        "en": "Watch and practice by grade."
+      },
+      "icon": "🎬",
+      "downloads": 3000,
+      "rating": 4.8,
+      "ratingCount": 21,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/EnglishVideo/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/EnglishVideo",
+      "categories": [
+        "english",
+        "learning"
+      ]
+    },
+    {
+      "id": "music-en-pop",
+      "name": "English Pop Songs",
+      "nameI18n": {
+        "zh-CN": "英文流行歌",
+        "zh-TW": "英文流行歌",
+        "en": "English Pop Songs"
+      },
+      "version": "0.1.0",
+      "entitlement": "music",
+      "publisher": "OpenEDU Labs",
+      "description": "英文流行歌：经典英文流行金曲，支持歌词同步与音量控制。",
+      "descriptionI18n": {
+        "zh-CN": "英文流行歌：经典英文流行金曲，支持歌词同步与音量控制。",
+        "zh-TW": "英文流行歌：經典英文流行金曲，支援歌詞同步與音量控制。",
+        "en": "Classic English pop hits with synced lyrics and volume control."
+      },
+      "icon": "🎧",
+      "downloads": 3000,
+      "rating": 4.8,
+      "ratingCount": 18,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/EnglishSongs/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/EnglishSongs",
+      "categories": [
+        "music",
+        "songs"
+      ]
+    },
+    {
+      "id": "music-cn-pop",
+      "name": "Chinese Pop Songs",
+      "nameI18n": {
+        "zh-CN": "中文流行歌",
+        "zh-TW": "中文流行歌",
+        "en": "Chinese Pop Songs"
+      },
+      "version": "0.1.0",
+      "entitlement": "music",
+      "publisher": "OpenEDU Labs",
+      "description": "中文流行歌：好听的中文流行歌曲，支持歌词同步与音量控制。",
+      "descriptionI18n": {
+        "zh-CN": "中文流行歌：好听的中文流行歌曲，支持歌词同步与音量控制。",
+        "zh-TW": "中文流行歌：好聽的中文流行歌曲，支援歌詞同步與音量控制。",
+        "en": "Chinese pop songs with synced lyrics and volume control."
+      },
+      "icon": "🎤",
+      "downloads": 2900,
+      "rating": 4.7,
+      "ratingCount": 19,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/ChineseSongs/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/ChineseSongs",
+      "categories": [
+        "music",
+        "songs"
+      ]
+    },
+    {
+      "id": "english-shorts",
+      "name": "Short Phrases",
+      "nameI18n": {
+        "zh-CN": "英文短句",
+        "zh-TW": "英文短句",
+        "en": "Short Phrases"
+      },
+      "version": "0.1.0",
+      "entitlement": "english",
+      "publisher": "OpenEDU Labs",
+      "description": "native 脱口而出的两三词口语反应。",
+      "descriptionI18n": {
+        "zh-CN": "native 脱口而出的两三词口语反应。",
+        "zh-TW": "native 脫口而出的兩三詞口語反應。",
+        "en": "Native short spoken phrases."
+      },
+      "icon": "💬",
+      "downloads": 1900,
+      "rating": 4.6,
+      "ratingCount": 19,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/EnglishShorts/data.json?v=1",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU/EnglishShorts/content",
+      "categories": [
+        "english",
+        "learning"
+      ]
+    },
+    {
+      "id": "data-admin",
+      "name": "Data Admin",
+      "nameI18n": {
+        "zh-CN": "資料管理",
+        "zh-TW": "資料管理",
+        "en": "Data Admin"
+      },
+      "version": "0.1.2",
+      "entitlement": "data-admin",
+      "publisher": "OpenEDU Labs",
+      "description": "資料管理：本地数据仓库与 CDN 镜像对照，支持目录浏览、CDN 探测、清缓存、预览和文本比对。",
+      "descriptionI18n": {
+        "zh-CN": "資料管理：本地数据仓库与 CDN 镜像对照，支持目录浏览、CDN 探测、清缓存、预览和文本比对。",
+        "zh-TW": "資料管理：本機資料倉庫與 CDN 鏡像對照，支援目錄瀏覽、CDN 探測、清快取、預覽和文字比對。",
+        "en": "Browse the local repository and CDN mirror, probe CDN, purge cache, preview files and compare text."
+      },
+      "icon": "🗂️",
+      "downloads": 1200,
+      "rating": 4.5,
+      "ratingCount": 18,
+      "publishedAt": "2026-12-09",
+      "lastUpdated": "2026-12-10",
+      "dataUrl": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/",
+      "dataBrowserUrl": "https://github.com/HKBrianNg/img-library/tree/main/openEDU",
+      "categories": [
+        "data-admin",
+        "management"
+      ]
+    },
+    {
+      "id": "web-admin",
+      "name": "User Admin",
+      "nameI18n": {
+        "zh-CN": "用户管理",
+        "zh-TW": "使用者管理",
+        "en": "User Admin"
+      },
+      "version": "0.1.1",
+      "entitlement": "web-admin",
+      "publisher": "OpenEDU Labs",
+      "description": "用户管理：查看系统用户，编辑角色与状态，支持启用、禁用与删除账户。",
+      "descriptionI18n": {
+        "zh-CN": "用户管理：查看系统用户，编辑角色与状态，支持启用、禁用与删除账户。",
+        "zh-TW": "使用者管理：查看系統使用者，編輯角色與狀態，支援啟用、停用與刪除帳戶。",
+        "en": "Manage users: view accounts, edit roles and status, and enable, disable or delete users."
+      },
+      "icon": "👥",
+      "downloads": 1200,
+      "rating": 4.5,
+      "ratingCount": 18,
+      "publishedAt": "2026-12-09",
+      "lastUpdated": "2026-12-10",
+      "categories": [
+        "web-admin",
+        "management"
+      ]
+    },
+    {
+      "id": "data-admin-images",
+      "name": "Word Images Admin",
+      "nameI18n": {
+        "zh-CN": "单词配图",
+        "zh-TW": "單字配圖",
+        "en": "Word Images Admin"
+      },
+      "version": "0.1.0",
+      "entitlement": "data-admin",
+      "publisher": "OpenEDU Labs",
+      "description": "单词配图：管理 EnglishWord 词条配图与 400px 缩略图。",
+      "descriptionI18n": {
+        "zh-CN": "单词配图：管理 EnglishWord 词条配图与 400px 缩略图。",
+        "zh-TW": "單字配圖：管理 EnglishWord 詞條配圖與 400px 縮圖。",
+        "en": "Manage EnglishWord images and 400px thumbnails."
+      },
+      "icon": "🖼️",
+      "downloads": 600,
+      "rating": 4.6,
+      "ratingCount": 12,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "categories": [
+        "data-admin",
+        "management"
+      ]
+    },
+    {
+      "id": "data-admin-onedrive",
+      "name": "OneDrive Browser",
+      "nameI18n": {
+        "zh-CN": "OneDrive 浏览",
+        "zh-TW": "OneDrive 瀏覽",
+        "en": "OneDrive Browser"
+      },
+      "version": "0.1.0",
+      "entitlement": "data-admin",
+      "publisher": "OpenEDU Labs",
+      "description": "OneDrive 浏览：只读浏览本地同步目录。",
+      "descriptionI18n": {
+        "zh-CN": "OneDrive 浏览：只读浏览本地同步目录。",
+        "zh-TW": "OneDrive 瀏覽：唯讀瀏覽本機同步目錄。",
+        "en": "Read-only browsing of the local OneDrive sync folder."
+      },
+      "icon": "☁️",
+      "downloads": 600,
+      "rating": 4.6,
+      "ratingCount": 12,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "categories": [
+        "data-admin",
+        "management"
+      ]
+    },
+    {
+      "id": "data-admin-phone",
+      "name": "Phone Files Admin",
+      "nameI18n": {
+        "zh-CN": "手机文件",
+        "zh-TW": "手機檔案",
+        "en": "Phone Files Admin"
+      },
+      "version": "0.1.0",
+      "entitlement": "data-admin",
+      "publisher": "OpenEDU Labs",
+      "description": "手机文件：手机连接、档案传输、图片 OCR 与课程库编辑。",
+      "descriptionI18n": {
+        "zh-CN": "手机文件：手机连接、档案传输、图片 OCR 与课程库编辑。",
+        "zh-TW": "手機檔案：手機連線、檔案傳輸、圖片 OCR 與課程庫編輯。",
+        "en": "Manage phone connection, file transfer, image OCR and course library editing."
+      },
+      "icon": "📱",
+      "downloads": 600,
+      "rating": 4.6,
+      "ratingCount": 12,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "categories": [
+        "data-admin",
+        "management"
+      ]
+    },
+    {
+      "id": "data-admin-songs",
+      "name": "Songs Admin",
+      "nameI18n": {
+        "zh-CN": "歌曲管理",
+        "zh-TW": "歌曲管理",
+        "en": "Songs Admin"
+      },
+      "version": "0.1.0",
+      "entitlement": "data-admin",
+      "publisher": "OpenEDU Labs",
+      "description": "歌曲管理：歌词、音频、搜索与线上导入。",
+      "descriptionI18n": {
+        "zh-CN": "歌曲管理：歌词、音频、搜索与线上导入。",
+        "zh-TW": "歌曲管理：歌詞、音訊、搜尋與線上匯入。",
+        "en": "Manage song lyrics, audio, search and online import."
+      },
+      "icon": "🎵",
+      "downloads": 600,
+      "rating": 4.6,
+      "ratingCount": 12,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "categories": [
+        "data-admin",
+        "management"
+      ]
+    },
+    {
+      "id": "data-admin-videos",
+      "name": "Videos Admin",
+      "nameI18n": {
+        "zh-CN": "影片管理",
+        "zh-TW": "影片管理",
+        "en": "Videos Admin"
+      },
+      "version": "0.1.0",
+      "entitlement": "data-admin",
+      "publisher": "OpenEDU Labs",
+      "description": "影片管理：英文视频目录、字幕抓取与在线导入。",
+      "descriptionI18n": {
+        "zh-CN": "影片管理：英文视频目录、字幕抓取与在线导入。",
+        "zh-TW": "影片管理：英文影片目錄、字幕擷取與線上匯入。",
+        "en": "Manage English video catalogs, transcript fetching and online import."
+      },
+      "icon": "🎬",
+      "downloads": 600,
+      "rating": 4.6,
+      "ratingCount": 12,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "categories": [
+        "data-admin",
+        "management"
+      ]
+    },
+    {
+      "id": "data-admin-voice",
+      "name": "Voice Admin",
+      "nameI18n": {
+        "zh-CN": "语音管理",
+        "zh-TW": "語音管理",
+        "en": "Voice Admin"
+      },
+      "version": "0.1.0",
+      "entitlement": "data-admin",
+      "publisher": "OpenEDU Labs",
+      "description": "语音管理：批量生成课程朗读音频并即时试听。",
+      "descriptionI18n": {
+        "zh-CN": "语音管理：批量生成课程朗读音频并即时试听。",
+        "zh-TW": "語音管理：批次產生課程朗讀音訊並即時試聽。",
+        "en": "Generate course narration audio in bulk and preview it."
+      },
+      "icon": "🔊",
+      "downloads": 600,
+      "rating": 4.6,
+      "ratingCount": 12,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "categories": [
+        "data-admin",
+        "management"
+      ]
+    },
+    {
+      "id": "web-admin-dbtest",
+      "name": "DB Connection Test",
+      "nameI18n": {
+        "zh-CN": "数据库测试",
+        "zh-TW": "資料庫測試",
+        "en": "DB Connection Test"
+      },
+      "version": "0.1.0",
+      "entitlement": "web-admin",
+      "publisher": "OpenEDU Labs",
+      "description": "数据库测试：一键自检数据库连接，查看状态、延迟与响应详情。",
+      "descriptionI18n": {
+        "zh-CN": "数据库测试：一键自检数据库连接，查看状态、延迟与响应详情。",
+        "zh-TW": "資料庫測試：一鍵自我檢查資料庫連線，查看狀態、延遲與回應詳情。",
+        "en": "Test the database connection and inspect status, latency and response details."
+      },
+      "icon": "🎯",
+      "downloads": 600,
+      "rating": 4.6,
+      "ratingCount": 12,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "categories": [
+        "web-admin",
+        "management"
+      ]
+    },
+    {
+      "id": "web-admin-logs",
+      "name": "API Logs",
+      "nameI18n": {
+        "zh-CN": "API 请求日志",
+        "zh-TW": "API 請求日誌",
+        "en": "API Logs"
+      },
+      "version": "0.1.0",
+      "entitlement": "web-admin",
+      "publisher": "OpenEDU Labs",
+      "description": "API 请求日志：按方法与状态码筛选，查看请求/响应详情。",
+      "descriptionI18n": {
+        "zh-CN": "API 请求日志：按方法与状态码筛选，查看请求/响应详情。",
+        "zh-TW": "API 請求日誌：依方法與狀態碼篩選，查看請求/回應詳情。",
+        "en": "Filter API logs by method and status, and inspect request/response details."
+      },
+      "icon": "📜",
+      "downloads": 600,
+      "rating": 4.6,
+      "ratingCount": 12,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "categories": [
+        "web-admin",
+        "management"
+      ]
+    },
+    {
+      "id": "chinese-matchingcards",
+      "name": "Chinese Matching Cards",
+      "nameI18n": {
+        "zh-CN": "认字卡配对",
+        "zh-TW": "認字卡配對",
+        "en": "Chinese Matching Cards"
+      },
+      "version": "0.1.0",
+      "entitlement": "chinese",
+      "publisher": "OpenEDU Labs",
+      "description": "儿童认字卡配对游戏：按年级和分类挑选词语，每个词都有对应图案，图片卡与词卡混合配对并记录完成时间。",
+      "descriptionI18n": {
+        "zh-CN": "儿童认字卡配对游戏：按年级和分类挑选词语，每个词都有对应图案，图片卡与词卡混合配对并记录完成时间。",
+        "zh-TW": "兒童認字卡配對遊戲：按年級和分類挑選詞語，每個詞都有對應圖案，圖片卡與詞卡混合配對並記錄完成時間。",
+        "en": "A children's word matching game: choose words by grade and category, every word has a picture, match picture cards with word cards, and record your time."
+      },
+      "icon": "🃏",
+      "downloads": 0,
+      "rating": 0,
+      "ratingCount": 0,
+      "publishedAt": "2026-12-10",
+      "lastUpdated": "2026-12-10",
+      "categories": [
+        "chinese",
+        "learning",
+        "game"
+      ]
+    }
+  ]
+}
