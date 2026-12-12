@@ -9,7 +9,7 @@
         "zh-TW": "麻將配對",
         "en": "Tile Matching"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "games",
       "publisher": "OpenEDU Labs",
       "description": "麻将配对插件：找出可配对的牌并清空牌阵。",
@@ -28,7 +28,7 @@
         "games",
         "puzzle"
       ],
-      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-tilematching/0.1.0/index.js?v=2"
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-tilematching/1.0.0/index.js"
     },
     {
       "id": "games-tictactoe",
@@ -38,7 +38,7 @@
         "zh-TW": "井字棋",
         "en": "Tic Tac Toe"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "games",
       "publisher": "OpenEDU Labs",
       "description": "井字棋插件：支持对战 AI 和双人本地对局。",
@@ -57,7 +57,7 @@
         "games",
         "puzzle"
       ],
-      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-tictactoe/0.1.0/index.js"
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-tictactoe/1.0.0/index.js"
     },
     {
       "id": "chinese-writing",
@@ -95,7 +95,7 @@
         "zh-TW": "中國象棋",
         "en": "Chinese Chess"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "games",
       "publisher": "OpenEDU Labs",
       "description": "中国象棋插件：经典棋类对战，支持人机模式和悔棋。",
@@ -114,7 +114,7 @@
         "games",
         "strategy"
       ],
-      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-xiangqi/0.1.0/index.js"
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-xiangqi/1.0.0/index.js"
     },
     {
       "id": "games-checkers",
@@ -124,7 +124,7 @@
         "zh-TW": "波子棋",
         "en": "Chinese Checkers"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "games",
       "publisher": "OpenEDU Labs",
       "description": "波子棋插件：与本地 AI 对弈的跳棋游戏。",
@@ -143,7 +143,7 @@
         "games",
         "board"
       ],
-      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-checkers/0.1.0/index.js"
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-checkers/1.0.0/index.js"
     },
     {
       "id": "sports-video",
@@ -183,7 +183,7 @@
         "zh-TW": "鬥獸棋",
         "en": "Jungle"
       },
-      "version": "0.1.0",
+      "version": "1.0.0",
       "entitlement": "games",
       "publisher": "OpenEDU Labs",
       "description": "斗兽棋插件：经典动物棋，支持与本地 AI 对弈。",
@@ -202,7 +202,7 @@
         "games",
         "strategy"
       ],
-      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-jungle/0.1.0/index.js"
+      "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/games-jungle/1.0.0/index.js"
     },
     {
       "id": "science-knowledge",
