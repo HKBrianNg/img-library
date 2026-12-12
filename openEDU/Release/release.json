@@ -1,16 +1,4 @@
 {
-  "version": "0.1.0",
-  "downloads": [
-    {
-      "platform": "windows",
-      "label": {
-        "zh": "下载 Windows 安装包 (0.1.0, 85 MB)",
-        "zhTW": "下載 Windows 安裝程式 (0.1.0, 85 MB)",
-        "en": "Download Windows Installer (0.1.0, 85 MB)"
-      },
-      "url": "https://github.com/HKBrianNg/img-library/raw/refs/heads/main/openEDU/releases/OpenEDU%20V2-Windows-0.1.0-Setup.exe"
-    }
-  ],
   "releases": [
     {
       "version": "0.1.0",
@@ -21,23 +9,19 @@
         "en": "First OpenEDU Desktop V2 installer"
       },
       "description": {
-        "zh": "提供 Windows 安装包；桌面版支持本地离线资料、外挂商店与用户管理，可从上方按钮下载。",
-        "zhTW": "提供 Windows 安裝包；桌面版支援本機離線資料、外掛商店與使用者管理，可從上方按鈕下載。",
-        "en": "Windows installer for OpenEDU Desktop V2 with local offline data, the plugin store and user management. Download it with the button above."
-      }
-    },
-    {
-      "version": "1.0.0",
-      "date": "2026-12-05",
-      "title": {
-        "zh": "系统初始版",
-        "zhTW": "系統初始版",
-        "en": "Initial Release"
+        "zh": "提供 Windows 安装包；桌面版支持本地离线资料、外挂商店与用户管理。请使用本版本的下载按钮安装。",
+        "zhTW": "提供 Windows 安裝包；桌面版支援本機離線資料、外掛商店與使用者管理。請使用本版本的下載按鈕安裝。",
+        "en": "Windows installer for OpenEDU Desktop V2 with local offline data, the plugin store and user management. Use the download button for this version."
       },
-      "description": {
-        "zh": "OpenEDU 初始版本，提供首页学习入口、系统介绍、功能列表与更新历史。",
-        "zhTW": "OpenEDU 初始版本，提供首頁學習入口、系統介紹、功能列表與更新歷史。",
-        "en": "Initial OpenEDU release with home learning entries, system introduction, feature list and update history."
+      "setup": {
+        "platform": "windows",
+        "label": {
+          "zh": "下载 Windows 安装包 (0.1.0, 85 MB)",
+          "zhTW": "下載 Windows 安裝程式 (0.1.0, 85 MB)",
+          "en": "Download Windows Installer (0.1.0, 85 MB)"
+        },
+        "url": "https://github.com/HKBrianNg/img-library/raw/refs/heads/main/openEDU/releases/OpenEDU%20V2-Windows-0.1.0-Setup.exe",
+        "size": 88560927
       }
     }
   ]
