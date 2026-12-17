@@ -1487,42 +1487,67 @@ function shortsChapterUrl(contentApi, contentLink) {
 
 // shared/english/progress.ts
 var STORAGE_KEY2 = "openedu-v2-english-progress.v1";
+function platformProgressApi() {
+  return globalThis.__OPENEDU_PROGRESS_API__;
+}
 function isStatus(value) {
   return value === "pending" || value === "learning" || value === "mastered";
+}
+function normalize(value) {
+  const raw = value && typeof value === "object" && !Array.isArray(value) ? value : {};
+  const result = {};
+  Object.entries(raw).forEach(([key, item]) => {
+    if (!item || typeof item !== "object" || Array.isArray(item)) return;
+    const entry = item;
+    if (!isStatus(entry.status) || typeof entry.course !== "string") return;
+    const normalized = { status: entry.status, course: entry.course };
+    if (typeof entry.chapter === "string") normalized.chapter = entry.chapter;
+    if (typeof entry.zh === "string") normalized.zh = entry.zh;
+    if (typeof entry.en === "string") normalized.en = entry.en;
+    result[key] = normalized;
+  });
+  return result;
 }
 function readProgress() {
   if (typeof localStorage === "undefined") return {};
   try {
-    const raw = localStorage.getItem(STORAGE_KEY2);
-    if (!raw) return {};
-    const parsed = JSON.parse(raw);
-    const result = {};
-    Object.entries(parsed).forEach(([key, value]) => {
-      if (!value || !isStatus(value.status) || typeof value.course !== "string") return;
-      result[key] = {
-        status: value.status,
-        course: value.course,
-        ...typeof value.chapter === "string" ? { chapter: value.chapter } : {},
-        ...typeof value.zh === "string" ? { zh: value.zh } : {},
-        ...typeof value.en === "string" ? { en: value.en } : {}
-      };
-    });
-    return result;
+    return normalize(JSON.parse(localStorage.getItem(STORAGE_KEY2) ?? "{}"));
   } catch {
     return {};
   }
 }
+var writeQueue = Promise.resolve();
 function writeProgress(map) {
-  if (typeof localStorage === "undefined") return;
-  try {
-    localStorage.setItem(STORAGE_KEY2, JSON.stringify(map));
-  } catch {
+  if (typeof localStorage !== "undefined") {
+    try {
+      localStorage.setItem(STORAGE_KEY2, JSON.stringify(map));
+    } catch {
+    }
   }
+  const api = platformProgressApi();
+  if (!api) return;
+  writeQueue = writeQueue.then(() => api.writeProgress(map)).catch(() => {
+  });
 }
 function useCourseProgress(course) {
+  const api = useMemo(() => platformProgressApi(), []);
   const [map, setMap] = useState(() => readProgress());
+  const revision = useRef(0);
+  useEffect(() => {
+    if (!api) return;
+    let cancelled = false;
+    const startedAt = revision.current;
+    void api.readProgress().then((stored) => {
+      if (!cancelled && revision.current === startedAt) setMap(normalize(stored));
+    }).catch(() => {
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [api]);
   const setStatus = useCallback(
     (key, status, meta = {}) => {
+      revision.current += 1;
       setMap((previous) => {
         const next = {
           ...previous,
