@@ -8,7 +8,7 @@ var manifest_default = {
     en: "Learning Results"
   },
   version: "1.0.0",
-  entitlement: "english",
+  entitlement: "dashboard",
   publisher: "OpenEDU Labs",
   description: "\u6C47\u603B\u5404\u8BFE\u7A0B\u5DF2\u638C\u63E1\u7684\u8BCD\u53E5\uFF0C\u6309\u8BFE\u7A0B\u3001\u7AE0\u8282\u4E0E\u5206\u7EC4\u7B5B\u9009\u67E5\u770B\u3002",
   descriptionI18n: {
@@ -22,7 +22,7 @@ var manifest_default = {
   ratingCount: 12,
   publishedAt: "2026-12-17",
   lastUpdated: "2026-12-17",
-  categories: ["english", "learning"],
+  categories: ["dashboard", "learning"],
   enabled: true,
   entry: "src/index.tsx"
 };
@@ -541,8 +541,8 @@ var messages = {
     "learningresults.courseEnglishWord": "\u82F1\u6587\u5355\u8BCD",
     "learningresults.courseBasicEnglish300": "\u57FA\u7840300\u53E5",
     "learningresults.courseEnglishShorts": "\u82F1\u6587\u77ED\u53E5",
-    "english.menu.results.title": "\u5B66\u4E60\u6210\u679C",
-    "english.menu.results.desc": "\u67E5\u770B\u5DF2\u638C\u63E1\u7684\u8BCD\u53E5\u4E0E\u5B66\u4E60\u8FDB\u5EA6"
+    "dashboard.menu.results.title": "\u5B66\u4E60\u6210\u679C",
+    "dashboard.menu.results.desc": "\u67E5\u770B\u5DF2\u638C\u63E1\u7684\u8BCD\u53E5\u4E0E\u5B66\u4E60\u8FDB\u5EA6"
   },
   "zh-TW": {
     "learningresults.title": "\u5B78\u7FD2\u6210\u679C",
@@ -560,8 +560,8 @@ var messages = {
     "learningresults.courseEnglishWord": "\u82F1\u6587\u55AE\u5B57",
     "learningresults.courseBasicEnglish300": "\u57FA\u790E300\u53E5",
     "learningresults.courseEnglishShorts": "\u82F1\u6587\u77ED\u53E5",
-    "english.menu.results.title": "\u5B78\u7FD2\u6210\u679C",
-    "english.menu.results.desc": "\u67E5\u770B\u5DF2\u638C\u63E1\u7684\u8A5E\u53E5\u8207\u5B78\u7FD2\u9032\u5EA6"
+    "dashboard.menu.results.title": "\u5B78\u7FD2\u6210\u679C",
+    "dashboard.menu.results.desc": "\u67E5\u770B\u5DF2\u638C\u63E1\u7684\u8A5E\u53E5\u8207\u5B78\u7FD2\u9032\u5EA6"
   },
   en: {
     "learningresults.title": "Learning Results",
@@ -579,8 +579,8 @@ var messages = {
     "learningresults.courseEnglishWord": "Word Bank",
     "learningresults.courseBasicEnglish300": "300 Basic Sentences",
     "learningresults.courseEnglishShorts": "Short Phrases",
-    "english.menu.results.title": "Learning Results",
-    "english.menu.results.desc": "Review mastered words and learning progress"
+    "dashboard.menu.results.title": "Learning Results",
+    "dashboard.menu.results.desc": "Review mastered words and learning progress"
   }
 };
 function createT(ctx) {
@@ -589,26 +589,26 @@ function createT(ctx) {
 
 // plugins/learning-results/src/index.tsx
 var ENTRY_ID = "learning-results";
-var ROUTE = "/english/learning-results";
+var ROUTE = "/dashboard/learning-results";
 var cleanup;
 var plugin = {
   id: ENTRY_ID,
   version: manifest_default.version,
   activate(ctx) {
-    const englishApi = ctx.getApi("english-core");
+    const dashboardApi = ctx.getApi("dashboard-core");
     const progressApi = ctx.getApi("progress-core");
     const contentApi = ctx.getApi("content-core");
-    if (!englishApi) throw new Error("learning-results requires the platform English API");
+    if (!dashboardApi) throw new Error("learning-results requires the platform dashboard API");
     if (!progressApi) throw new Error("learning-results requires the platform progress API");
     if (!contentApi) throw new Error("learning-results requires the platform content API");
     const t = createT(ctx);
-    const title = t("english.menu.results.title");
-    englishApi.registerEnglish({
+    const title = t("dashboard.menu.results.title");
+    dashboardApi.registerDashboard({
       id: ENTRY_ID,
       title,
       route: ROUTE,
       icon: "\u{1F3C6}",
-      description: t("english.menu.results.desc")
+      description: t("dashboard.menu.results.desc")
     });
     ctx.registerRoute({
       path: ROUTE,
@@ -622,7 +622,7 @@ var plugin = {
         }
       )
     });
-    cleanup = () => englishApi.unregisterEnglish(ENTRY_ID);
+    cleanup = () => dashboardApi.unregisterDashboard(ENTRY_ID);
   },
   deactivate() {
     cleanup?.();

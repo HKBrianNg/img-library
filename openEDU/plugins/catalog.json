@@ -940,7 +940,7 @@
         "en": "Learning Results"
       },
       "version": "1.0.0",
-      "entitlement": "english",
+      "entitlement": "dashboard",
       "publisher": "OpenEDU Labs",
       "description": "汇总各课程已掌握的词句，按课程、章节与分组筛选查看。",
       "descriptionI18n": {
@@ -955,7 +955,7 @@
       "publishedAt": "2026-12-17",
       "lastUpdated": "2026-12-17",
       "categories": [
-        "english",
+        "dashboard",
         "learning"
       ],
       "bundle": "https://cdn.jsdelivr.net/gh/HKBrianNg/img-library@main/openEDU/plugins/learning-results/1.0.0/index.js"
