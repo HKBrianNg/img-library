@@ -170,6 +170,13 @@
           "artist": "林忆莲",
           "audio": "/audio/不必在乎我是谁.mp3",
           "lyric": "/lyric/不必在乎我是谁.lrc"
+        },
+        {
+          "name": "我怀念的",
+          "en": "I miss the old days",
+          "artist": "孙燕姿",
+          "audio": "/audio/我怀念的.m4a",
+          "lyric": "/lyric/我怀念的.lrc"
         }
       ]
     }
