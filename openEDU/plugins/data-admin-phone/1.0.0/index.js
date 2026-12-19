@@ -309,7 +309,6 @@ var legacyMessages = {
     "dataAdmin.phone.colSize": "\u5927\u5C0F",
     "dataAdmin.phone.colTime": "\u65F6\u95F4",
     "dataAdmin.phone.colAction": "\u64CD\u4F5C",
-    "dataAdmin.phone.openFolder": "\u6253\u5F00\u6240\u5728\u6587\u4EF6\u5939",
     "dataAdmin.phone.tabFiles": "\u6587\u4EF6\u4F20\u8F93",
     "dataAdmin.phone.empty": "\u8FD8\u6CA1\u6709\u6536\u5230\u6587\u4EF6",
     "dataAdmin.phone.preview": "\u9884\u89C8",
@@ -630,7 +629,6 @@ var legacyMessages = {
     "dataAdmin.phone.colSize": "\u5927\u5C0F",
     "dataAdmin.phone.colTime": "\u6642\u9593",
     "dataAdmin.phone.colAction": "\u64CD\u4F5C",
-    "dataAdmin.phone.openFolder": "\u958B\u555F\u6240\u5728\u8CC7\u6599\u593E",
     "dataAdmin.phone.tabFiles": "\u6A94\u6848\u50B3\u8F38",
     "dataAdmin.phone.empty": "\u9084\u6C92\u6709\u6536\u5230\u6A94\u6848",
     "dataAdmin.phone.preview": "\u9810\u89BD",
@@ -951,7 +949,6 @@ var legacyMessages = {
     "dataAdmin.phone.colSize": "Size",
     "dataAdmin.phone.colTime": "Time",
     "dataAdmin.phone.colAction": "Action",
-    "dataAdmin.phone.openFolder": "Open folder",
     "dataAdmin.phone.tabFiles": "File Transfer",
     "dataAdmin.phone.empty": "No files received yet",
     "dataAdmin.phone.preview": "Preview",
@@ -1084,7 +1081,12 @@ var messages = {
     "dataAdmin.voice.noProgressNote": "\u63D2\u4EF6\u6CA1\u6709\u8FDB\u5EA6\u4E8B\u4EF6\uFF0C\u751F\u6210\u7ED3\u679C\u53EA\u5728\u8BF7\u6C42\u5B8C\u6210\u540E\u663E\u793A\u3002",
     "dataAdmin.oneDrive.rootChangeFailed": "\u66F4\u6539\u76EE\u5F55\u5931\u8D25",
     "dataAdmin.oneDrive.openDevOnly": "\u5F53\u524D\u73AF\u5883\u53EA\u8FD4\u56DE\u8DEF\u5F84\uFF0C\u4E0D\u4F1A\u8C03\u7528\u7CFB\u7EDF\u7A0B\u5E8F\u3002",
-    "dataAdmin.phone.openDevOnly": "\u5F53\u524D\u73AF\u5883\u53EA\u8FD4\u56DE\u8DEF\u5F84\uFF0C\u4E0D\u4F1A\u8C03\u7528\u7CFB\u7EDF\u6587\u4EF6\u7BA1\u7406\u5668\u3002",
+    "dataAdmin.phone.resultFile": "\u7ED3\u679C\u6863\u540D",
+    "dataAdmin.phone.resultFileApply": "\u5957\u7528\u6863\u540D",
+    "dataAdmin.phone.rename": "\u6539\u540D",
+    "dataAdmin.phone.renameDone": "\u5DF2\u6539\u540D",
+    "dataAdmin.phone.renameFailed": "\u6539\u540D\u5931\u8D25",
+    "dataAdmin.phone.reloadThumbs": "\u91CD\u6293\u9884\u89C8",
     "dataAdmin.phone.aiSomeFailed": "\u90E8\u5206\u56FE\u7247\u8BC6\u522B\u5931\u8D25\uFF0C\u8BE6\u60C5\u89C1\u4E0B\u65B9\u6E05\u5355\u3002",
     "dataAdmin.videos.capabilityNote": "\u5728\u7EBF\u641C\u7D22\u3001\u5BFC\u5165\u4E0E\u6293\u5B57\u5E55\u4F9D\u8D56\u540E\u7AEF yt-dlp\uFF1B\u7F3A\u5931\u65F6\u540E\u7AEF\u4F1A\u8FD4\u56DE\u660E\u786E\u9519\u8BEF\u3002",
     "dataAdmin.phone.setSaveDir": "\u6307\u5B9A\u6587\u4EF6\u5939",
@@ -1104,7 +1106,7 @@ var messages = {
     "dataAdmin.phone.aiFailed": "\u5931\u8D25",
     "dataAdmin.phone.aiNoText": "\u65E0\u6587\u5B57",
     "dataAdmin.phone.aiStopped": "\u5DF2\u505C\u6B62",
-    "dataAdmin.phone.aiNote": "AI \u8BC6\u522B\u4F7F\u7528\u539F\u56FE\u3001temperature 0 \u4E0E\u9010\u5B57\u8F6C\u5199\u63D0\u793A\uFF1B\u7ED3\u679C\u9010\u5F20\u5199\u5165 openEDU/tmp/<\u76EE\u5F55\u540D>.json\uFF0C\u53F3\u4FA7\u6587\u5B57\u53EF\u76F4\u63A5\u4FEE\u6539\uFF0C\u6539\u5B8C\u70B9\u300C\u4FDD\u5B58 JSON\u300D\u5199\u56DE\u540C\u4E00\u6587\u4EF6\u3002\u4E2D\u65AD\u540E\u518D\u6B21\u70B9\u51FB\u4F1A\u8DF3\u8FC7\u5DF2\u5B8C\u6210\u56FE\u7247\u3002",
+    "dataAdmin.phone.aiNote": "AI \u8BC6\u522B\u4F7F\u7528\u539F\u56FE\u3001temperature 0 \u4E0E\u9010\u5B57\u8F6C\u5199\u63D0\u793A\uFF1B\u7ED3\u679C\u9010\u5F20\u5199\u5165 openEDU/tmp \u4E0B\u53EF\u81EA\u8BA2\u6863\u540D\u7684 JSON\uFF0C\u53F3\u4FA7\u6587\u5B57\u53EF\u76F4\u63A5\u4FEE\u6539\uFF0C\u6539\u5B8C\u70B9\u300C\u4FDD\u5B58 JSON\u300D\u5199\u56DE\u540C\u4E00\u6587\u4EF6\u3002\u4E2D\u65AD\u540E\u518D\u6B21\u70B9\u51FB\u4F1A\u8DF3\u8FC7\u5DF2\u5B8C\u6210\u56FE\u7247\u3002",
     "dataAdmin.phone.aiSelectAll": "\u5168\u9009\u56FE\u7247",
     "dataAdmin.phone.aiResultTitle": "\u652B\u53D6\u6587\u5B57\uFF08\u53EF\u76F4\u63A5\u4FEE\u6539\uFF09",
     "dataAdmin.phone.aiUpdated": "\u5DF2\u66F4\u65B0\u6761\u76EE",
@@ -1185,7 +1187,12 @@ var messages = {
     "dataAdmin.voice.noProgressNote": "\u5916\u639B\u6C92\u6709\u9032\u5EA6\u4E8B\u4EF6\uFF0C\u751F\u6210\u7D50\u679C\u53EA\u6703\u5728\u8ACB\u6C42\u5B8C\u6210\u5F8C\u986F\u793A\u3002",
     "dataAdmin.oneDrive.rootChangeFailed": "\u8B8A\u66F4\u76EE\u9304\u5931\u6557",
     "dataAdmin.oneDrive.openDevOnly": "\u76EE\u524D\u74B0\u5883\u53EA\u56DE\u50B3\u8DEF\u5F91\uFF0C\u4E0D\u6703\u547C\u53EB\u7CFB\u7D71\u7A0B\u5F0F\u3002",
-    "dataAdmin.phone.openDevOnly": "\u76EE\u524D\u74B0\u5883\u53EA\u56DE\u50B3\u8DEF\u5F91\uFF0C\u4E0D\u6703\u547C\u53EB\u7CFB\u7D71\u6A94\u6848\u7BA1\u7406\u54E1\u3002",
+    "dataAdmin.phone.resultFile": "\u7D50\u679C\u6A94\u540D",
+    "dataAdmin.phone.resultFileApply": "\u5957\u7528\u6A94\u540D",
+    "dataAdmin.phone.rename": "\u6539\u540D",
+    "dataAdmin.phone.renameDone": "\u5DF2\u6539\u540D",
+    "dataAdmin.phone.renameFailed": "\u6539\u540D\u5931\u6557",
+    "dataAdmin.phone.reloadThumbs": "\u91CD\u65B0\u8F09\u5165\u9810\u89BD",
     "dataAdmin.phone.aiSomeFailed": "\u90E8\u5206\u5716\u7247\u8FA8\u8B58\u5931\u6557\uFF0C\u8A73\u60C5\u8ACB\u898B\u4E0B\u65B9\u6E05\u55AE\u3002",
     "dataAdmin.videos.capabilityNote": "\u7DDA\u4E0A\u641C\u5C0B\u3001\u532F\u5165\u8207\u6293\u5B57\u5E55\u4F9D\u8CF4\u5F8C\u7AEF yt-dlp\uFF1B\u7F3A\u5931\u6642\u5F8C\u7AEF\u6703\u56DE\u50B3\u660E\u78BA\u932F\u8AA4\u3002",
     "dataAdmin.phone.setSaveDir": "\u6307\u5B9A\u8CC7\u6599\u593E",
@@ -1205,7 +1212,7 @@ var messages = {
     "dataAdmin.phone.aiFailed": "\u5931\u6557",
     "dataAdmin.phone.aiNoText": "\u7121\u6587\u5B57",
     "dataAdmin.phone.aiStopped": "\u5DF2\u505C\u6B62",
-    "dataAdmin.phone.aiNote": "AI \u8FA8\u8B58\u4F7F\u7528\u539F\u5716\u3001temperature 0 \u8207\u9010\u5B57\u8F49\u5BEB\u63D0\u793A\uFF1B\u7D50\u679C\u9010\u5F35\u5BEB\u5165 openEDU/tmp/<\u76EE\u9304\u540D>.json\uFF0C\u53F3\u5074\u6587\u5B57\u53EF\u76F4\u63A5\u4FEE\u6539\uFF0C\u6539\u5B8C\u9EDE\u300C\u4FDD\u5B58 JSON\u300D\u5BEB\u56DE\u540C\u4E00\u6A94\u6848\u3002\u4E2D\u65B7\u5F8C\u518D\u6B21\u9EDE\u64CA\u6703\u7565\u904E\u5DF2\u5B8C\u6210\u5716\u7247\u3002",
+    "dataAdmin.phone.aiNote": "AI \u8FA8\u8B58\u4F7F\u7528\u539F\u5716\u3001temperature 0 \u8207\u9010\u5B57\u8F49\u5BEB\u63D0\u793A\uFF1B\u7D50\u679C\u9010\u5F35\u5BEB\u5165 openEDU/tmp \u4E0B\u53EF\u81EA\u8A02\u6A94\u540D\u7684 JSON\uFF0C\u53F3\u5074\u6587\u5B57\u53EF\u76F4\u63A5\u4FEE\u6539\uFF0C\u6539\u5B8C\u9EDE\u300C\u4FDD\u5B58 JSON\u300D\u5BEB\u56DE\u540C\u4E00\u6A94\u6848\u3002\u4E2D\u65B7\u5F8C\u518D\u6B21\u9EDE\u64CA\u6703\u7565\u904E\u5DF2\u5B8C\u6210\u5716\u7247\u3002",
     "dataAdmin.phone.aiSelectAll": "\u5168\u9078\u5716\u7247",
     "dataAdmin.phone.aiResultTitle": "\u64F7\u53D6\u6587\u5B57\uFF08\u53EF\u76F4\u63A5\u4FEE\u6539\uFF09",
     "dataAdmin.phone.aiUpdated": "\u5DF2\u66F4\u65B0\u9805\u76EE",
@@ -1286,7 +1293,12 @@ var messages = {
     "dataAdmin.voice.noProgressNote": "The plugin has no progress events; results appear only after the request completes.",
     "dataAdmin.oneDrive.rootChangeFailed": "Failed to change folder",
     "dataAdmin.oneDrive.openDevOnly": "This environment returns the path only; no system app is launched.",
-    "dataAdmin.phone.openDevOnly": "This environment returns the path only; no system file manager is launched.",
+    "dataAdmin.phone.resultFile": "Result file",
+    "dataAdmin.phone.resultFileApply": "Apply name",
+    "dataAdmin.phone.rename": "Rename",
+    "dataAdmin.phone.renameDone": "Renamed",
+    "dataAdmin.phone.renameFailed": "Rename failed",
+    "dataAdmin.phone.reloadThumbs": "Reload previews",
     "dataAdmin.phone.aiSomeFailed": "Some images failed recognition; see the list below.",
     "dataAdmin.videos.capabilityNote": "Online search, import and transcript fetching need backend yt-dlp; the backend returns a clear error when it is missing.",
     "dataAdmin.phone.setSaveDir": "Set folder",
@@ -1306,7 +1318,7 @@ var messages = {
     "dataAdmin.phone.aiFailed": "failed",
     "dataAdmin.phone.aiNoText": "no text",
     "dataAdmin.phone.aiStopped": "Stopped",
-    "dataAdmin.phone.aiNote": 'AI extraction sends the original image with temperature 0 and a strict transcription prompt. Each result is written to openEDU/tmp/<folder>.json; edit the text on the right and click "Save JSON" to write it back. Clicking again resumes by skipping finished images.',
+    "dataAdmin.phone.aiNote": 'AI extraction sends the original image with temperature 0 and a strict transcription prompt. Each result is written to a renameable JSON file in openEDU/tmp; edit the text on the right and click "Save JSON" to write it back. Clicking again resumes by skipping finished images.',
     "dataAdmin.phone.aiSelectAll": "Select all images",
     "dataAdmin.phone.aiResultTitle": "Extracted text (editable)",
     "dataAdmin.phone.aiUpdated": "updated",
@@ -1730,12 +1742,43 @@ function dataUrlFrom(value) {
   const nested = asRecord(row.data);
   return pickText(value, "dataUrl", "dataURL", "url") || pickText(nested, "dataUrl", "dataURL", "url");
 }
+function normalizeJsonName(value) {
+  const raw = value.split(/[\\/]/).pop() ?? "";
+  const cleaned = raw.replace(/[\\/:*?"<>|\u0000-\u001f]/g, "_").trim().slice(0, 180) || "ocr";
+  return /\.json$/i.test(cleaned) ? cleaned : `${cleaned}.json`;
+}
+function shrinkThumb(dataUrl, size = 168) {
+  return new Promise((resolve) => {
+    const image = new Image();
+    image.onload = () => {
+      try {
+        const scale = Math.min(1, size / Math.max(image.naturalWidth, image.naturalHeight));
+        const width = Math.max(1, Math.round(image.naturalWidth * scale));
+        const height = Math.max(1, Math.round(image.naturalHeight * scale));
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        const context = canvas.getContext("2d");
+        if (!context) return resolve(dataUrl);
+        context.fillStyle = "#fff";
+        context.fillRect(0, 0, width, height);
+        context.drawImage(image, 0, 0, width, height);
+        resolve(canvas.toDataURL("image/jpeg", 0.82));
+      } catch {
+        resolve(dataUrl);
+      }
+    };
+    image.onerror = () => resolve("");
+    image.src = dataUrl;
+  });
+}
 function PhonePage({ dataApi, t }) {
   const [dirPath, setDirPath] = useState("");
   const [dirInput, setDirInput] = useState("");
   const [files, setFiles] = useState([]);
   const [thumbs, setThumbs] = useState({});
   const thumbRequested = useRef(/* @__PURE__ */ new Set());
+  const [thumbRetry, setThumbRetry] = useState(0);
   const [selectedKeys, setSelectedKeys] = useState([]);
   const [contentJson, setContentJson] = useState("");
   const [editableText, setEditableText] = useState("");
@@ -1750,12 +1793,29 @@ function PhonePage({ dataApi, t }) {
   const [aiModel, setAiModel] = useState(() => readSetting(AI_MODEL_KEY, ""));
   const [aiUrl, setAiUrl] = useState(() => readSetting(AI_URL_KEY, DEFAULT_OLLAMA_URL));
   const [aiRunning, setAiRunning] = useState(false);
+  const [resultFile, setResultFile] = useState("ocr.json");
+  const [resultDraft, setResultDraft] = useState("ocr.json");
+  const [renameDrafts, setRenameDrafts] = useState({});
+  const resultTouched = useRef(false);
   const aiAbortRef = useRef(null);
-  const targetFile = useMemo(() => {
+  const defaultFile = useMemo(() => {
     const rawBase = dirPath.split(/[\\/]/).filter(Boolean).pop() || "ocr";
     const base = rawBase === "." || !/^[\w\u4e00-\u9fa5.-]+$/.test(rawBase) ? "ocr" : rawBase;
-    return `${base}.json`;
+    return normalizeJsonName(base);
   }, [dirPath]);
+  const targetFile = resultFile;
+  useEffect(() => {
+    if (resultTouched.current) return;
+    setResultDraft(defaultFile);
+    setResultFile(defaultFile);
+  }, [defaultFile]);
+  useEffect(() => setRenameDrafts({}), [files]);
+  const commitResultName = useCallback(() => {
+    const next = normalizeJsonName(resultDraft);
+    setResultDraft(next);
+    setResultFile((previous) => previous === next ? previous : next);
+    return next;
+  }, [resultDraft]);
   const loadState = useCallback(async () => {
     setError("");
     try {
@@ -1823,22 +1883,39 @@ function PhonePage({ dataApi, t }) {
   }, [loadResult]);
   useEffect(() => {
     let alive = true;
-    void (async () => {
-      for (const file of files) {
-        if (!IMAGE_RE.test(file.name) || thumbRequested.current.has(file.file)) continue;
+    const queue = files.filter((file) => IMAGE_RE.test(file.name) && !thumbRequested.current.has(file.file));
+    let cursor = 0;
+    const worker = async () => {
+      while (alive && cursor < queue.length) {
+        const file = queue[cursor++];
         thumbRequested.current.add(file.file);
         try {
           const raw = await adminCall(dataApi, "phone", "getThumb", { file: file.file });
-          if (alive) setThumbs((previous) => ({ ...previous, [file.file]: dataUrlFrom(raw) }));
+          const original = dataUrlFrom(raw);
+          const url = original ? await shrinkThumb(original) : "";
+          if (!alive) {
+            thumbRequested.current.delete(file.file);
+            return;
+          }
+          if (!url) thumbRequested.current.delete(file.file);
+          setThumbs((previous) => ({ ...previous, [file.file]: url }));
         } catch {
-          if (alive) setThumbs((previous) => ({ ...previous, [file.file]: "" }));
+          thumbRequested.current.delete(file.file);
+          if (!alive) return;
+          setThumbs((previous) => ({ ...previous, [file.file]: "" }));
         }
       }
-    })();
+    };
+    void Promise.all(Array.from({ length: Math.min(3, queue.length) }, () => worker()));
     return () => {
       alive = false;
     };
-  }, [files, dataApi]);
+  }, [files, dataApi, thumbRetry]);
+  const reloadThumbs = () => {
+    thumbRequested.current = /* @__PURE__ */ new Set();
+    setThumbs({});
+    setThumbRetry((value) => value + 1);
+  };
   const selectedFiles = useMemo(() => files.filter((file) => selectedKeys.includes(file.file)), [files, selectedKeys]);
   const applySaveDir = async () => {
     const dir = dirInput.trim();
@@ -1866,9 +1943,10 @@ function PhonePage({ dataApi, t }) {
       setError(t("dataAdmin.phone.noImageSelected") ?? t("dataAdmin.phone.empty"));
       return;
     }
-    const bookTitle = targetFile.replace(/\.json$/i, "");
-    const readTarget = () => adminCall(dataApi, "phone", "readJson", { file: targetFile });
-    const writeTarget = (json2) => adminCall(dataApi, "phone", "saveJson", { file: targetFile, json: json2 });
+    const outputFile = commitResultName();
+    const bookTitle = outputFile.replace(/\.json$/i, "");
+    const readTarget = () => adminCall(dataApi, "phone", "readJson", { file: outputFile });
+    const writeTarget = (json2) => adminCall(dataApi, "phone", "saveJson", { file: outputFile, json: json2 });
     setAiRunning(true);
     setError("");
     setLogText("");
@@ -1930,7 +2008,7 @@ function PhonePage({ dataApi, t }) {
     aiAbortRef.current = null;
     setAiRunning(false);
     setLogText(log.join("\n"));
-    setSavedFile(`tmp/${targetFile}`);
+    setSavedFile(`tmp/${outputFile}`);
     setStatus(
       `${t("dataAdmin.phone.aiDone")}: ${succeeded}/${pending.length} \xB7 ${t("dataAdmin.phone.aiSkipped")}: ${skipped}` + (failed ? ` \xB7 ${t("dataAdmin.phone.aiFailed")}: ${failed}` : "") + (emptyCount ? ` \xB7 ${t("dataAdmin.phone.aiNoText")}: ${emptyCount}` : "") + (stopped ? ` \xB7 ${t("dataAdmin.phone.aiStopped")}` : "")
     );
@@ -1945,9 +2023,10 @@ function PhonePage({ dataApi, t }) {
     setError("");
     try {
       const applied = applyEditableText(contentJson, editableText);
-      const result = await adminCall(dataApi, "phone", "saveJson", { file: targetFile, json: applied.json });
+      const outputFile = commitResultName();
+      const result = await adminCall(dataApi, "phone", "saveJson", { file: outputFile, json: applied.json });
       setContentJson(applied.json);
-      const file = pickText(result, "file", "path") || `tmp/${targetFile}`;
+      const file = pickText(result, "file", "path") || `tmp/${outputFile}`;
       setSavedFile(file);
       setStatus(
         `${t("dataAdmin.phone.jsonSaved", "Saved")}: ${file} \xB7 ${t("dataAdmin.phone.aiUpdated")}: ${applied.updated}` + (applied.unmatched.length ? ` \xB7 ${t("dataAdmin.phone.aiUnmatched")}: ${applied.unmatched.join(", ")}` : "")
@@ -1958,28 +2037,89 @@ function PhonePage({ dataApi, t }) {
       setBusy(false);
     }
   };
-  const openPath = async (path) => {
-    if (!path) return;
+  const renameImage = async (file) => {
+    if (aiRunning || busy) return;
+    const name = (renameDrafts[file.file] ?? file.name).trim();
+    if (!name || name === file.name) return;
+    setBusy(true);
+    setError("");
     try {
-      const result = await adminCall(dataApi, "phone", "showFile", { path, file: path });
-      const detail = pickText(result, "message");
-      setStatus(`${pickText(result, "path", "file") || path}${detail ? ` \xB7 ${detail}` : ""} \xB7 ${t("dataAdmin.phone.openDevOnly")}`);
+      const result = await adminCall(dataApi, "phone", "renameFile", {
+        file: file.file,
+        name,
+        jsonFile: targetFile
+      });
+      const nextName = pickText(result, "name") || name;
+      const nextFile = pickText(result, "file") || file.file;
+      thumbRequested.current.delete(file.file);
+      setThumbs((previous) => {
+        const next = { ...previous };
+        delete next[file.file];
+        return next;
+      });
+      setSelectedKeys((previous) => previous.map((key) => key === file.file ? nextFile : key));
+      setRenameDrafts((previous) => {
+        const next = { ...previous };
+        delete next[file.file];
+        return next;
+      });
+      if (asRecord(result).jsonUpdated === true) await loadResult();
+      await loadDirFn(dirInput);
+      setStatus(`${t("dataAdmin.phone.renameDone", "Renamed")}: ${file.name} \u2192 ${nextName}`);
     } catch (reason) {
-      setError(`${t("dataAdmin.phone.openFolder", "Open failed")}: ${errorMessage(reason)}`);
+      setError(`${t("dataAdmin.phone.renameFailed", "Rename failed")}: ${errorMessage(reason)}`);
+    } finally {
+      setBusy(false);
     }
   };
   const fileColumns = [
     {
       key: "thumb",
       title: t("dataAdmin.phone.preview", "\u9884\u89C8"),
-      width: 56,
-      render: (file) => thumbs[file.file] ? /* @__PURE__ */ __OPENEDU_REACT__.createElement("img", { src: thumbs[file.file], alt: file.name, style: { width: 42, height: 42, objectFit: "cover", borderRadius: 4 } }) : /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, "\u{1F4C4}")
+      width: 100,
+      render: (file) => thumbs[file.file] ? /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+        "img",
+        {
+          src: thumbs[file.file],
+          alt: file.name,
+          style: { width: 84, height: 84, objectFit: "cover", borderRadius: 6 },
+          onError: () => {
+            thumbRequested.current.delete(file.file);
+            setThumbs((previous) => ({ ...previous, [file.file]: "" }));
+          }
+        }
+      ) : /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, "\u{1F4C4}")
     },
-    { key: "name", title: t("dataAdmin.phone.colName", "\u540D\u79F0"), render: (file) => file.name },
+    {
+      key: "name",
+      title: t("dataAdmin.phone.colName", "\u540D\u79F0"),
+      render: (file) => {
+        const draft = renameDrafts[file.file] ?? file.name;
+        const changed = draft.trim() !== "" && draft.trim() !== file.name;
+        return /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+          "input",
+          {
+            "aria-label": `${t("dataAdmin.phone.rename", "Rename")} ${file.name}`,
+            style: { ...inputStyle, flex: 1, minWidth: 100 },
+            value: draft,
+            disabled: aiRunning,
+            onChange: (event) => setRenameDrafts((previous) => ({ ...previous, [file.file]: event.target.value })),
+            onKeyDown: (event) => {
+              if (event.key === "Enter") void renameImage(file);
+              if (event.key === "Escape") setRenameDrafts((previous) => {
+                const next = { ...previous };
+                delete next[file.file];
+                return next;
+              });
+            }
+          }
+        ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { disabled: !changed || busy || aiRunning, onClick: () => void renameImage(file) }, t("dataAdmin.phone.rename", "Rename")));
+      }
+    },
     { key: "size", title: t("dataAdmin.phone.colSize", "\u5927\u5C0F"), width: 80, render: (file) => formatSize(file.size) },
     { key: "at", title: t("dataAdmin.phone.colTime", "\u65F6\u95F4"), width: 140, render: (file) => file.mtime ? new Date(file.mtime).toLocaleString() : "\u2014" }
   ];
-  return /* @__PURE__ */ __OPENEDU_REACT__.createElement(PageFrame, { status, error }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 12, flex: 1, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, placeholder: t("dataAdmin.phone.saveDir", "Directory"), value: dirInput, onChange: (event) => setDirInput(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void applySaveDir(), disabled: busy || aiRunning }, t("dataAdmin.phone.setSaveDir")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadDirFn(dirInput) }, t("dataAdmin.phone.refresh", "\u5237\u65B0")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void openPath(dirPath) }, t("dataAdmin.phone.openFolder", "\u6253\u5F00\u76EE\u5F55"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiModel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+  return /* @__PURE__ */ __OPENEDU_REACT__.createElement(PageFrame, { status, error }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 12, flex: 1, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, placeholder: t("dataAdmin.phone.saveDir", "Directory"), value: dirInput, onChange: (event) => setDirInput(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void applySaveDir(), disabled: busy || aiRunning }, t("dataAdmin.phone.setSaveDir")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadDirFn(dirInput) }, t("dataAdmin.phone.refresh", "\u5237\u65B0")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: reloadThumbs, disabled: aiRunning }, t("dataAdmin.phone.reloadThumbs", "\u91CD\u6293\u9884\u89C8"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiModel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
     Select,
     {
       value: aiModel,
@@ -1987,7 +2127,34 @@ function PhonePage({ dataApi, t }) {
       onChange: setAiModel,
       style: { width: 180 }
     }
-  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadAiModels(), disabled: aiRunning }, t("dataAdmin.phone.aiRefreshModels")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void runAiOcr(), disabled: busy || aiRunning || !aiModel || selectedKeys.length === 0 }, t("dataAdmin.phone.aiExtract")), aiRunning && /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: stopAiOcr }, t("dataAdmin.phone.aiStop"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiUrl")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, value: aiUrl, onChange: (event) => setAiUrl(event.target.value) })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(SelectAllButton, { label: t("dataAdmin.phone.aiSelectAll"), checked: selectedKeys.length === files.length && files.length > 0, onChange: (checked) => setSelectedKeys(checked ? files.map((file) => file.file) : []) })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNote")), !aiModels.length && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNoModel")), progress.total > 0 && /* @__PURE__ */ __OPENEDU_REACT__.createElement(ProgressLine, { done: progress.done, total: progress.total, text: t("dataAdmin.phone.aiBusy") }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(DataTable, { columns: fileColumns, rows: files, rowKey: (file) => file.file, selectedKeys, onSelectionChange: setSelectedKeys, empty: t("dataAdmin.phone.emptyDir", "No files") })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { width: 420, flexShrink: 0, display: "flex", flexDirection: "column", gap: 8, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiResultTitle"), " \xB7 openEDU/tmp/", targetFile), /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, flex: 1, minHeight: 180, resize: "none" }, value: editableText, onChange: (event) => setEditableText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy || aiRunning }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadResult(), disabled: aiRunning }, t("dataAdmin.phone.aiReload")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setEditableText("") }, t("dataAdmin.phone.aiClear")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(true) }, t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, savedFile || ""), logText && /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { readOnly: true, style: { ...textareaStyle, height: 100 }, value: logText }))), zoomOpen && /* @__PURE__ */ __OPENEDU_REACT__.createElement(Modal, { title: t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"), onClose: () => setZoomOpen(false), width: 960 }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, width: "100%", minHeight: 480 }, value: editableText, onChange: (event) => setEditableText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", justifyContent: "flex-end", gap: 8, marginTop: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(false) }, t("dataAdmin.songs.cancel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy || aiRunning }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")))));
+  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadAiModels(), disabled: aiRunning }, t("dataAdmin.phone.aiRefreshModels")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void runAiOcr(), disabled: busy || aiRunning || !aiModel || selectedKeys.length === 0 }, t("dataAdmin.phone.aiExtract")), aiRunning && /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: stopAiOcr }, t("dataAdmin.phone.aiStop"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiUrl")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, value: aiUrl, onChange: (event) => setAiUrl(event.target.value) })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(SelectAllButton, { label: t("dataAdmin.phone.aiSelectAll"), checked: selectedKeys.length === files.length && files.length > 0, onChange: (checked) => setSelectedKeys(checked ? files.map((file) => file.file) : []) })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNote")), !aiModels.length && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNoModel")), progress.total > 0 && /* @__PURE__ */ __OPENEDU_REACT__.createElement(ProgressLine, { done: progress.done, total: progress.total, text: t("dataAdmin.phone.aiBusy") }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(DataTable, { columns: fileColumns, rows: files, rowKey: (file) => file.file, selectedKeys, onSelectionChange: setSelectedKeys, empty: t("dataAdmin.phone.emptyDir", "No files") })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { width: 420, flexShrink: 0, display: "flex", flexDirection: "column", gap: 8, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, "openEDU/tmp/"), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+    "input",
+    {
+      "aria-label": t("dataAdmin.phone.resultFile", "Result file"),
+      style: { ...inputStyle, flex: 1 },
+      value: resultDraft,
+      disabled: aiRunning,
+      onChange: (event) => {
+        resultTouched.current = true;
+        setResultDraft(event.target.value);
+      },
+      onBlur: () => {
+        commitResultName();
+      },
+      onKeyDown: (event) => {
+        if (event.key === "Enter") event.currentTarget.blur();
+      }
+    }
+  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+    StyledButton,
+    {
+      disabled: aiRunning || normalizeJsonName(resultDraft) === targetFile,
+      onClick: () => {
+        commitResultName();
+      }
+    },
+    t("dataAdmin.phone.resultFileApply", "Apply name")
+  )), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiResultTitle"), " \xB7 openEDU/tmp/", targetFile), /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, flex: 1, minHeight: 180, resize: "none" }, value: editableText, onChange: (event) => setEditableText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy || aiRunning }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadResult(), disabled: aiRunning }, t("dataAdmin.phone.aiReload")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setEditableText("") }, t("dataAdmin.phone.aiClear")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(true) }, t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, savedFile || ""), logText && /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { readOnly: true, style: { ...textareaStyle, height: 100 }, value: logText }))), zoomOpen && /* @__PURE__ */ __OPENEDU_REACT__.createElement(Modal, { title: t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"), onClose: () => setZoomOpen(false), width: 960 }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, width: "100%", minHeight: 480 }, value: editableText, onChange: (event) => setEditableText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", justifyContent: "flex-end", gap: 8, marginTop: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(false) }, t("dataAdmin.songs.cancel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy || aiRunning }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")))));
 }
 
 // plugins/data-admin-phone/src/index.tsx
