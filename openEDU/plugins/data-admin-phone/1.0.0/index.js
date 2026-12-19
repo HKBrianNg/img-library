@@ -1242,6 +1242,24 @@ var messages = {
     "dataAdmin.videos.capabilityNote": "\u5728\u7EBF\u641C\u7D22\u3001\u5BFC\u5165\u4E0E\u6293\u5B57\u5E55\u4F9D\u8D56\u540E\u7AEF yt-dlp\uFF1B\u7F3A\u5931\u65F6\u540E\u7AEF\u4F1A\u8FD4\u56DE\u660E\u786E\u9519\u8BEF\u3002",
     "dataAdmin.phone.ocrNote": "OCR \u4F9D\u8D56\u540E\u7AEF tesseract\uFF1B\u7F3A\u5931\u65F6\u540E\u7AEF\u4F1A\u8FD4\u56DE\u660E\u786E\u9519\u8BEF\u3002",
     "dataAdmin.phone.relayDevNote": "dev \u73AF\u5883\u6CA1\u6709 relay/\u6444\u50CF\u5934\u80FD\u529B\uFF0C\u8FD9\u91CC\u53EA\u663E\u793A\u540E\u7AEF\u8FD4\u56DE\u7684\u72B6\u6001\u4E0E\u8DEF\u5F84\u3002",
+    "dataAdmin.phone.setSaveDir": "\u6307\u5B9A\u6587\u4EF6\u5939",
+    "dataAdmin.phone.saveDirSet": "\u5DF2\u6307\u5B9A\u6587\u4EF6\u5939",
+    "dataAdmin.phone.saveDirFail": "\u6307\u5B9A\u6587\u4EF6\u5939\u5931\u8D25",
+    "dataAdmin.phone.aiModel": "AI \u6A21\u578B",
+    "dataAdmin.phone.aiUrl": "Ollama \u5730\u5740",
+    "dataAdmin.phone.aiRefreshModels": "\u5237\u65B0\u6A21\u578B",
+    "dataAdmin.phone.aiExtract": "AI \u6587\u5B57\u652B\u53D6",
+    "dataAdmin.phone.aiStop": "\u505C\u6B62",
+    "dataAdmin.phone.aiNoModel": "\u6CA1\u6709\u5DF2\u5B89\u88C5\u4E14\u652F\u6301 vision \u7684\u6A21\u578B\uFF0C\u8BF7\u5148\u5728 Ollama \u5B89\u88C5\u540E\u5237\u65B0\u6A21\u578B\u3002",
+    "dataAdmin.phone.aiModelsFailed": "\u8BFB\u53D6 Ollama \u6A21\u578B\u6E05\u5355\u5931\u8D25",
+    "dataAdmin.phone.aiModelsLoaded": "\u53EF\u7528 vision \u6A21\u578B",
+    "dataAdmin.phone.aiBusy": "AI \u8BC6\u522B\u4E2D",
+    "dataAdmin.phone.aiDone": "\u5B8C\u6210",
+    "dataAdmin.phone.aiSkipped": "\u8DF3\u8FC7\u5DF2\u5B8C\u6210",
+    "dataAdmin.phone.aiFailed": "\u5931\u8D25",
+    "dataAdmin.phone.aiNoText": "\u65E0\u6587\u5B57",
+    "dataAdmin.phone.aiStopped": "\u5DF2\u505C\u6B62",
+    "dataAdmin.phone.aiNote": "AI \u8BC6\u522B\u4F7F\u7528\u539F\u56FE\u3001temperature 0 \u4E0E\u9010\u5B57\u8F6C\u5199\u63D0\u793A\uFF0C\u7ED3\u679C\u9010\u5F20\u5199\u8FDB\u6240\u9009 content.json\uFF1B\u4E2D\u65AD\u540E\u518D\u6B21\u70B9\u51FB\u4F1A\u8DF3\u8FC7\u5DF2\u5B8C\u6210\u56FE\u7247\u3002",
     "dataAdmin.voice.capabilityNote": "\u6279\u91CF\u751F\u6210\u4F9D\u8D56\u540E\u7AEF\u4ECE desktop/node_modules \u52A8\u6001\u52A0\u8F7D msedge-tts\uFF08\u7CA4\u8BED\u8FD8\u9700 opencc-js\uFF09\uFF1B\u7F3A\u5931\u65F6\u540E\u7AEF\u4F1A\u8FD4\u56DE\u660E\u786E\u9519\u8BEF\u3002"
   },
   "zh-TW": {
@@ -1320,6 +1338,24 @@ var messages = {
     "dataAdmin.videos.capabilityNote": "\u7DDA\u4E0A\u641C\u5C0B\u3001\u532F\u5165\u8207\u6293\u5B57\u5E55\u4F9D\u8CF4\u5F8C\u7AEF yt-dlp\uFF1B\u7F3A\u5931\u6642\u5F8C\u7AEF\u6703\u56DE\u50B3\u660E\u78BA\u932F\u8AA4\u3002",
     "dataAdmin.phone.ocrNote": "OCR \u4F9D\u8CF4\u5F8C\u7AEF tesseract\uFF1B\u7F3A\u5931\u6642\u5F8C\u7AEF\u6703\u56DE\u50B3\u660E\u78BA\u932F\u8AA4\u3002",
     "dataAdmin.phone.relayDevNote": "dev \u74B0\u5883\u6C92\u6709 relay/\u651D\u5F71\u6A5F\u80FD\u529B\uFF0C\u9019\u88E1\u53EA\u986F\u793A\u5F8C\u7AEF\u56DE\u50B3\u7684\u72C0\u614B\u8207\u8DEF\u5F91\u3002",
+    "dataAdmin.phone.setSaveDir": "\u6307\u5B9A\u8CC7\u6599\u593E",
+    "dataAdmin.phone.saveDirSet": "\u5DF2\u6307\u5B9A\u8CC7\u6599\u593E",
+    "dataAdmin.phone.saveDirFail": "\u6307\u5B9A\u8CC7\u6599\u593E\u5931\u6557",
+    "dataAdmin.phone.aiModel": "AI \u6A21\u578B",
+    "dataAdmin.phone.aiUrl": "Ollama \u4F4D\u5740",
+    "dataAdmin.phone.aiRefreshModels": "\u91CD\u65B0\u6574\u7406\u6A21\u578B",
+    "dataAdmin.phone.aiExtract": "AI \u6587\u5B57\u64F7\u53D6",
+    "dataAdmin.phone.aiStop": "\u505C\u6B62",
+    "dataAdmin.phone.aiNoModel": "\u6C92\u6709\u5DF2\u5B89\u88DD\u4E14\u652F\u63F4 vision \u7684\u6A21\u578B\uFF0C\u8ACB\u5148\u5728 Ollama \u5B89\u88DD\u5F8C\u91CD\u65B0\u6574\u7406\u6A21\u578B\u3002",
+    "dataAdmin.phone.aiModelsFailed": "\u8B80\u53D6 Ollama \u6A21\u578B\u6E05\u55AE\u5931\u6557",
+    "dataAdmin.phone.aiModelsLoaded": "\u53EF\u7528 vision \u6A21\u578B",
+    "dataAdmin.phone.aiBusy": "AI \u8FA8\u8B58\u4E2D",
+    "dataAdmin.phone.aiDone": "\u5B8C\u6210",
+    "dataAdmin.phone.aiSkipped": "\u7565\u904E\u5DF2\u5B8C\u6210",
+    "dataAdmin.phone.aiFailed": "\u5931\u6557",
+    "dataAdmin.phone.aiNoText": "\u7121\u6587\u5B57",
+    "dataAdmin.phone.aiStopped": "\u5DF2\u505C\u6B62",
+    "dataAdmin.phone.aiNote": "AI \u8FA8\u8B58\u4F7F\u7528\u539F\u5716\u3001temperature 0 \u8207\u9010\u5B57\u8F49\u5BEB\u63D0\u793A\uFF0C\u7D50\u679C\u9010\u5F35\u5BEB\u5165\u6240\u9078 content.json\uFF1B\u4E2D\u65B7\u5F8C\u518D\u6B21\u9EDE\u64CA\u6703\u7565\u904E\u5DF2\u5B8C\u6210\u5716\u7247\u3002",
     "dataAdmin.voice.capabilityNote": "\u6279\u6B21\u751F\u6210\u4F9D\u8CF4\u5F8C\u7AEF\u5F9E desktop/node_modules \u52D5\u614B\u8F09\u5165 msedge-tts\uFF08\u7CB5\u8A9E\u9084\u9700 opencc-js\uFF09\uFF1B\u7F3A\u5931\u6642\u5F8C\u7AEF\u6703\u56DE\u50B3\u660E\u78BA\u932F\u8AA4\u3002"
   },
   en: {
@@ -1398,6 +1434,24 @@ var messages = {
     "dataAdmin.videos.capabilityNote": "Online search, import and transcript fetching need backend yt-dlp; the backend returns a clear error when it is missing.",
     "dataAdmin.phone.ocrNote": "OCR needs backend tesseract; the backend returns a clear error when it is missing.",
     "dataAdmin.phone.relayDevNote": "The dev environment has no relay/camera capability; only backend status and paths are shown here.",
+    "dataAdmin.phone.setSaveDir": "Set folder",
+    "dataAdmin.phone.saveDirSet": "Folder set",
+    "dataAdmin.phone.saveDirFail": "Could not set folder",
+    "dataAdmin.phone.aiModel": "AI model",
+    "dataAdmin.phone.aiUrl": "Ollama URL",
+    "dataAdmin.phone.aiRefreshModels": "Refresh models",
+    "dataAdmin.phone.aiExtract": "AI text extraction",
+    "dataAdmin.phone.aiStop": "Stop",
+    "dataAdmin.phone.aiNoModel": "No installed vision model. Install one in Ollama and refresh models.",
+    "dataAdmin.phone.aiModelsFailed": "Could not load Ollama models",
+    "dataAdmin.phone.aiModelsLoaded": "Vision models",
+    "dataAdmin.phone.aiBusy": "AI reading",
+    "dataAdmin.phone.aiDone": "Done",
+    "dataAdmin.phone.aiSkipped": "skipped",
+    "dataAdmin.phone.aiFailed": "failed",
+    "dataAdmin.phone.aiNoText": "no text",
+    "dataAdmin.phone.aiStopped": "Stopped",
+    "dataAdmin.phone.aiNote": "AI extraction sends the original image with temperature 0 and a strict transcription prompt. Each result is written to the selected content.json immediately; clicking again resumes by skipping finished images.",
     "dataAdmin.voice.capabilityNote": "Batch generation needs backend msedge-tts loaded from desktop/node_modules (Cantonese also needs opencc-js); the backend returns a clear error when either is missing."
   }
 };
@@ -1498,6 +1552,126 @@ function pickText(value, ...keys) {
 function errorMessage(error) {
   if (error instanceof Error) return error.message;
   return asString(error, "Unknown error");
+}
+
+// shared/dataAdmin/phoneAi.ts
+var DEFAULT_OLLAMA_URL = "http://localhost:11434";
+var AI_MODEL_KEY = "openedu-phone-ai.model.v1";
+var AI_URL_KEY = "openedu-phone-ai.url.v1";
+var TRANSCRIBE_PROMPT = [
+  "Transcribe every character of text visible in this image, exactly as printed.",
+  "Preserve the original language, script, punctuation, line breaks and reading order.",
+  "Do not describe the image. Do not translate, correct, summarize, or add words, headings, bullet points or commentary.",
+  "For a character you cannot read with confidence, write [?] instead of guessing.",
+  "If the image contains no text at all, reply exactly: NO TEXT"
+].join(" ");
+function baseUrl(url) {
+  return url.trim().replace(/\/+$/, "") || DEFAULT_OLLAMA_URL;
+}
+async function fetchVisionModels(url) {
+  const response = await fetch(`${baseUrl(url)}/api/tags`);
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const data = asRecord(await response.json());
+  const models = Array.isArray(data.models) ? data.models : [];
+  return models.flatMap((entry) => {
+    const row = asRecord(entry);
+    const capabilities = Array.isArray(row.capabilities) ? row.capabilities : [];
+    const name = asString(row.name);
+    if (!name || !capabilities.includes("vision")) return [];
+    return [{ name, size: Number(row.size ?? 0) }];
+  });
+}
+async function transcribeImage(url, model, imageBase64Value, signal) {
+  const response = await fetch(`${baseUrl(url)}/api/chat`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      model,
+      messages: [{ role: "user", content: TRANSCRIBE_PROMPT, images: [imageBase64Value] }],
+      stream: false,
+      keep_alive: "5m",
+      options: { temperature: 0 }
+    }),
+    signal
+  });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const data = await response.json();
+  if (data.error) throw new Error(data.error);
+  const text = (data.message?.content ?? "").trim();
+  if (text === "NO TEXT") return { text: "", empty: true };
+  if (!text) throw new Error("ollama.emptyResult");
+  return { text, empty: false };
+}
+function imageBase64(dataUrl) {
+  const match = /^data:[^;]+;base64,([\s\S]*)$/.exec(dataUrl.trim());
+  return match ? match[1].replace(/\s/g, "") : "";
+}
+function appendBookItems(jsonText, newItems, bookTitle) {
+  let parsed = null;
+  try {
+    parsed = JSON.parse(jsonText);
+  } catch {
+  }
+  if (Array.isArray(parsed)) {
+    return JSON.stringify([...parsed, ...newItems], null, 2);
+  }
+  const book = parsed && typeof parsed === "object" ? parsed : {};
+  const chapters = Array.isArray(book.chapters) ? [...book.chapters] : [];
+  if (chapters.length) {
+    const last = chapters.length - 1;
+    chapters[last] = {
+      ...chapters[last],
+      content: [
+        ...Array.isArray(chapters[last].content) ? chapters[last].content : [],
+        ...newItems
+      ]
+    };
+    return JSON.stringify({ ...book, chapters }, null, 2);
+  }
+  return JSON.stringify(
+    {
+      ...book,
+      title: book.title || bookTitle,
+      chapters: [{ title: { zh: bookTitle, en: book.titleEn || "" }, content: newItems }]
+    },
+    null,
+    2
+  );
+}
+function collectDoneImages(jsonText) {
+  const done = /* @__PURE__ */ new Set();
+  let parsed;
+  try {
+    parsed = JSON.parse(jsonText);
+  } catch {
+    return done;
+  }
+  const chapters = asRecord(parsed).chapters;
+  const items = Array.isArray(parsed) ? parsed : (Array.isArray(chapters) ? chapters : []).flatMap((chapter) => {
+    const content = asRecord(chapter).content;
+    return Array.isArray(content) ? content : [];
+  });
+  const add = (value) => {
+    asString(value).split(",").map((name) => name.trim()).filter(Boolean).forEach((name) => done.add(name));
+  };
+  items.forEach((item) => {
+    const row = asRecord(item);
+    add(asRecord(row.content).imageLink ?? row.imageLink);
+  });
+  return done;
+}
+function readSetting(key, fallback) {
+  try {
+    return window.localStorage.getItem(key) || fallback;
+  } catch {
+    return fallback;
+  }
+}
+function writeSetting(key, value) {
+  try {
+    window.localStorage.setItem(key, value);
+  } catch {
+  }
 }
 
 // shared/dataAdmin/ui.tsx
@@ -1664,6 +1838,7 @@ var OCR_LANGS = [
   { value: "chi_sim+eng", label: "\u7B80\u4F53\u4E2D\u6587 + English" },
   { value: "eng", label: "English" }
 ];
+var IMAGE_RE = /\.(png|jpe?g|webp|bmp)$/i;
 function normalizeFile(value) {
   const row = asRecord(value);
   return {
@@ -1708,6 +1883,11 @@ function PhonePage({ dataApi, t }) {
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState("");
   const [error, setError] = useState("");
+  const [aiModels, setAiModels] = useState([]);
+  const [aiModel, setAiModel] = useState(() => readSetting(AI_MODEL_KEY, ""));
+  const [aiUrl, setAiUrl] = useState(() => readSetting(AI_URL_KEY, DEFAULT_OLLAMA_URL));
+  const [aiRunning, setAiRunning] = useState(false);
+  const aiAbortRef = useRef(null);
   const loadState = useCallback(async () => {
     setError("");
     try {
@@ -1789,6 +1969,11 @@ function PhonePage({ dataApi, t }) {
     };
   }, [dataApi, loadState, loadRelay, loadLibrary]);
   useEffect(() => {
+    void loadAiModels();
+  }, []);
+  useEffect(() => writeSetting(AI_MODEL_KEY, aiModel), [aiModel]);
+  useEffect(() => writeSetting(AI_URL_KEY, aiUrl), [aiUrl]);
+  useEffect(() => {
     let alive = true;
     void (async () => {
       for (const file of files) {
@@ -1849,6 +2034,131 @@ ${errorMessage(reason)}`.trim());
     if (failed > 0) setError(t("dataAdmin.phone.ocrSomeFailed"));
     setBusy(false);
   };
+  const loadAiModels = useCallback(async () => {
+    try {
+      const list = await fetchVisionModels(aiUrl);
+      setAiModels(list);
+      setAiModel(
+        (previous) => list.some((item) => item.name === previous) ? previous : list[0]?.name ?? ""
+      );
+      setStatus(`${t("dataAdmin.phone.aiModelsLoaded")}: ${list.length}`);
+    } catch (reason) {
+      setAiModels([]);
+      setError(`${t("dataAdmin.phone.aiModelsFailed")}: ${errorMessage(reason)}`);
+    }
+  }, [aiUrl, t]);
+  const applySaveDir = async () => {
+    const dir = dirInput.trim();
+    if (!dir) return;
+    setBusy(true);
+    setError("");
+    try {
+      const result = await adminCall(dataApi, "phone", "setSaveDir", { dir });
+      setStatus(`${t("dataAdmin.phone.saveDirSet")}: ${pickText(result, "saveDir", "dir") || dir}`);
+      await loadState();
+    } catch (reason) {
+      setError(`${t("dataAdmin.phone.saveDirFail")}: ${errorMessage(reason)}`);
+    } finally {
+      setBusy(false);
+    }
+  };
+  const runAiOcr = async () => {
+    if (aiRunning || busy) return;
+    if (!aiModel) {
+      setError(t("dataAdmin.phone.aiNoModel"));
+      return;
+    }
+    const targets = selectedFiles.filter((file) => IMAGE_RE.test(file.name));
+    if (targets.length === 0) {
+      setError(t("dataAdmin.phone.noImageSelected") ?? t("dataAdmin.phone.empty"));
+      return;
+    }
+    const rawBase = dirPath.split(/[\\/]/).filter(Boolean).pop() || "ocr";
+    const dirBase = rawBase === "." || !/^[\w\u4e00-\u9fa5.-]+$/.test(rawBase) ? "ocr" : rawBase;
+    const bookTitle = chapters.find((chapter) => chapter.contentLink === currentBook)?.name || dirBase;
+    const isBook = Boolean(currentBook);
+    const targetFile = currentBook || `${dirBase}.json`;
+    const readTarget = () => adminCall(
+      dataApi,
+      "phone",
+      "readBookFile",
+      isBook ? { kind: "content", link: currentBook } : { file: targetFile }
+    );
+    const writeTarget = (json2) => adminCall(
+      dataApi,
+      "phone",
+      isBook ? "writeBookFile" : "saveJson",
+      isBook ? { kind: "content", link: currentBook, json: json2 } : { file: targetFile, json: json2 }
+    );
+    setAiRunning(true);
+    setError("");
+    setOcrText("");
+    let json = contentJson;
+    try {
+      const result = await readTarget();
+      json = pickText(result, "json", "content", "text");
+    } catch {
+      json = "";
+    }
+    setContentJson(json);
+    const done = collectDoneImages(json);
+    const pending = targets.filter((file) => !done.has(file.name));
+    const skipped = targets.length - pending.length;
+    const controller = new AbortController();
+    aiAbortRef.current = controller;
+    setProgress({ done: 0, total: pending.length });
+    const log = [];
+    let succeeded = 0;
+    let failed = 0;
+    let emptyCount = 0;
+    let stopped = false;
+    for (let index = 0; index < pending.length; index += 1) {
+      if (controller.signal.aborted) {
+        stopped = true;
+        break;
+      }
+      const file = pending[index];
+      setStatus(`${t("dataAdmin.phone.aiBusy")}: ${index + 1}/${pending.length} \xB7 ${file.name}`);
+      try {
+        const raw = await adminCall(dataApi, "phone", "readImage", { file: file.file });
+        const encoded = imageBase64(dataUrlFrom(raw));
+        if (!encoded) throw new Error("ollama.badImage");
+        const result = await transcribeImage(aiUrl, aiModel, encoded, controller.signal);
+        const items = [
+          { title: { zh: "", en: "" }, content: { zh: result.text, en: "", imageLink: file.name } }
+        ];
+        json = appendBookItems(json, items, bookTitle);
+        await writeTarget(json);
+        setContentJson(json);
+        if (result.empty) {
+          emptyCount += 1;
+          log.push(`${file.name}: ${t("dataAdmin.phone.aiNoText")}`);
+        } else {
+          succeeded += 1;
+        }
+      } catch (reason) {
+        if (controller.signal.aborted) {
+          stopped = true;
+          break;
+        }
+        failed += 1;
+        log.push(`${file.name}: ${errorMessage(reason)}`);
+      }
+      setProgress({ done: index + 1, total: pending.length });
+    }
+    aiAbortRef.current = null;
+    setAiRunning(false);
+    setOcrText(log.join("\n"));
+    setSavedFile(targetFile);
+    setStatus(
+      `${t("dataAdmin.phone.aiDone")}: ${succeeded}/${pending.length} \xB7 ${t("dataAdmin.phone.aiSkipped")}: ${skipped}` + (failed ? ` \xB7 ${t("dataAdmin.phone.aiFailed")}: ${failed}` : "") + (emptyCount ? ` \xB7 ${t("dataAdmin.phone.aiNoText")}: ${emptyCount}` : "") + (stopped ? ` \xB7 ${t("dataAdmin.phone.aiStopped")}` : "")
+    );
+    if (failed) setError(t("dataAdmin.phone.ocrSomeFailed"));
+  };
+  const stopAiOcr = () => {
+    aiAbortRef.current?.abort();
+    setStatus(t("dataAdmin.phone.aiStopped"));
+  };
   const saveJson = async () => {
     setBusy(true);
     setError("");
@@ -1905,7 +2215,15 @@ ${errorMessage(reason)}`.trim());
       onChange: setSelectedIp,
       style: { width: 200 }
     }
-  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadRelay() }, t("dataAdmin.phone.camera.recheck", "\u91CD\u65B0\u68C0\u67E5"))), relayUrl && /* @__PURE__ */ __OPENEDU_REACT__.createElement("pre", { style: { ...textareaStyle, marginTop: 12 } }, relayUrl), !relay && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { color: "#ff7875", fontSize: 12, marginTop: 12 } }, t("dataAdmin.phone.camera.noLan", t("dataAdmin.phone.camera.disconnected")), ": ", error)) : /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 12, flex: 1, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, placeholder: t("dataAdmin.phone.saveDir", "Directory"), value: dirInput, onChange: (event) => setDirInput(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadDirFn(dirInput) }, t("dataAdmin.phone.refresh", "\u5237\u65B0")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void openPath(dirPath) }, t("dataAdmin.phone.openFolder", "\u6253\u5F00\u76EE\u5F55"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(SelectAllButton, { label: t("dataAdmin.phone.extract", "OCR"), checked: selectedKeys.length === files.length && files.length > 0, onChange: (checked) => setSelectedKeys(checked ? files.map((file) => file.file) : []) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(Select, { value: ocrLang, options: OCR_LANGS, onChange: setOcrLang, style: { width: 160 } }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void doOcr(), disabled: busy || selectedKeys.length === 0 }, t("dataAdmin.phone.extract", "OCR"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.ocrNote")), progress.total > 0 && /* @__PURE__ */ __OPENEDU_REACT__.createElement(ProgressLine, { done: progress.done, total: progress.total, text: t("dataAdmin.phone.extractBusy", "OCR") }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(DataTable, { columns: fileColumns, rows: files, rowKey: (file) => file.file, selectedKeys, onSelectionChange: setSelectedKeys, empty: t("dataAdmin.phone.emptyDir", "No files") })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { width: 420, flexShrink: 0, display: "flex", flexDirection: "column", gap: 8, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadRelay() }, t("dataAdmin.phone.camera.recheck", "\u91CD\u65B0\u68C0\u67E5"))), relayUrl && /* @__PURE__ */ __OPENEDU_REACT__.createElement("pre", { style: { ...textareaStyle, marginTop: 12 } }, relayUrl), !relay && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { color: "#ff7875", fontSize: 12, marginTop: 12 } }, t("dataAdmin.phone.camera.noLan", t("dataAdmin.phone.camera.disconnected")), ": ", error)) : /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 12, flex: 1, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, placeholder: t("dataAdmin.phone.saveDir", "Directory"), value: dirInput, onChange: (event) => setDirInput(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void applySaveDir(), disabled: busy || aiRunning }, t("dataAdmin.phone.setSaveDir")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadDirFn(dirInput) }, t("dataAdmin.phone.refresh", "\u5237\u65B0")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void openPath(dirPath) }, t("dataAdmin.phone.openFolder", "\u6253\u5F00\u76EE\u5F55"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiModel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+    Select,
+    {
+      value: aiModel,
+      options: aiModels.map((item) => ({ value: item.name, label: item.name })),
+      onChange: setAiModel,
+      style: { width: 180 }
+    }
+  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadAiModels(), disabled: aiRunning }, t("dataAdmin.phone.aiRefreshModels")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void runAiOcr(), disabled: busy || aiRunning || !aiModel || selectedKeys.length === 0 }, t("dataAdmin.phone.aiExtract")), aiRunning && /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: stopAiOcr }, t("dataAdmin.phone.aiStop"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiUrl")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, value: aiUrl, onChange: (event) => setAiUrl(event.target.value) })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(SelectAllButton, { label: t("dataAdmin.phone.extract", "OCR"), checked: selectedKeys.length === files.length && files.length > 0, onChange: (checked) => setSelectedKeys(checked ? files.map((file) => file.file) : []) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(Select, { value: ocrLang, options: OCR_LANGS, onChange: setOcrLang, style: { width: 160 } }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void doOcr(), disabled: busy || aiRunning || selectedKeys.length === 0 }, t("dataAdmin.phone.extract", "OCR"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNote")), !aiModels.length && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNoModel")), progress.total > 0 && /* @__PURE__ */ __OPENEDU_REACT__.createElement(ProgressLine, { done: progress.done, total: progress.total, text: aiRunning ? t("dataAdmin.phone.aiBusy") : t("dataAdmin.phone.extractBusy", "OCR") }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(DataTable, { columns: fileColumns, rows: files, rowKey: (file) => file.file, selectedKeys, onSelectionChange: setSelectedKeys, empty: t("dataAdmin.phone.emptyDir", "No files") })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { width: 420, flexShrink: 0, display: "flex", flexDirection: "column", gap: 8, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(
     Select,
     {
       value: jsonKind === "data" ? "" : currentBook,
