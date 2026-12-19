@@ -1,22 +1,22 @@
 // plugins/data-admin-phone/manifest.json
 var manifest_default = {
   id: "data-admin-phone",
-  name: "Phone Files Admin",
+  name: "Text Recognition",
   nameI18n: {
-    "zh-CN": "\u624B\u673A\u6587\u4EF6",
-    "zh-TW": "\u624B\u6A5F\u6A94\u6848",
-    en: "Phone Files Admin"
+    "zh-CN": "\u6587\u5B57\u8BC6\u522B",
+    "zh-TW": "\u6587\u5B57\u8FA8\u8B58",
+    en: "Text Recognition"
   },
   version: "1.0.0",
   entitlement: "data-admin",
   publisher: "OpenEDU Labs",
-  description: "\u624B\u673A\u6587\u4EF6\uFF1A\u624B\u673A\u8FDE\u63A5\u3001\u6863\u6848\u4F20\u8F93\u3001\u56FE\u7247 OCR \u4E0E\u8BFE\u7A0B\u5E93\u7F16\u8F91\u3002",
+  description: "\u6307\u5B9A\u6587\u4EF6\u5939\u91CC\u7684\u56FE\u7247\u7528\u672C\u673A\u5927\u6A21\u578B\u9010\u5F20\u63D0\u53D6\u6587\u5B57\uFF0C\u7ED3\u679C\u53EF\u7F16\u8F91\u5E76\u5B58\u5230 openEDU/tmp\u3002",
   descriptionI18n: {
-    "zh-CN": "\u624B\u673A\u6587\u4EF6\uFF1A\u624B\u673A\u8FDE\u63A5\u3001\u6863\u6848\u4F20\u8F93\u3001\u56FE\u7247 OCR \u4E0E\u8BFE\u7A0B\u5E93\u7F16\u8F91\u3002",
-    "zh-TW": "\u624B\u6A5F\u6A94\u6848\uFF1A\u624B\u6A5F\u9023\u7DDA\u3001\u6A94\u6848\u50B3\u8F38\u3001\u5716\u7247 OCR \u8207\u8AB2\u7A0B\u5EAB\u7DE8\u8F2F\u3002",
-    en: "Manage phone connection, file transfer, image OCR and course library editing."
+    "zh-CN": "\u6307\u5B9A\u6587\u4EF6\u5939\u91CC\u7684\u56FE\u7247\u7528\u672C\u673A\u5927\u6A21\u578B\u9010\u5F20\u63D0\u53D6\u6587\u5B57\uFF0C\u7ED3\u679C\u53EF\u7F16\u8F91\u5E76\u5B58\u5230 openEDU/tmp\u3002",
+    "zh-TW": "\u6307\u5B9A\u8CC7\u6599\u593E\u88E1\u7684\u5716\u7247\u7528\u672C\u6A5F\u5927\u6A21\u578B\u9010\u5F35\u64F7\u53D6\u6587\u5B57\uFF0C\u7D50\u679C\u53EF\u7DE8\u8F2F\u4E26\u5B58\u5230 openEDU/tmp\u3002",
+    en: "Extract text from images in a local folder with a local vision model; edit results and save to openEDU/tmp."
   },
-  icon: "\u{1F4F1}",
+  icon: "\u{1F4DD}",
   downloads: 600,
   rating: 4.6,
   ratingCount: 12,
@@ -324,10 +324,6 @@ var legacyMessages = {
     "dataAdmin.phone.extractBusy": "\u63D0\u53D6\u4E2D\u2026",
     "dataAdmin.phone.extractDone": "\u652B\u53D6\u5B8C\u6210",
     "dataAdmin.phone.noImageSelected": "\u8BF7\u5148\u52FE\u9009\u8981\u505A\u6587\u5B57\u652B\u53D6\u7684\u56FE\u7247\u6587\u4EF6",
-    "dataAdmin.phone.dirHint": "\u52FE\u9009\u56FE\u7247\u540E\u70B9\u300C\u5F00\u59CB\u63D0\u53D6\u300D\uFF0C\u975E\u56FE\u7247\u6587\u4EF6\u4E0D\u53EF\u52FE\u9009",
-    "dataAdmin.phone.ocrLangSc": "\u7B80\u4F53\u4E2D\u6587 + \u82F1\u6587",
-    "dataAdmin.phone.ocrLangTc": "\u7E41\u9AD4\u4E2D\u6587 + \u82F1\u6587",
-    "dataAdmin.phone.ocrLangEn": "English",
     "dataAdmin.phone.cropRegion": "\u6846\u9009\u533A\u57DF",
     "dataAdmin.phone.cropTitle": "\u6846\u9009\u8BC6\u522B\u533A\u57DF",
     "dataAdmin.phone.cropHint": "\u5728\u56FE\u7247\u4E0A\u62D6\u52A8\u9009\u62E9\u6B63\u6587\uFF0C\u70B9\u300C\u4F7F\u7528\u6846\u9009\u300D\u540E\u53EA\u5BF9\u6846\u5185\u6587\u5B57\u8BC6\u522B",
@@ -351,53 +347,6 @@ var legacyMessages = {
     "dataAdmin.phone.loadOverwriteHint": "\u7F16\u8F91\u6846\u91CC\u6709\u672A\u4FDD\u5B58\u7684\u4FEE\u6539\uFF0C\u52A0\u8F7D\u6240\u9009\u4E66\u7684\u5185\u5BB9\u4F1A\u8986\u76D6\u5B83\u4EEC\u3002\u7EE7\u7EED\u5417\uFF1F",
     "dataAdmin.phone.continueLoad": "\u7EE7\u7EED\u52A0\u8F7D",
     "dataAdmin.phone.cancel": "\u53D6\u6D88",
-    "dataAdmin.phone.camera.title": "\u624B\u673A\u76F8\u673A",
-    "dataAdmin.phone.camera.step1": "\u7B2C 1 \u6B65\uFF1A\u624B\u673A\u548C\u7535\u8111\u8FDE\u540C\u4E00\u4E2A Wi-Fi",
-    "dataAdmin.phone.camera.step2": "\u7B2C 2 \u6B65\uFF1A\u7528\u624B\u673A\u626B\u4E0B\u9762\u7684\u4E8C\u7EF4\u7801\uFF08\u6216\u8F93\u5165\u7F51\u5740\uFF09",
-    "dataAdmin.phone.camera.step3": "\u7B2C 3 \u6B65\uFF1A\u5728\u624B\u673A\u4E0A\u5141\u8BB8\u76F8\u673A\u6743\u9650\uFF0C\u753B\u9762\u4F1A\u81EA\u52A8\u51FA\u73B0\u5728\u8FD9\u91CC",
-    "dataAdmin.phone.camera.urlLabel": "\u624B\u673A\u6D4F\u89C8\u5668\u6253\u5F00\u8FD9\u4E2A\u7F51\u5740\uFF1A",
-    "dataAdmin.phone.camera.waiting": "\u7B49\u5F85\u624B\u673A\u8FDE\u63A5\u2026",
-    "dataAdmin.phone.camera.connected": "\u5DF2\u8FDE\u63A5\u624B\u673A\u76F8\u673A",
-    "dataAdmin.phone.camera.disconnected": "\u8FDE\u63A5\u5DF2\u65AD\u5F00\uFF0C\u8BF7\u5237\u65B0\u624B\u673A\u9875\u9762\u91CD\u8BD5",
-    "dataAdmin.phone.camera.certHint": "\u624B\u673A\u6D4F\u89C8\u5668\u63D0\u793A\u300C\u4E0D\u5B89\u5168 / \u8BC1\u4E66\u65E0\u6548\u300D\u65F6\uFF1A\u70B9\u300C\u9AD8\u7EA7\u300D\u2192\u300C\u7EE7\u7EED\u8BBF\u95EE\u300D\u5373\u53EF\uFF0C\u8FD9\u662F\u672C\u673A\u81EA\u7B7E\u540D\u8BC1\u4E66\uFF0C\u5C5E\u6B63\u5E38\u73B0\u8C61",
-    "dataAdmin.phone.camera.httpsFailed": "\u8FDE\u63A5\u670D\u52A1\u542F\u52A8\u5931\u8D25\uFF0C\u8BF7\u91CD\u542F\u5E94\u7528\u91CD\u8BD5",
-    "dataAdmin.phone.camera.noVideo": "\u5C1A\u672A\u6536\u5230\u5F71\u50CF",
-    "dataAdmin.phone.camera.noLan": "\u7535\u8111\u8FD8\u6CA1\u68C0\u6D4B\u5230\u5C40\u57DF\u7F51\u5730\u5740\u3002\u8BF7\u8BA9\u7535\u8111\u8FDE\u4E0A Wi-Fi\uFF08\u6216\u6709\u7EBF\u7F51\u7EDC\uFF09\uFF0C\u518D\u70B9\u300C\u91CD\u65B0\u68C0\u6D4B\u300D\u3002\u624B\u673A\u4E0D\u80FD\u626B 127.0.0.1\u3002",
-    "dataAdmin.phone.camera.recheck": "\u91CD\u65B0\u68C0\u6D4B",
-    "dataAdmin.phone.camera.chooseIp": "\u8FDE\u4E0D\u4E0A\u65F6\uFF0C\u8BD5\u8BD5\u7535\u8111\u7684\u5176\u4ED6\u5730\u5740\uFF1A",
-    "dataAdmin.phone.camera.wifiHint": "\u624B\u673A\u548C\u7535\u8111\u5FC5\u987B\u8FDE\u540C\u4E00\u4E2A Wi-Fi",
-    "dataAdmin.phone.camera.rotate": "\u65CB\u8F6C 90\xB0",
-    "dataAdmin.phone.camera.resetRotation": "\u590D\u4F4D",
-    "dataAdmin.phone.camera.photo": "\u62CD\u7167",
-    "dataAdmin.phone.camera.record": "\u5F00\u59CB\u5F55\u50CF",
-    "dataAdmin.phone.camera.stopRecord": "\u505C\u6B62\u5F55\u50CF",
-    "dataAdmin.phone.camera.openFolder": "\u6253\u5F00\u5B58\u6863\u6587\u4EF6\u5939",
-    "dataAdmin.phone.camera.saved": "\u5DF2\u4FDD\u5B58",
-    "dataAdmin.phone.camera.needVideo": "\u8BF7\u5148\u8FDE\u63A5\u624B\u673A\u76F8\u673A",
-    "dataAdmin.phone.camera.tabConnect": "\u8FDE\u63A5",
-    "dataAdmin.phone.camera.tabVideo": "\u5F71\u50CF\u4E0E\u8BC6\u522B",
-    "dataAdmin.phone.camera.ocr": "\u8BC6\u522B\u753B\u9762\u6587\u5B57",
-    "dataAdmin.phone.camera.ocrBusy": "\u8BC6\u522B\u4E2D\u2026",
-    "dataAdmin.phone.camera.ocrEmpty": "\u672A\u8BC6\u522B\u5230\u6587\u5B57",
-    "dataAdmin.phone.camera.copyText": "\u590D\u5236",
-    "dataAdmin.phone.camera.saveText": "\u4FDD\u5B58\u6587\u5B57",
-    "dataAdmin.phone.camera.copied": "\u5DF2\u590D\u5236",
-    "dataAdmin.phone.camera.ocrTrad": "\u7E41\u9AD4\u8B58\u5225",
-    "dataAdmin.phone.camera.ocrFail": "\u8BC6\u522B\u5931\u8D25",
-    "dataAdmin.phone.camera.ocrLangSc": "\u7B80\u4F53\u4E2D\u6587",
-    "dataAdmin.phone.camera.ocrLangTc": "\u7E41\u9AD4\u4E2D\u6587",
-    "dataAdmin.phone.camera.ocrLangEn": "English",
-    "dataAdmin.phone.camera.ocrLowQuality": "\u8BC6\u522B\u8D28\u91CF\u504F\u4F4E\uFF0C\u8BF7\u628A\u6587\u5B57\u62CD\u5927\u3001\u62CD\u6B63\u3001\u5149\u7EBF\u5145\u8DB3\u540E\u518D\u8BD5",
-    "dataAdmin.phone.camera.ocrPhotoTitle": "\u4ECE\u7167\u7247\u6846\u9009\u8BC6\u522B",
-    "dataAdmin.phone.camera.ocrPhotoHint": "\u5148\u62CD\u4E00\u5F20\u7167\u7247\uFF0C\u5373\u53EF\u5728\u8FD9\u91CC\u6846\u9009\u8BC6\u522B",
-    "dataAdmin.phone.camera.ocrSelectHint": "\u5728\u7167\u7247\u4E0A\u62D6\u51FA\u8981\u8BC6\u522B\u7684\u533A\u57DF",
-    "dataAdmin.phone.camera.ocrRecognizeSel": "\u8BC6\u522B\u6240\u9009\u533A\u57DF",
-    "dataAdmin.phone.camera.ocrClearSel": "\u6E05\u9664\u9009\u533A",
-    "dataAdmin.phone.camera.pageTitle": "OpenEDU \u76F8\u673A\u8FDE\u63A5",
-    "dataAdmin.phone.camera.phoneStart": "\u5141\u8BB8\u76F8\u673A\u6743\u9650\u540E\uFF0C\u753B\u9762\u4F1A\u81EA\u52A8\u4F20\u5230\u7535\u8111",
-    "dataAdmin.phone.camera.phoneDenied": "\u76F8\u673A\u6743\u9650\u88AB\u62D2\u7EDD\uFF0C\u8BF7\u5728\u6D4F\u89C8\u5668\u8BBE\u7F6E\u91CC\u5141\u8BB8\u540E\u91CD\u8BD5",
-    "dataAdmin.phone.camera.phoneFailed": "\u65E0\u6CD5\u6253\u5F00\u76F8\u673A\uFF0C\u8BF7\u91CD\u8BD5",
-    "dataAdmin.phone.camera.phoneConnecting": "\u6B63\u5728\u8FDE\u63A5\u7535\u8111\u2026",
     "dataAdmin.oneDrive.title": "OneDrive \u8D44\u6599\u6D4F\u89C8",
     "dataAdmin.oneDrive.root": "\u76EE\u5F55",
     "dataAdmin.oneDrive.chooseRoot": "\u66F4\u6539\u76EE\u5F55",
@@ -696,10 +645,6 @@ var legacyMessages = {
     "dataAdmin.phone.extractBusy": "\u64F7\u53D6\u4E2D\u2026",
     "dataAdmin.phone.extractDone": "\u64F7\u53D6\u5B8C\u6210",
     "dataAdmin.phone.noImageSelected": "\u8ACB\u5148\u52FE\u9078\u8981\u505A\u6587\u5B57\u64F7\u53D6\u7684\u5716\u7247\u6A94\u6848",
-    "dataAdmin.phone.dirHint": "\u52FE\u9078\u5716\u7247\u5F8C\u9EDE\u300C\u958B\u59CB\u64F7\u53D6\u300D\uFF0C\u975E\u5716\u7247\u6A94\u6848\u4E0D\u53EF\u52FE\u9078",
-    "dataAdmin.phone.ocrLangSc": "\u7C21\u9AD4\u4E2D\u6587 + \u82F1\u6587",
-    "dataAdmin.phone.ocrLangTc": "\u7E41\u9AD4\u4E2D\u6587 + \u82F1\u6587",
-    "dataAdmin.phone.ocrLangEn": "English",
     "dataAdmin.phone.cropRegion": "\u6846\u9078\u5340\u57DF",
     "dataAdmin.phone.cropTitle": "\u6846\u9078\u8FA8\u8B58\u5340\u57DF",
     "dataAdmin.phone.cropHint": "\u5728\u5716\u7247\u4E0A\u62D6\u52D5\u9078\u64C7\u6B63\u6587\uFF0C\u9EDE\u300C\u4F7F\u7528\u6846\u9078\u300D\u5F8C\u53EA\u5C0D\u6846\u5167\u6587\u5B57\u8FA8\u8B58",
@@ -723,53 +668,6 @@ var legacyMessages = {
     "dataAdmin.phone.loadOverwriteHint": "\u7DE8\u8F2F\u6846\u88E1\u6709\u672A\u4FDD\u5B58\u7684\u4FEE\u6539\uFF0C\u8F09\u5165\u6240\u9078\u66F8\u7684\u5167\u5BB9\u6703\u8986\u84CB\u5B83\u5011\u3002\u7E7C\u7E8C\u55CE\uFF1F",
     "dataAdmin.phone.continueLoad": "\u7E7C\u7E8C\u8F09\u5165",
     "dataAdmin.phone.cancel": "\u53D6\u6D88",
-    "dataAdmin.phone.camera.title": "\u624B\u6A5F\u76F8\u6A5F",
-    "dataAdmin.phone.camera.step1": "\u7B2C 1 \u6B65\uFF1A\u624B\u6A5F\u548C\u96FB\u8166\u9023\u540C\u4E00\u500B Wi-Fi",
-    "dataAdmin.phone.camera.step2": "\u7B2C 2 \u6B65\uFF1A\u7528\u624B\u6A5F\u6383\u4E0B\u9762\u7684\u4E8C\u7DAD\u78BC\uFF08\u6216\u8F38\u5165\u7DB2\u5740\uFF09",
-    "dataAdmin.phone.camera.step3": "\u7B2C 3 \u6B65\uFF1A\u5728\u624B\u6A5F\u4E0A\u5141\u8A31\u76F8\u6A5F\u6B0A\u9650\uFF0C\u756B\u9762\u6703\u81EA\u52D5\u51FA\u73FE\u5728\u9019\u88E1",
-    "dataAdmin.phone.camera.urlLabel": "\u624B\u6A5F\u700F\u89BD\u5668\u6253\u958B\u9019\u500B\u7DB2\u5740\uFF1A",
-    "dataAdmin.phone.camera.waiting": "\u7B49\u5F85\u624B\u6A5F\u9023\u63A5\u2026",
-    "dataAdmin.phone.camera.connected": "\u5DF2\u9023\u63A5\u624B\u6A5F\u76F8\u6A5F",
-    "dataAdmin.phone.camera.disconnected": "\u9023\u63A5\u5DF2\u65B7\u958B\uFF0C\u8ACB\u91CD\u65B0\u6574\u7406\u624B\u6A5F\u9801\u9762\u91CD\u8A66",
-    "dataAdmin.phone.camera.certHint": "\u624B\u6A5F\u700F\u89BD\u5668\u63D0\u793A\u300C\u4E0D\u5B89\u5168 / \u6191\u8B49\u7121\u6548\u300D\u6642\uFF1A\u9EDE\u300C\u9032\u968E\u300D\u2192\u300C\u7E7C\u7E8C\u8A2A\u554F\u300D\u5373\u53EF\uFF0C\u9019\u662F\u672C\u6A5F\u81EA\u7C3D\u6191\u8B49\uFF0C\u5C6C\u6B63\u5E38\u73FE\u8C61",
-    "dataAdmin.phone.camera.httpsFailed": "\u9023\u63A5\u670D\u52D9\u555F\u52D5\u5931\u6557\uFF0C\u8ACB\u91CD\u555F\u61C9\u7528\u7A0B\u5F0F\u91CD\u8A66",
-    "dataAdmin.phone.camera.noVideo": "\u5C1A\u672A\u6536\u5230\u5F71\u50CF",
-    "dataAdmin.phone.camera.noLan": "\u96FB\u8166\u9084\u6C92\u6AA2\u6E2C\u5230\u5340\u57DF\u7DB2\u8DEF\u4F4D\u5740\u3002\u8ACB\u8B93\u96FB\u8166\u9023\u4E0A Wi-Fi\uFF08\u6216\u6709\u7DDA\u7DB2\u8DEF\uFF09\uFF0C\u518D\u9EDE\u300C\u91CD\u65B0\u6AA2\u6E2C\u300D\u3002\u624B\u6A5F\u4E0D\u80FD\u6383 127.0.0.1\u3002",
-    "dataAdmin.phone.camera.recheck": "\u91CD\u65B0\u6AA2\u6E2C",
-    "dataAdmin.phone.camera.chooseIp": "\u9023\u4E0D\u4E0A\u6642\uFF0C\u8A66\u8A66\u96FB\u8166\u7684\u5176\u4ED6\u4F4D\u5740\uFF1A",
-    "dataAdmin.phone.camera.wifiHint": "\u624B\u6A5F\u548C\u96FB\u8166\u5FC5\u9808\u9023\u540C\u4E00\u500B Wi-Fi",
-    "dataAdmin.phone.camera.rotate": "\u65CB\u8F49 90\xB0",
-    "dataAdmin.phone.camera.resetRotation": "\u91CD\u8A2D",
-    "dataAdmin.phone.camera.photo": "\u62CD\u7167",
-    "dataAdmin.phone.camera.record": "\u958B\u59CB\u9304\u5F71",
-    "dataAdmin.phone.camera.stopRecord": "\u505C\u6B62\u9304\u5F71",
-    "dataAdmin.phone.camera.openFolder": "\u6253\u958B\u5B58\u6A94\u8CC7\u6599\u593E",
-    "dataAdmin.phone.camera.saved": "\u5DF2\u4FDD\u5B58",
-    "dataAdmin.phone.camera.needVideo": "\u8ACB\u5148\u9023\u63A5\u624B\u6A5F\u76F8\u6A5F",
-    "dataAdmin.phone.camera.tabConnect": "\u9023\u63A5",
-    "dataAdmin.phone.camera.tabVideo": "\u5F71\u50CF\u8207\u8B58\u5225",
-    "dataAdmin.phone.camera.ocr": "\u8B58\u5225\u756B\u9762\u6587\u5B57",
-    "dataAdmin.phone.camera.ocrBusy": "\u8B58\u5225\u4E2D\u2026",
-    "dataAdmin.phone.camera.ocrEmpty": "\u672A\u8B58\u5225\u5230\u6587\u5B57",
-    "dataAdmin.phone.camera.copyText": "\u8907\u88FD",
-    "dataAdmin.phone.camera.saveText": "\u4FDD\u5B58\u6587\u5B57",
-    "dataAdmin.phone.camera.copied": "\u5DF2\u8907\u88FD",
-    "dataAdmin.phone.camera.ocrTrad": "\u7E41\u9AD4\u8B58\u5225",
-    "dataAdmin.phone.camera.ocrFail": "\u8B58\u5225\u5931\u6557",
-    "dataAdmin.phone.camera.ocrLangSc": "\u7C21\u9AD4\u4E2D\u6587",
-    "dataAdmin.phone.camera.ocrLangTc": "\u7E41\u9AD4\u4E2D\u6587",
-    "dataAdmin.phone.camera.ocrLangEn": "English",
-    "dataAdmin.phone.camera.ocrLowQuality": "\u8B58\u5225\u54C1\u8CEA\u504F\u4F4E\uFF0C\u8ACB\u628A\u6587\u5B57\u62CD\u5927\u3001\u62CD\u6B63\u3001\u5149\u7DDA\u5145\u8DB3\u5F8C\u518D\u8A66",
-    "dataAdmin.phone.camera.ocrPhotoTitle": "\u5F9E\u7167\u7247\u6846\u9078\u8B58\u5225",
-    "dataAdmin.phone.camera.ocrPhotoHint": "\u5148\u62CD\u4E00\u5F35\u7167\u7247\uFF0C\u5373\u53EF\u5728\u9019\u88E1\u6846\u9078\u8B58\u5225",
-    "dataAdmin.phone.camera.ocrSelectHint": "\u5728\u7167\u7247\u4E0A\u62D6\u51FA\u8981\u8B58\u5225\u7684\u5340\u57DF",
-    "dataAdmin.phone.camera.ocrRecognizeSel": "\u8B58\u5225\u6240\u9078\u5340\u57DF",
-    "dataAdmin.phone.camera.ocrClearSel": "\u6E05\u9664\u9078\u5340",
-    "dataAdmin.phone.camera.pageTitle": "OpenEDU \u76F8\u6A5F\u9023\u63A5",
-    "dataAdmin.phone.camera.phoneStart": "\u5141\u8A31\u76F8\u6A5F\u6B0A\u9650\u5F8C\uFF0C\u756B\u9762\u6703\u81EA\u52D5\u50B3\u5230\u96FB\u8166",
-    "dataAdmin.phone.camera.phoneDenied": "\u76F8\u6A5F\u6B0A\u9650\u88AB\u62D2\u7D55\uFF0C\u8ACB\u5728\u700F\u89BD\u5668\u8A2D\u5B9A\u88E1\u5141\u8A31\u5F8C\u91CD\u8A66",
-    "dataAdmin.phone.camera.phoneFailed": "\u7121\u6CD5\u6253\u958B\u76F8\u6A5F\uFF0C\u8ACB\u91CD\u8A66",
-    "dataAdmin.phone.camera.phoneConnecting": "\u6B63\u5728\u9023\u63A5\u96FB\u8166\u2026",
     "dataAdmin.oneDrive.title": "OneDrive \u8CC7\u6599\u700F\u89BD",
     "dataAdmin.oneDrive.root": "\u76EE\u9304",
     "dataAdmin.oneDrive.chooseRoot": "\u8B8A\u66F4\u76EE\u9304",
@@ -1068,10 +966,6 @@ var legacyMessages = {
     "dataAdmin.phone.extractBusy": "Extracting\u2026",
     "dataAdmin.phone.extractDone": "Extraction finished",
     "dataAdmin.phone.noImageSelected": "Select image files for text extraction first",
-    "dataAdmin.phone.dirHint": 'Tick images then click "Extract text"; non-image files cannot be selected',
-    "dataAdmin.phone.ocrLangSc": "Simplified Chinese + English",
-    "dataAdmin.phone.ocrLangTc": "Traditional Chinese + English",
-    "dataAdmin.phone.ocrLangEn": "English",
     "dataAdmin.phone.cropRegion": "Select region",
     "dataAdmin.phone.cropTitle": "Select OCR region",
     "dataAdmin.phone.cropHint": "Drag on the image to select the text area; only the selection will be recognized",
@@ -1095,53 +989,6 @@ var legacyMessages = {
     "dataAdmin.phone.loadOverwriteHint": "There are unsaved edits; loading the selected book will overwrite them. Continue?",
     "dataAdmin.phone.continueLoad": "Continue",
     "dataAdmin.phone.cancel": "Cancel",
-    "dataAdmin.phone.camera.title": "Phone Camera",
-    "dataAdmin.phone.camera.step1": "Step 1: Connect your phone to the same Wi-Fi as this computer",
-    "dataAdmin.phone.camera.step2": "Step 2: Scan the QR code below (or type the URL) on your phone",
-    "dataAdmin.phone.camera.step3": "Step 3: Allow camera access on the phone; the picture appears here automatically",
-    "dataAdmin.phone.camera.urlLabel": "Open this URL in the phone browser:",
-    "dataAdmin.phone.camera.waiting": "Waiting for your phone\u2026",
-    "dataAdmin.phone.camera.connected": "Phone camera connected",
-    "dataAdmin.phone.camera.disconnected": "Disconnected. Refresh the phone page and try again",
-    "dataAdmin.phone.camera.certHint": 'If the phone browser warns about an invalid certificate: tap "Advanced" \u2192 "Proceed". This is a self-signed certificate generated on this computer \u2014 it is normal',
-    "dataAdmin.phone.camera.httpsFailed": "Failed to start the relay service. Restart the app and try again",
-    "dataAdmin.phone.camera.noVideo": "No video yet",
-    "dataAdmin.phone.camera.noLan": 'No LAN address detected on this computer. Connect the computer to Wi-Fi (or Ethernet), then tap "Recheck". A phone can never open 127.0.0.1.',
-    "dataAdmin.phone.camera.recheck": "Recheck",
-    "dataAdmin.phone.camera.chooseIp": "If the phone cannot connect, try another address of this computer:",
-    "dataAdmin.phone.camera.wifiHint": "The phone and the computer must be on the same Wi-Fi",
-    "dataAdmin.phone.camera.rotate": "Rotate 90\xB0",
-    "dataAdmin.phone.camera.resetRotation": "Reset",
-    "dataAdmin.phone.camera.photo": "Take photo",
-    "dataAdmin.phone.camera.record": "Start recording",
-    "dataAdmin.phone.camera.stopRecord": "Stop recording",
-    "dataAdmin.phone.camera.openFolder": "Open captures folder",
-    "dataAdmin.phone.camera.saved": "Saved",
-    "dataAdmin.phone.camera.needVideo": "Connect the phone camera first",
-    "dataAdmin.phone.camera.tabConnect": "Connect",
-    "dataAdmin.phone.camera.tabVideo": "Video & OCR",
-    "dataAdmin.phone.camera.ocr": "Recognize text",
-    "dataAdmin.phone.camera.ocrBusy": "Recognizing\u2026",
-    "dataAdmin.phone.camera.ocrEmpty": "No text found",
-    "dataAdmin.phone.camera.copyText": "Copy",
-    "dataAdmin.phone.camera.saveText": "Save text",
-    "dataAdmin.phone.camera.copied": "Copied",
-    "dataAdmin.phone.camera.ocrTrad": "Traditional Chinese",
-    "dataAdmin.phone.camera.ocrFail": "Recognition failed",
-    "dataAdmin.phone.camera.ocrLangSc": "Simplified + English",
-    "dataAdmin.phone.camera.ocrLangTc": "Traditional + English",
-    "dataAdmin.phone.camera.ocrLangEn": "English only",
-    "dataAdmin.phone.camera.ocrLowQuality": "Low recognition quality. Hold text larger, straight and well-lit, then try again",
-    "dataAdmin.phone.camera.ocrPhotoTitle": "Select & recognize from photo",
-    "dataAdmin.phone.camera.ocrPhotoHint": "Take a photo first, then select an area here to recognize",
-    "dataAdmin.phone.camera.ocrSelectHint": "Drag on the photo to select the text area",
-    "dataAdmin.phone.camera.ocrRecognizeSel": "Recognize selection",
-    "dataAdmin.phone.camera.ocrClearSel": "Clear",
-    "dataAdmin.phone.camera.pageTitle": "OpenEDU Camera",
-    "dataAdmin.phone.camera.phoneStart": "Allow camera access and the live video will show up on your computer",
-    "dataAdmin.phone.camera.phoneDenied": "Camera permission denied. Allow it in browser settings and retry",
-    "dataAdmin.phone.camera.phoneFailed": "Could not open the camera. Please try again",
-    "dataAdmin.phone.camera.phoneConnecting": "Connecting to the computer\u2026",
     "dataAdmin.oneDrive.title": "OneDrive Browser",
     "dataAdmin.oneDrive.root": "Folder",
     "dataAdmin.oneDrive.chooseRoot": "Change folder",
@@ -1221,9 +1068,9 @@ var messages = {
     "dataAdmin.menu.voice": "\u8BED\u97F3\u7BA1\u7406",
     "dataAdmin.desc.voice": "\u6279\u91CF\u751F\u6210\u8BFE\u7A0B\u6717\u8BFB\u97F3\u9891\uFF0C\u5E76\u53EF\u5373\u65F6\u8BD5\u542C\u3002",
     "dataAdmin.title.voice": "\u8BFE\u7A0B\u8BED\u97F3\u7BA1\u7406",
-    "dataAdmin.menu.phone": "\u624B\u673A\u6587\u4EF6",
-    "dataAdmin.desc.phone": "\u624B\u673A\u8FDE\u63A5\u3001\u6863\u6848\u4F20\u8F93\u3001\u56FE\u7247 OCR \u4E0E\u8BFE\u7A0B\u5E93\u7F16\u8F91\u3002",
-    "dataAdmin.title.phone": "\u624B\u673A\u6587\u4EF6\u7BA1\u7406",
+    "dataAdmin.menu.phone": "\u6587\u5B57\u8BC6\u522B",
+    "dataAdmin.desc.phone": "\u6307\u5B9A\u6587\u4EF6\u5939\u91CC\u7684\u56FE\u7247\u7528\u672C\u673A\u5927\u6A21\u578B\u9010\u5F20\u63D0\u53D6\u6587\u5B57\uFF0C\u7ED3\u679C\u53EF\u7F16\u8F91\u5E76\u5B58\u5230 openEDU/tmp\u3002",
+    "dataAdmin.title.phone": "\u6587\u5B57\u8BC6\u522B",
     "dataAdmin.menu.onedrive": "OneDrive \u6D4F\u89C8",
     "dataAdmin.desc.onedrive": "\u53EA\u8BFB\u6D4F\u89C8 OneDrive \u672C\u5730\u540C\u6B65\u76EE\u5F55\u3002",
     "dataAdmin.title.onedrive": "OneDrive \u8D44\u6599\u6D4F\u89C8",
@@ -1238,10 +1085,8 @@ var messages = {
     "dataAdmin.oneDrive.rootChangeFailed": "\u66F4\u6539\u76EE\u5F55\u5931\u8D25",
     "dataAdmin.oneDrive.openDevOnly": "\u5F53\u524D\u73AF\u5883\u53EA\u8FD4\u56DE\u8DEF\u5F84\uFF0C\u4E0D\u4F1A\u8C03\u7528\u7CFB\u7EDF\u7A0B\u5E8F\u3002",
     "dataAdmin.phone.openDevOnly": "\u5F53\u524D\u73AF\u5883\u53EA\u8FD4\u56DE\u8DEF\u5F84\uFF0C\u4E0D\u4F1A\u8C03\u7528\u7CFB\u7EDF\u6587\u4EF6\u7BA1\u7406\u5668\u3002",
-    "dataAdmin.phone.ocrSomeFailed": "\u90E8\u5206\u56FE\u7247\u8BC6\u522B\u5931\u8D25\uFF0C\u8BE6\u60C5\u89C1\u4E0B\u65B9\u7ED3\u679C\u3002",
+    "dataAdmin.phone.aiSomeFailed": "\u90E8\u5206\u56FE\u7247\u8BC6\u522B\u5931\u8D25\uFF0C\u8BE6\u60C5\u89C1\u4E0B\u65B9\u6E05\u5355\u3002",
     "dataAdmin.videos.capabilityNote": "\u5728\u7EBF\u641C\u7D22\u3001\u5BFC\u5165\u4E0E\u6293\u5B57\u5E55\u4F9D\u8D56\u540E\u7AEF yt-dlp\uFF1B\u7F3A\u5931\u65F6\u540E\u7AEF\u4F1A\u8FD4\u56DE\u660E\u786E\u9519\u8BEF\u3002",
-    "dataAdmin.phone.ocrNote": "OCR \u4F9D\u8D56\u540E\u7AEF tesseract\uFF1B\u7F3A\u5931\u65F6\u540E\u7AEF\u4F1A\u8FD4\u56DE\u660E\u786E\u9519\u8BEF\u3002",
-    "dataAdmin.phone.relayDevNote": "dev \u73AF\u5883\u6CA1\u6709 relay/\u6444\u50CF\u5934\u80FD\u529B\uFF0C\u8FD9\u91CC\u53EA\u663E\u793A\u540E\u7AEF\u8FD4\u56DE\u7684\u72B6\u6001\u4E0E\u8DEF\u5F84\u3002",
     "dataAdmin.phone.setSaveDir": "\u6307\u5B9A\u6587\u4EF6\u5939",
     "dataAdmin.phone.saveDirSet": "\u5DF2\u6307\u5B9A\u6587\u4EF6\u5939",
     "dataAdmin.phone.saveDirFail": "\u6307\u5B9A\u6587\u4EF6\u5939\u5931\u8D25",
@@ -1259,7 +1104,14 @@ var messages = {
     "dataAdmin.phone.aiFailed": "\u5931\u8D25",
     "dataAdmin.phone.aiNoText": "\u65E0\u6587\u5B57",
     "dataAdmin.phone.aiStopped": "\u5DF2\u505C\u6B62",
-    "dataAdmin.phone.aiNote": "AI \u8BC6\u522B\u4F7F\u7528\u539F\u56FE\u3001temperature 0 \u4E0E\u9010\u5B57\u8F6C\u5199\u63D0\u793A\uFF0C\u7ED3\u679C\u9010\u5F20\u5199\u8FDB\u6240\u9009 content.json\uFF1B\u4E2D\u65AD\u540E\u518D\u6B21\u70B9\u51FB\u4F1A\u8DF3\u8FC7\u5DF2\u5B8C\u6210\u56FE\u7247\u3002",
+    "dataAdmin.phone.aiNote": "AI \u8BC6\u522B\u4F7F\u7528\u539F\u56FE\u3001temperature 0 \u4E0E\u9010\u5B57\u8F6C\u5199\u63D0\u793A\uFF1B\u7ED3\u679C\u9010\u5F20\u5199\u5165 openEDU/tmp/<\u76EE\u5F55\u540D>.json\uFF0C\u53F3\u4FA7\u6587\u5B57\u53EF\u76F4\u63A5\u4FEE\u6539\uFF0C\u6539\u5B8C\u70B9\u300C\u4FDD\u5B58 JSON\u300D\u5199\u56DE\u540C\u4E00\u6587\u4EF6\u3002\u4E2D\u65AD\u540E\u518D\u6B21\u70B9\u51FB\u4F1A\u8DF3\u8FC7\u5DF2\u5B8C\u6210\u56FE\u7247\u3002",
+    "dataAdmin.phone.aiSelectAll": "\u5168\u9009\u56FE\u7247",
+    "dataAdmin.phone.aiResultTitle": "\u652B\u53D6\u6587\u5B57\uFF08\u53EF\u76F4\u63A5\u4FEE\u6539\uFF09",
+    "dataAdmin.phone.aiUpdated": "\u5DF2\u66F4\u65B0\u6761\u76EE",
+    "dataAdmin.phone.aiUnmatched": "\u672A\u5339\u914D\u7684\u56FE\u7247\u540D",
+    "dataAdmin.phone.aiReload": "\u91CD\u65B0\u8F7D\u5165",
+    "dataAdmin.phone.aiClear": "\u6E05\u7A7A\u6587\u5B57",
+    "dataAdmin.phone.aiLoadFailed": "\u8BFB\u53D6\u7ED3\u679C\u5931\u8D25",
     "dataAdmin.voice.capabilityNote": "\u6279\u91CF\u751F\u6210\u4F9D\u8D56\u540E\u7AEF\u4ECE desktop/node_modules \u52A8\u6001\u52A0\u8F7D msedge-tts\uFF08\u7CA4\u8BED\u8FD8\u9700 opencc-js\uFF09\uFF1B\u7F3A\u5931\u65F6\u540E\u7AEF\u4F1A\u8FD4\u56DE\u660E\u786E\u9519\u8BEF\u3002"
   },
   "zh-TW": {
@@ -1317,9 +1169,9 @@ var messages = {
     "dataAdmin.menu.voice": "\u8A9E\u97F3\u7BA1\u7406",
     "dataAdmin.desc.voice": "\u6279\u6B21\u7522\u751F\u8AB2\u7A0B\u6717\u8B80\u97F3\u8A0A\uFF0C\u4E26\u53EF\u5373\u6642\u8A66\u807D\u3002",
     "dataAdmin.title.voice": "\u8AB2\u7A0B\u8A9E\u97F3\u7BA1\u7406",
-    "dataAdmin.menu.phone": "\u624B\u6A5F\u6A94\u6848",
-    "dataAdmin.desc.phone": "\u624B\u6A5F\u9023\u7DDA\u3001\u6A94\u6848\u50B3\u8F38\u3001\u5716\u7247 OCR \u8207\u8AB2\u7A0B\u5EAB\u7DE8\u8F2F\u3002",
-    "dataAdmin.title.phone": "\u624B\u6A5F\u6A94\u6848\u7BA1\u7406",
+    "dataAdmin.menu.phone": "\u6587\u5B57\u8FA8\u8B58",
+    "dataAdmin.desc.phone": "\u6307\u5B9A\u8CC7\u6599\u593E\u88E1\u7684\u5716\u7247\u7528\u672C\u6A5F\u5927\u6A21\u578B\u9010\u5F35\u64F7\u53D6\u6587\u5B57\uFF0C\u7D50\u679C\u53EF\u7DE8\u8F2F\u4E26\u5B58\u5230 openEDU/tmp\u3002",
+    "dataAdmin.title.phone": "\u6587\u5B57\u8FA8\u8B58",
     "dataAdmin.menu.onedrive": "OneDrive \u700F\u89BD",
     "dataAdmin.desc.onedrive": "\u552F\u8B80\u700F\u89BD OneDrive \u672C\u6A5F\u540C\u6B65\u76EE\u9304\u3002",
     "dataAdmin.title.onedrive": "OneDrive \u8CC7\u6599\u700F\u89BD",
@@ -1334,10 +1186,8 @@ var messages = {
     "dataAdmin.oneDrive.rootChangeFailed": "\u8B8A\u66F4\u76EE\u9304\u5931\u6557",
     "dataAdmin.oneDrive.openDevOnly": "\u76EE\u524D\u74B0\u5883\u53EA\u56DE\u50B3\u8DEF\u5F91\uFF0C\u4E0D\u6703\u547C\u53EB\u7CFB\u7D71\u7A0B\u5F0F\u3002",
     "dataAdmin.phone.openDevOnly": "\u76EE\u524D\u74B0\u5883\u53EA\u56DE\u50B3\u8DEF\u5F91\uFF0C\u4E0D\u6703\u547C\u53EB\u7CFB\u7D71\u6A94\u6848\u7BA1\u7406\u54E1\u3002",
-    "dataAdmin.phone.ocrSomeFailed": "\u90E8\u5206\u5716\u7247\u8FA8\u8B58\u5931\u6557\uFF0C\u8A73\u60C5\u8ACB\u898B\u4E0B\u65B9\u7D50\u679C\u3002",
+    "dataAdmin.phone.aiSomeFailed": "\u90E8\u5206\u5716\u7247\u8FA8\u8B58\u5931\u6557\uFF0C\u8A73\u60C5\u8ACB\u898B\u4E0B\u65B9\u6E05\u55AE\u3002",
     "dataAdmin.videos.capabilityNote": "\u7DDA\u4E0A\u641C\u5C0B\u3001\u532F\u5165\u8207\u6293\u5B57\u5E55\u4F9D\u8CF4\u5F8C\u7AEF yt-dlp\uFF1B\u7F3A\u5931\u6642\u5F8C\u7AEF\u6703\u56DE\u50B3\u660E\u78BA\u932F\u8AA4\u3002",
-    "dataAdmin.phone.ocrNote": "OCR \u4F9D\u8CF4\u5F8C\u7AEF tesseract\uFF1B\u7F3A\u5931\u6642\u5F8C\u7AEF\u6703\u56DE\u50B3\u660E\u78BA\u932F\u8AA4\u3002",
-    "dataAdmin.phone.relayDevNote": "dev \u74B0\u5883\u6C92\u6709 relay/\u651D\u5F71\u6A5F\u80FD\u529B\uFF0C\u9019\u88E1\u53EA\u986F\u793A\u5F8C\u7AEF\u56DE\u50B3\u7684\u72C0\u614B\u8207\u8DEF\u5F91\u3002",
     "dataAdmin.phone.setSaveDir": "\u6307\u5B9A\u8CC7\u6599\u593E",
     "dataAdmin.phone.saveDirSet": "\u5DF2\u6307\u5B9A\u8CC7\u6599\u593E",
     "dataAdmin.phone.saveDirFail": "\u6307\u5B9A\u8CC7\u6599\u593E\u5931\u6557",
@@ -1355,7 +1205,14 @@ var messages = {
     "dataAdmin.phone.aiFailed": "\u5931\u6557",
     "dataAdmin.phone.aiNoText": "\u7121\u6587\u5B57",
     "dataAdmin.phone.aiStopped": "\u5DF2\u505C\u6B62",
-    "dataAdmin.phone.aiNote": "AI \u8FA8\u8B58\u4F7F\u7528\u539F\u5716\u3001temperature 0 \u8207\u9010\u5B57\u8F49\u5BEB\u63D0\u793A\uFF0C\u7D50\u679C\u9010\u5F35\u5BEB\u5165\u6240\u9078 content.json\uFF1B\u4E2D\u65B7\u5F8C\u518D\u6B21\u9EDE\u64CA\u6703\u7565\u904E\u5DF2\u5B8C\u6210\u5716\u7247\u3002",
+    "dataAdmin.phone.aiNote": "AI \u8FA8\u8B58\u4F7F\u7528\u539F\u5716\u3001temperature 0 \u8207\u9010\u5B57\u8F49\u5BEB\u63D0\u793A\uFF1B\u7D50\u679C\u9010\u5F35\u5BEB\u5165 openEDU/tmp/<\u76EE\u9304\u540D>.json\uFF0C\u53F3\u5074\u6587\u5B57\u53EF\u76F4\u63A5\u4FEE\u6539\uFF0C\u6539\u5B8C\u9EDE\u300C\u4FDD\u5B58 JSON\u300D\u5BEB\u56DE\u540C\u4E00\u6A94\u6848\u3002\u4E2D\u65B7\u5F8C\u518D\u6B21\u9EDE\u64CA\u6703\u7565\u904E\u5DF2\u5B8C\u6210\u5716\u7247\u3002",
+    "dataAdmin.phone.aiSelectAll": "\u5168\u9078\u5716\u7247",
+    "dataAdmin.phone.aiResultTitle": "\u64F7\u53D6\u6587\u5B57\uFF08\u53EF\u76F4\u63A5\u4FEE\u6539\uFF09",
+    "dataAdmin.phone.aiUpdated": "\u5DF2\u66F4\u65B0\u9805\u76EE",
+    "dataAdmin.phone.aiUnmatched": "\u672A\u5C0D\u61C9\u7684\u5716\u7247\u540D",
+    "dataAdmin.phone.aiReload": "\u91CD\u65B0\u8F09\u5165",
+    "dataAdmin.phone.aiClear": "\u6E05\u7A7A\u6587\u5B57",
+    "dataAdmin.phone.aiLoadFailed": "\u8B80\u53D6\u7D50\u679C\u5931\u6557",
     "dataAdmin.voice.capabilityNote": "\u6279\u6B21\u751F\u6210\u4F9D\u8CF4\u5F8C\u7AEF\u5F9E desktop/node_modules \u52D5\u614B\u8F09\u5165 msedge-tts\uFF08\u7CB5\u8A9E\u9084\u9700 opencc-js\uFF09\uFF1B\u7F3A\u5931\u6642\u5F8C\u7AEF\u6703\u56DE\u50B3\u660E\u78BA\u932F\u8AA4\u3002"
   },
   en: {
@@ -1413,9 +1270,9 @@ var messages = {
     "dataAdmin.menu.voice": "Voice",
     "dataAdmin.desc.voice": "Batch-generate course narration and preview voices instantly.",
     "dataAdmin.title.voice": "Course Voice Manager",
-    "dataAdmin.menu.phone": "Phone Files",
-    "dataAdmin.desc.phone": "Phone connection, transfers, image OCR and course library editing.",
-    "dataAdmin.title.phone": "Phone File Manager",
+    "dataAdmin.menu.phone": "Text Recognition",
+    "dataAdmin.desc.phone": "Extract text from images in a local folder with a local vision model; edit results and save to openEDU/tmp.",
+    "dataAdmin.title.phone": "Text Recognition",
     "dataAdmin.menu.onedrive": "OneDrive Browser",
     "dataAdmin.desc.onedrive": "Read-only browser for the local OneDrive sync folder.",
     "dataAdmin.title.onedrive": "OneDrive Browser",
@@ -1430,10 +1287,8 @@ var messages = {
     "dataAdmin.oneDrive.rootChangeFailed": "Failed to change folder",
     "dataAdmin.oneDrive.openDevOnly": "This environment returns the path only; no system app is launched.",
     "dataAdmin.phone.openDevOnly": "This environment returns the path only; no system file manager is launched.",
-    "dataAdmin.phone.ocrSomeFailed": "Some images failed OCR; see the details below.",
+    "dataAdmin.phone.aiSomeFailed": "Some images failed recognition; see the list below.",
     "dataAdmin.videos.capabilityNote": "Online search, import and transcript fetching need backend yt-dlp; the backend returns a clear error when it is missing.",
-    "dataAdmin.phone.ocrNote": "OCR needs backend tesseract; the backend returns a clear error when it is missing.",
-    "dataAdmin.phone.relayDevNote": "The dev environment has no relay/camera capability; only backend status and paths are shown here.",
     "dataAdmin.phone.setSaveDir": "Set folder",
     "dataAdmin.phone.saveDirSet": "Folder set",
     "dataAdmin.phone.saveDirFail": "Could not set folder",
@@ -1451,7 +1306,14 @@ var messages = {
     "dataAdmin.phone.aiFailed": "failed",
     "dataAdmin.phone.aiNoText": "no text",
     "dataAdmin.phone.aiStopped": "Stopped",
-    "dataAdmin.phone.aiNote": "AI extraction sends the original image with temperature 0 and a strict transcription prompt. Each result is written to the selected content.json immediately; clicking again resumes by skipping finished images.",
+    "dataAdmin.phone.aiNote": 'AI extraction sends the original image with temperature 0 and a strict transcription prompt. Each result is written to openEDU/tmp/<folder>.json; edit the text on the right and click "Save JSON" to write it back. Clicking again resumes by skipping finished images.',
+    "dataAdmin.phone.aiSelectAll": "Select all images",
+    "dataAdmin.phone.aiResultTitle": "Extracted text (editable)",
+    "dataAdmin.phone.aiUpdated": "updated",
+    "dataAdmin.phone.aiUnmatched": "unmatched",
+    "dataAdmin.phone.aiReload": "Reload",
+    "dataAdmin.phone.aiClear": "Clear text",
+    "dataAdmin.phone.aiLoadFailed": "Could not read result",
     "dataAdmin.voice.capabilityNote": "Batch generation needs backend msedge-tts loaded from desktop/node_modules (Cantonese also needs opencc-js); the backend returns a clear error when either is missing."
   }
 };
@@ -1520,9 +1382,6 @@ async function adminCall(api, namespace, action, params) {
 }
 function asRecord(value) {
   return value && typeof value === "object" ? value : {};
-}
-function asArray(value) {
-  return Array.isArray(value) ? value : [];
 }
 function asString(value, fallback = "") {
   return typeof value === "string" ? value : value === void 0 || value === null ? fallback : String(value);
@@ -1638,6 +1497,19 @@ function appendBookItems(jsonText, newItems, bookTitle) {
     2
   );
 }
+function extractItems(parsed) {
+  const valid = (entry) => !!entry && typeof entry === "object";
+  if (Array.isArray(parsed)) return parsed.filter(valid);
+  const chapters = asRecord(parsed).chapters;
+  if (!Array.isArray(chapters)) return [];
+  return chapters.flatMap((chapter) => {
+    const content = asRecord(chapter).content;
+    return Array.isArray(content) ? content.filter(valid) : [];
+  });
+}
+function itemImageLink(item) {
+  return asString(asRecord(item.content).imageLink ?? item.imageLink);
+}
 function collectDoneImages(jsonText) {
   const done = /* @__PURE__ */ new Set();
   let parsed;
@@ -1646,19 +1518,48 @@ function collectDoneImages(jsonText) {
   } catch {
     return done;
   }
-  const chapters = asRecord(parsed).chapters;
-  const items = Array.isArray(parsed) ? parsed : (Array.isArray(chapters) ? chapters : []).flatMap((chapter) => {
-    const content = asRecord(chapter).content;
-    return Array.isArray(content) ? content : [];
-  });
-  const add = (value) => {
-    asString(value).split(",").map((name) => name.trim()).filter(Boolean).forEach((name) => done.add(name));
-  };
-  items.forEach((item) => {
-    const row = asRecord(item);
-    add(asRecord(row.content).imageLink ?? row.imageLink);
+  extractItems(parsed).forEach((item) => {
+    itemImageLink(item).split(",").map((name) => name.trim()).filter(Boolean).forEach((name) => done.add(name));
   });
   return done;
+}
+function renderEditableText(jsonText) {
+  let parsed;
+  try {
+    parsed = JSON.parse(jsonText);
+  } catch {
+    return "";
+  }
+  return extractItems(parsed).map((item) => `### ${itemImageLink(item)}
+${asString(asRecord(item.content).zh ?? item.zh)}`).filter((block) => block !== "### \n").join("\n\n");
+}
+function applyEditableText(jsonText, edited) {
+  const blocks = /* @__PURE__ */ new Map();
+  const parts = edited.split(/^###[ \t]+(.+?)[ \t]*$/m);
+  for (let index = 1; index < parts.length; index += 2) {
+    const name = parts[index].trim();
+    if (name) blocks.set(name, (parts[index + 1] ?? "").replace(/^\r?\n/, "").replace(/\s+$/, ""));
+  }
+  let parsed;
+  try {
+    parsed = JSON.parse(jsonText);
+  } catch {
+    parsed = { chapters: [{ content: [] }] };
+  }
+  const items = extractItems(parsed);
+  let updated = 0;
+  items.forEach((item) => {
+    const link = itemImageLink(item);
+    if (!blocks.has(link)) return;
+    asRecord(item.content).zh = blocks.get(link) ?? "";
+    updated += 1;
+  });
+  const known = new Set(items.map(itemImageLink));
+  return {
+    json: JSON.stringify(parsed, null, 2),
+    updated,
+    unmatched: [...blocks.keys()].filter((name) => !known.has(name))
+  };
 }
 function readSetting(key, fallback) {
   try {
@@ -1806,38 +1707,8 @@ function ProgressLine({ done, total, text }) {
   const percent = total > 0 ? Math.round(done / total * 100) : 0;
   return /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { fontSize: 12, flexShrink: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { marginBottom: 3 } }, text || `${done} / ${total}`), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { height: 6, borderRadius: 3, background: "rgba(128,128,128,.2)", overflow: "hidden" } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { height: "100%", width: `${percent}%`, background: "#1677ff" } })));
 }
-function Tabs({
-  tabs,
-  active,
-  onChange
-}) {
-  return /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 4, borderBottom: "1px solid rgba(128,128,128,.22)", flexShrink: 0 } }, tabs.map((tab) => /* @__PURE__ */ __OPENEDU_REACT__.createElement(
-    "button",
-    {
-      key: tab.value,
-      type: "button",
-      onClick: () => onChange(tab.value),
-      style: {
-        border: "none",
-        borderBottom: active === tab.value ? "2px solid #1677ff" : "2px solid transparent",
-        background: "transparent",
-        color: "inherit",
-        padding: "6px 14px",
-        cursor: "pointer",
-        fontSize: 13,
-        fontWeight: active === tab.value ? 600 : 400
-      }
-    },
-    tab.label
-  )));
-}
 
 // shared/dataAdmin/PhonePage.tsx
-var OCR_LANGS = [
-  { value: "chi_tra+eng", label: "\u7E41\u4F53\u4E2D\u6587 + English" },
-  { value: "chi_sim+eng", label: "\u7B80\u4F53\u4E2D\u6587 + English" },
-  { value: "eng", label: "English" }
-];
 var IMAGE_RE = /\.(png|jpe?g|webp|bmp)$/i;
 function normalizeFile(value) {
   const row = asRecord(value);
@@ -1860,24 +1731,16 @@ function dataUrlFrom(value) {
   return pickText(value, "dataUrl", "dataURL", "url") || pickText(nested, "dataUrl", "dataURL", "url");
 }
 function PhonePage({ dataApi, t }) {
-  const [tab, setTab] = useState("connect");
-  const [phoneState, setPhoneState] = useState(null);
-  const [relay, setRelay] = useState(null);
-  const [selectedIp, setSelectedIp] = useState("");
   const [dirPath, setDirPath] = useState("");
   const [dirInput, setDirInput] = useState("");
   const [files, setFiles] = useState([]);
   const [thumbs, setThumbs] = useState({});
   const thumbRequested = useRef(/* @__PURE__ */ new Set());
   const [selectedKeys, setSelectedKeys] = useState([]);
-  const [ocrLang, setOcrLang] = useState(OCR_LANGS[0].value);
-  const [ocrText, setOcrText] = useState("");
-  const [progress, setProgress] = useState({ done: 0, total: 0 });
-  const [chapters, setChapters] = useState([]);
-  const [currentBook, setCurrentBook] = useState("");
   const [contentJson, setContentJson] = useState("");
-  const [dataJson, setDataJson] = useState("");
-  const [jsonKind, setJsonKind] = useState("content");
+  const [editableText, setEditableText] = useState("");
+  const [logText, setLogText] = useState("");
+  const [progress, setProgress] = useState({ done: 0, total: 0 });
   const [savedFile, setSavedFile] = useState("");
   const [zoomOpen, setZoomOpen] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -1888,14 +1751,17 @@ function PhonePage({ dataApi, t }) {
   const [aiUrl, setAiUrl] = useState(() => readSetting(AI_URL_KEY, DEFAULT_OLLAMA_URL));
   const [aiRunning, setAiRunning] = useState(false);
   const aiAbortRef = useRef(null);
+  const targetFile = useMemo(() => {
+    const rawBase = dirPath.split(/[\\/]/).filter(Boolean).pop() || "ocr";
+    const base = rawBase === "." || !/^[\w\u4e00-\u9fa5.-]+$/.test(rawBase) ? "ocr" : rawBase;
+    return `${base}.json`;
+  }, [dirPath]);
   const loadState = useCallback(async () => {
     setError("");
     try {
       const result = await adminCall(dataApi, "phone", "state");
       const row = asRecord(result);
-      const state = { ...row };
-      setPhoneState(state);
-      const dir = asString(state.dir ?? state.saveDir);
+      const dir = asString(row.dir ?? row.saveDir);
       if (dir) {
         setDirPath(dir);
         setDirInput(dir);
@@ -1903,27 +1769,6 @@ function PhonePage({ dataApi, t }) {
       }
     } catch (reason) {
       setError(`${t("dataAdmin.phone.loadFailed", "\u72B6\u6001\u8BFB\u53D6\u5931\u8D25")}: ${errorMessage(reason)}`);
-    }
-  }, [dataApi, t]);
-  const loadRelay = useCallback(async () => {
-    setError("");
-    try {
-      const result = await adminCall(dataApi, "phone", "relayInfo");
-      const row = asRecord(result);
-      const info = {
-        url: asString(row.url),
-        port: Number(row.port ?? 0),
-        ip: asString(row.ip),
-        ips: asArray(row.ips).map((item) => asString(item)),
-        valid: row.valid === true || row.enabled === true || row.connected === true
-      };
-      setRelay(info);
-      setSelectedIp((previous) => info.ips.includes(previous) ? previous : info.ip);
-      const detail = asString(row.message);
-      setStatus(`${t("dataAdmin.phone.camera.urlLabel", "Relay")}: ${info.url || "\u2014"}${detail ? ` \xB7 ${detail}` : ""}`);
-    } catch (reason) {
-      setRelay(null);
-      setError(`${t("dataAdmin.phone.camera.disconnected", "Relay unavailable")}: ${errorMessage(reason)}`);
     }
   }, [dataApi, t]);
   const loadDirFn = useCallback(async (dir) => {
@@ -1941,43 +1786,46 @@ function PhonePage({ dataApi, t }) {
       setError(`${t("dataAdmin.phone.loadFailed", "Failed to load")}: ${errorMessage(reason)}`);
     }
   }, [dataApi, t]);
-  const loadLibrary = useCallback(async () => {
-    setError("");
+  const loadResult = useCallback(async () => {
     try {
-      const result = await adminCall(dataApi, "phone", "checkLibrary");
-      const books = pickRows(result, "chapters", "books", "items").map((item) => {
-        const book = asRecord(item);
-        return { name: asString(book.name), en: asString(book.en), contentLink: asString(book.contentLink) };
-      }).filter((book) => Boolean(book.contentLink));
-      setChapters(books);
-      if (books.length > 0) setCurrentBook((previous) => previous || books[0].contentLink);
-      const dataResult = await adminCall(dataApi, "phone", "readBookFile", { kind: "data", file: "data" });
-      setDataJson(pickText(dataResult, "json", "content", "text"));
-      setStatus(`${t("dataAdmin.phone.pickBook", "Course library")}: ${books.length}`);
+      const result = await adminCall(dataApi, "phone", "readJson", { file: targetFile });
+      const json = pickText(result, "json", "content", "text");
+      setContentJson(json);
+      setEditableText(renderEditableText(json));
+      setSavedFile(pickText(result, "file") || `tmp/${targetFile}`);
     } catch (reason) {
-      setChapters([]);
-      setError(`${t("dataAdmin.phone.noLibrary", "Course library unavailable")}: ${errorMessage(reason)}`);
+      setError(`${t("dataAdmin.phone.aiLoadFailed")}: ${errorMessage(reason)}`);
     }
-  }, [dataApi, t]);
+  }, [dataApi, t, targetFile]);
+  const loadAiModels = useCallback(async () => {
+    try {
+      const list = await fetchVisionModels(aiUrl);
+      setAiModels(list);
+      setAiModel(
+        (previous) => list.some((item) => item.name === previous) ? previous : list[0]?.name ?? ""
+      );
+      setStatus(`${t("dataAdmin.phone.aiModelsLoaded")}: ${list.length}`);
+    } catch (reason) {
+      setAiModels([]);
+      setError(`${t("dataAdmin.phone.aiModelsFailed")}: ${errorMessage(reason)}`);
+    }
+  }, [aiUrl, t]);
   useEffect(() => {
     void loadState();
-    void loadRelay();
-    void loadLibrary();
-    void adminCall(dataApi, "phone", "attach").catch(() => void 0);
-    return () => {
-      void adminCall(dataApi, "phone", "detach").catch(() => void 0);
-    };
-  }, [dataApi, loadState, loadRelay, loadLibrary]);
+  }, [loadState]);
   useEffect(() => {
     void loadAiModels();
   }, []);
   useEffect(() => writeSetting(AI_MODEL_KEY, aiModel), [aiModel]);
   useEffect(() => writeSetting(AI_URL_KEY, aiUrl), [aiUrl]);
   useEffect(() => {
+    void loadResult();
+  }, [loadResult]);
+  useEffect(() => {
     let alive = true;
     void (async () => {
       for (const file of files) {
-        if (!/\.(png|jpe?g|webp|bmp)$/i.test(file.name) || thumbRequested.current.has(file.file)) continue;
+        if (!IMAGE_RE.test(file.name) || thumbRequested.current.has(file.file)) continue;
         thumbRequested.current.add(file.file);
         try {
           const raw = await adminCall(dataApi, "phone", "getThumb", { file: file.file });
@@ -1992,61 +1840,6 @@ function PhonePage({ dataApi, t }) {
     };
   }, [files, dataApi]);
   const selectedFiles = useMemo(() => files.filter((file) => selectedKeys.includes(file.file)), [files, selectedKeys]);
-  const readContent = async (link) => {
-    setCurrentBook(link);
-    setJsonKind("content");
-    try {
-      const result = await adminCall(dataApi, "phone", "readBookFile", { kind: "content", link });
-      setContentJson(pickText(result, "json", "content", "text"));
-      setStatus(`${t("dataAdmin.phone.tabContent", "content.json")}: ${link}`);
-    } catch (reason) {
-      setError(`${t("dataAdmin.phone.loadOverwrite", "Read failed")}: ${errorMessage(reason)}`);
-    }
-  };
-  const doOcr = async () => {
-    const targets = selectedFiles.filter((file) => /\.(png|jpe?g|webp|bmp)$/i.test(file.name));
-    if (targets.length === 0) {
-      setError(t("dataAdmin.phone.noImageSelected") ?? t("dataAdmin.phone.empty"));
-      return;
-    }
-    setBusy(true);
-    setError("");
-    setProgress({ done: 0, total: targets.length });
-    const chunks = [];
-    let failed = 0;
-    for (let index = 0; index < targets.length; index += 1) {
-      const file = targets[index];
-      try {
-        const result = await adminCall(dataApi, "phone", "ocr", { file: file.file, lang: ocrLang });
-        const text = pickText(result, "text", "content");
-        if (!text) failed += 1;
-        chunks.push(`${file.name}
-${text || t("dataAdmin.phone.camera.ocrEmpty")}`.trim());
-      } catch (reason) {
-        failed += 1;
-        chunks.push(`${file.name}
-${errorMessage(reason)}`.trim());
-      }
-      setProgress({ done: index + 1, total: targets.length });
-    }
-    setOcrText(chunks.join("\n\n"));
-    setStatus(`${t("dataAdmin.phone.extractDone", "OCR")}: ${targets.length - failed}/${targets.length}`);
-    if (failed > 0) setError(t("dataAdmin.phone.ocrSomeFailed"));
-    setBusy(false);
-  };
-  const loadAiModels = useCallback(async () => {
-    try {
-      const list = await fetchVisionModels(aiUrl);
-      setAiModels(list);
-      setAiModel(
-        (previous) => list.some((item) => item.name === previous) ? previous : list[0]?.name ?? ""
-      );
-      setStatus(`${t("dataAdmin.phone.aiModelsLoaded")}: ${list.length}`);
-    } catch (reason) {
-      setAiModels([]);
-      setError(`${t("dataAdmin.phone.aiModelsFailed")}: ${errorMessage(reason)}`);
-    }
-  }, [aiUrl, t]);
   const applySaveDir = async () => {
     const dir = dirInput.trim();
     if (!dir) return;
@@ -2073,26 +1866,12 @@ ${errorMessage(reason)}`.trim());
       setError(t("dataAdmin.phone.noImageSelected") ?? t("dataAdmin.phone.empty"));
       return;
     }
-    const rawBase = dirPath.split(/[\\/]/).filter(Boolean).pop() || "ocr";
-    const dirBase = rawBase === "." || !/^[\w\u4e00-\u9fa5.-]+$/.test(rawBase) ? "ocr" : rawBase;
-    const bookTitle = chapters.find((chapter) => chapter.contentLink === currentBook)?.name || dirBase;
-    const isBook = Boolean(currentBook);
-    const targetFile = currentBook || `${dirBase}.json`;
-    const readTarget = () => adminCall(
-      dataApi,
-      "phone",
-      "readBookFile",
-      isBook ? { kind: "content", link: currentBook } : { file: targetFile }
-    );
-    const writeTarget = (json2) => adminCall(
-      dataApi,
-      "phone",
-      isBook ? "writeBookFile" : "saveJson",
-      isBook ? { kind: "content", link: currentBook, json: json2 } : { file: targetFile, json: json2 }
-    );
+    const bookTitle = targetFile.replace(/\.json$/i, "");
+    const readTarget = () => adminCall(dataApi, "phone", "readJson", { file: targetFile });
+    const writeTarget = (json2) => adminCall(dataApi, "phone", "saveJson", { file: targetFile, json: json2 });
     setAiRunning(true);
     setError("");
-    setOcrText("");
+    setLogText("");
     let json = contentJson;
     try {
       const result = await readTarget();
@@ -2101,6 +1880,7 @@ ${errorMessage(reason)}`.trim());
       json = "";
     }
     setContentJson(json);
+    setEditableText(renderEditableText(json));
     const done = collectDoneImages(json);
     const pending = targets.filter((file) => !done.has(file.name));
     const skipped = targets.length - pending.length;
@@ -2130,6 +1910,7 @@ ${errorMessage(reason)}`.trim());
         json = appendBookItems(json, items, bookTitle);
         await writeTarget(json);
         setContentJson(json);
+        setEditableText(renderEditableText(json));
         if (result.empty) {
           emptyCount += 1;
           log.push(`${file.name}: ${t("dataAdmin.phone.aiNoText")}`);
@@ -2148,12 +1929,12 @@ ${errorMessage(reason)}`.trim());
     }
     aiAbortRef.current = null;
     setAiRunning(false);
-    setOcrText(log.join("\n"));
-    setSavedFile(targetFile);
+    setLogText(log.join("\n"));
+    setSavedFile(`tmp/${targetFile}`);
     setStatus(
       `${t("dataAdmin.phone.aiDone")}: ${succeeded}/${pending.length} \xB7 ${t("dataAdmin.phone.aiSkipped")}: ${skipped}` + (failed ? ` \xB7 ${t("dataAdmin.phone.aiFailed")}: ${failed}` : "") + (emptyCount ? ` \xB7 ${t("dataAdmin.phone.aiNoText")}: ${emptyCount}` : "") + (stopped ? ` \xB7 ${t("dataAdmin.phone.aiStopped")}` : "")
     );
-    if (failed) setError(t("dataAdmin.phone.ocrSomeFailed"));
+    if (failed) setError(t("dataAdmin.phone.aiSomeFailed"));
   };
   const stopAiOcr = () => {
     aiAbortRef.current?.abort();
@@ -2163,10 +1944,14 @@ ${errorMessage(reason)}`.trim());
     setBusy(true);
     setError("");
     try {
-      const result = jsonKind === "data" ? await adminCall(dataApi, "phone", "writeBookFile", { kind: "data", file: "data", json: dataJson }) : currentBook ? await adminCall(dataApi, "phone", "writeBookFile", { kind: "content", link: currentBook, json: contentJson }) : await adminCall(dataApi, "phone", "saveJson", { file: `${dirPath.split(/[\\/]/).pop() || "ocr"}.json`, json: contentJson });
-      const file = pickText(result, "file", "path");
+      const applied = applyEditableText(contentJson, editableText);
+      const result = await adminCall(dataApi, "phone", "saveJson", { file: targetFile, json: applied.json });
+      setContentJson(applied.json);
+      const file = pickText(result, "file", "path") || `tmp/${targetFile}`;
       setSavedFile(file);
-      setStatus(`${t("dataAdmin.phone.jsonSaved", "Saved")}: ${file}`);
+      setStatus(
+        `${t("dataAdmin.phone.jsonSaved", "Saved")}: ${file} \xB7 ${t("dataAdmin.phone.aiUpdated")}: ${applied.updated}` + (applied.unmatched.length ? ` \xB7 ${t("dataAdmin.phone.aiUnmatched")}: ${applied.unmatched.join(", ")}` : "")
+      );
     } catch (reason) {
       setError(`${t("dataAdmin.phone.saveFail", "Save failed")}: ${errorMessage(reason)}`);
     } finally {
@@ -2183,12 +1968,6 @@ ${errorMessage(reason)}`.trim());
       setError(`${t("dataAdmin.phone.openFolder", "Open failed")}: ${errorMessage(reason)}`);
     }
   };
-  const relayUrl = relay && relay.valid ? relay.url || (selectedIp && relay.port ? `https://${selectedIp}:${relay.port}/` : "") : "";
-  const editorText = jsonKind === "data" ? dataJson : contentJson;
-  const setEditorText = (value) => {
-    if (jsonKind === "data") setDataJson(value);
-    else setContentJson(value);
-  };
   const fileColumns = [
     {
       key: "thumb",
@@ -2200,22 +1979,7 @@ ${errorMessage(reason)}`.trim());
     { key: "size", title: t("dataAdmin.phone.colSize", "\u5927\u5C0F"), width: 80, render: (file) => formatSize(file.size) },
     { key: "at", title: t("dataAdmin.phone.colTime", "\u65F6\u95F4"), width: 140, render: (file) => file.mtime ? new Date(file.mtime).toLocaleString() : "\u2014" }
   ];
-  return /* @__PURE__ */ __OPENEDU_REACT__.createElement(PageFrame, { status, error }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(
-    Tabs,
-    {
-      tabs: [{ value: "connect", label: `\u{1F517} ${t("dataAdmin.phone.camera.tabConnect", "\u8FDE\u63A5")}` }, { value: "files", label: `\u{1F4C1} ${t("dataAdmin.phone.tabFiles", "\u6863\u6848\u4F20\u8F93")}` }],
-      active: tab,
-      onChange: setTab
-    }
-  ), tab === "connect" ? /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { overflow: "auto", paddingRight: 4 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("h3", { style: { fontSize: 15, margin: "8px 0" } }, t("dataAdmin.phone.camera.title", "\u624B\u673A\u6587\u4EF6\u4F20\u8F93")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("p", { style: mutedStyle }, t("dataAdmin.phone.dirHint", "\u624B\u673A\u8FDE\u63A5\u540E\uFF0C\u6587\u4EF6\u4F1A\u4FDD\u5B58\u5230\u540E\u7AEF\u663E\u793A\u7684\u76EE\u5F55\u3002")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("p", { style: mutedStyle }, t("dataAdmin.phone.relayDevNote")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "grid", gridTemplateColumns: "120px 1fr", gap: "6px 10px", fontSize: 13 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.camera.urlLabel", "\u7F51\u5740")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: { wordBreak: "break-all" } }, relayUrl || "\u2014"), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.saveDir", "\u4FDD\u5B58\u76EE\u5F55")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: { wordBreak: "break-all" } }, asString(phoneState?.dir ?? phoneState?.saveDir) || "\u2014"), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.camera.connected", "\u72B6\u6001")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", null, relay?.valid ? t("dataAdmin.phone.camera.connected") : t("dataAdmin.phone.camera.disconnected"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { ...toolbarStyle, marginTop: 12 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.camera.chooseIp", "IP")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
-    Select,
-    {
-      value: selectedIp,
-      options: (relay?.ips ?? []).map((ip) => ({ value: ip, label: ip })),
-      onChange: setSelectedIp,
-      style: { width: 200 }
-    }
-  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadRelay() }, t("dataAdmin.phone.camera.recheck", "\u91CD\u65B0\u68C0\u67E5"))), relayUrl && /* @__PURE__ */ __OPENEDU_REACT__.createElement("pre", { style: { ...textareaStyle, marginTop: 12 } }, relayUrl), !relay && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { color: "#ff7875", fontSize: 12, marginTop: 12 } }, t("dataAdmin.phone.camera.noLan", t("dataAdmin.phone.camera.disconnected")), ": ", error)) : /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 12, flex: 1, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, placeholder: t("dataAdmin.phone.saveDir", "Directory"), value: dirInput, onChange: (event) => setDirInput(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void applySaveDir(), disabled: busy || aiRunning }, t("dataAdmin.phone.setSaveDir")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadDirFn(dirInput) }, t("dataAdmin.phone.refresh", "\u5237\u65B0")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void openPath(dirPath) }, t("dataAdmin.phone.openFolder", "\u6253\u5F00\u76EE\u5F55"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiModel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+  return /* @__PURE__ */ __OPENEDU_REACT__.createElement(PageFrame, { status, error }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 12, flex: 1, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, placeholder: t("dataAdmin.phone.saveDir", "Directory"), value: dirInput, onChange: (event) => setDirInput(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void applySaveDir(), disabled: busy || aiRunning }, t("dataAdmin.phone.setSaveDir")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadDirFn(dirInput) }, t("dataAdmin.phone.refresh", "\u5237\u65B0")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void openPath(dirPath) }, t("dataAdmin.phone.openFolder", "\u6253\u5F00\u76EE\u5F55"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiModel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
     Select,
     {
       value: aiModel,
@@ -2223,21 +1987,13 @@ ${errorMessage(reason)}`.trim());
       onChange: setAiModel,
       style: { width: 180 }
     }
-  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadAiModels(), disabled: aiRunning }, t("dataAdmin.phone.aiRefreshModels")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void runAiOcr(), disabled: busy || aiRunning || !aiModel || selectedKeys.length === 0 }, t("dataAdmin.phone.aiExtract")), aiRunning && /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: stopAiOcr }, t("dataAdmin.phone.aiStop"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiUrl")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, value: aiUrl, onChange: (event) => setAiUrl(event.target.value) })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(SelectAllButton, { label: t("dataAdmin.phone.extract", "OCR"), checked: selectedKeys.length === files.length && files.length > 0, onChange: (checked) => setSelectedKeys(checked ? files.map((file) => file.file) : []) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(Select, { value: ocrLang, options: OCR_LANGS, onChange: setOcrLang, style: { width: 160 } }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void doOcr(), disabled: busy || aiRunning || selectedKeys.length === 0 }, t("dataAdmin.phone.extract", "OCR"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNote")), !aiModels.length && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNoModel")), progress.total > 0 && /* @__PURE__ */ __OPENEDU_REACT__.createElement(ProgressLine, { done: progress.done, total: progress.total, text: aiRunning ? t("dataAdmin.phone.aiBusy") : t("dataAdmin.phone.extractBusy", "OCR") }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(DataTable, { columns: fileColumns, rows: files, rowKey: (file) => file.file, selectedKeys, onSelectionChange: setSelectedKeys, empty: t("dataAdmin.phone.emptyDir", "No files") })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { width: 420, flexShrink: 0, display: "flex", flexDirection: "column", gap: 8, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(
-    Select,
-    {
-      value: jsonKind === "data" ? "" : currentBook,
-      options: [{ value: "", label: t("dataAdmin.phone.pickBook", "New book") }, ...chapters.map((chapter) => ({ value: chapter.contentLink ?? "", label: chapter.name || chapter.contentLink || "" }))],
-      onChange: (value) => void readContent(value),
-      style: { width: 200 }
-    }
-  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(Select, { value: jsonKind, options: [{ value: "content", label: t("dataAdmin.phone.tabContent", "content.json") }, { value: "data", label: t("dataAdmin.phone.tabData", "data.json") }], onChange: (value) => setJsonKind(value), style: { width: 120 } }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(true) }, t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, flex: 1, minHeight: 180, resize: "none" }, value: editorText, onChange: (event) => setEditorText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, savedFile || "")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadLibrary() }, t("dataAdmin.phone.refresh", "\u5237\u65B0\u8BFE\u7A0B\u5E93")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setOcrText("") }, t("dataAdmin.phone.camera.ocrClearSel", "\u6E05\u7A7A OCR"))), ocrText && /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { readOnly: true, style: { ...textareaStyle, height: 100 }, value: ocrText }))), zoomOpen && /* @__PURE__ */ __OPENEDU_REACT__.createElement(Modal, { title: t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"), onClose: () => setZoomOpen(false), width: 960 }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, width: "100%", minHeight: 480 }, value: editorText, onChange: (event) => setEditorText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", justifyContent: "flex-end", gap: 8, marginTop: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(false) }, t("dataAdmin.songs.cancel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")))));
+  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadAiModels(), disabled: aiRunning }, t("dataAdmin.phone.aiRefreshModels")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void runAiOcr(), disabled: busy || aiRunning || !aiModel || selectedKeys.length === 0 }, t("dataAdmin.phone.aiExtract")), aiRunning && /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: stopAiOcr }, t("dataAdmin.phone.aiStop"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiUrl")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, value: aiUrl, onChange: (event) => setAiUrl(event.target.value) })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(SelectAllButton, { label: t("dataAdmin.phone.aiSelectAll"), checked: selectedKeys.length === files.length && files.length > 0, onChange: (checked) => setSelectedKeys(checked ? files.map((file) => file.file) : []) })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNote")), !aiModels.length && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNoModel")), progress.total > 0 && /* @__PURE__ */ __OPENEDU_REACT__.createElement(ProgressLine, { done: progress.done, total: progress.total, text: t("dataAdmin.phone.aiBusy") }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(DataTable, { columns: fileColumns, rows: files, rowKey: (file) => file.file, selectedKeys, onSelectionChange: setSelectedKeys, empty: t("dataAdmin.phone.emptyDir", "No files") })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { width: 420, flexShrink: 0, display: "flex", flexDirection: "column", gap: 8, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiResultTitle"), " \xB7 openEDU/tmp/", targetFile), /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, flex: 1, minHeight: 180, resize: "none" }, value: editableText, onChange: (event) => setEditableText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy || aiRunning }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadResult(), disabled: aiRunning }, t("dataAdmin.phone.aiReload")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setEditableText("") }, t("dataAdmin.phone.aiClear")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(true) }, t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, savedFile || ""), logText && /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { readOnly: true, style: { ...textareaStyle, height: 100 }, value: logText }))), zoomOpen && /* @__PURE__ */ __OPENEDU_REACT__.createElement(Modal, { title: t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"), onClose: () => setZoomOpen(false), width: 960 }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, width: "100%", minHeight: 480 }, value: editableText, onChange: (event) => setEditableText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", justifyContent: "flex-end", gap: 8, marginTop: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(false) }, t("dataAdmin.songs.cancel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy || aiRunning }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")))));
 }
 
 // plugins/data-admin-phone/src/index.tsx
 var PLUGIN_ID = "data-admin-phone";
 var ROUTE = "/admin/data/phone";
-var ICON = "\u{1F4F1}";
+var ICON = "\u{1F4DD}";
 var MENU_KEY = "dataAdmin.menu.phone";
 var DESC_KEY = "dataAdmin.desc.phone";
 var TITLE_KEY = "dataAdmin.title.phone";
