@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "prompts": {
+    "zh-CN": [
+      "用一句话解释什么是大语言模型",
+      "把这段话改写得简洁清楚",
+      "给我三个学习英文短句的方法",
+      "总结下面这段文字的要点"
+    ],
+    "zh-TW": [
+      "用一句話解釋什麼是大型語言模型",
+      "把這段話改寫得簡潔清楚",
+      "給我三個學習英文短句的方法",
+      "總結下面這段文字的重點"
+    ],
+    "en": [
+      "Explain what a large language model is in one sentence",
+      "Rewrite this paragraph to be concise and clear",
+      "Give me three ways to practise everyday English phrases",
+      "Summarise the key points of the text below"
+    ]
+  }
+}
