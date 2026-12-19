@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "tag": "qwen3:1.7b",
+      "size": "1.4 GB",
+      "ram": "4 GB",
+      "langs": ["zh", "en"],
+      "caps": ["thinking"],
+      "label": {
+        "zh-CN": "轻量入门",
+        "zh-TW": "輕量入門",
+        "en": "Lightweight"
+      },
+      "hint": {
+        "zh-CN": "体积最小、响应最快；事实性问答容易出错，适合格式整理与试用。",
+        "zh-TW": "體積最小、回應最快；事實性問答容易出錯，適合格式整理與試用。",
+        "en": "Smallest and fastest; factual answers are less reliable. Good for formatting and trials."
+      }
+    },
+    {
+      "tag": "qwen3:4b",
+      "size": "2.5 GB",
+      "ram": "6 GB",
+      "langs": ["zh", "en"],
+      "caps": ["thinking", "tools"],
+      "label": {
+        "zh-CN": "中文/英文均衡",
+        "zh-TW": "中文/英文均衡",
+        "en": "Balanced Chinese / English"
+      },
+      "hint": {
+        "zh-CN": "中文与英文日常问答的均衡起点，支持思考模式与工具调用。",
+        "zh-TW": "中文與英文日常問答的均衡起點，支援思考模式與工具呼叫。",
+        "en": "Balanced starting point for everyday Chinese and English Q&A; thinking and tools."
+      }
+    },
+    {
+      "tag": "gemma3:4b",
+      "size": "3.4 GB",
+      "ram": "8 GB",
+      "langs": ["multi", "en"],
+      "caps": ["vision"],
+      "label": {
+        "zh-CN": "多语与看图",
+        "zh-TW": "多語與看圖",
+        "en": "Multilingual & vision"
+      },
+      "hint": {
+        "zh-CN": "写作通顺、支持图片输入，适合多语内容与图文任务。",
+        "zh-TW": "寫作通順、支援圖片輸入，適合多語內容與圖文任務。",
+        "en": "Fluent writing with image input; suited to multilingual and image-text tasks."
+      }
+    },
+    {
+      "tag": "phi4-mini",
+      "size": "2.5 GB",
+      "ram": "6 GB",
+      "langs": ["en"],
+      "caps": [],
+      "label": {
+        "zh-CN": "英文推理小模型",
+        "zh-TW": "英文推理小模型",
+        "en": "Small English reasoner"
+      },
+      "hint": {
+        "zh-CN": "英文资料整理与逻辑推理表现好，长上下文；中文需自行测试。",
+        "zh-TW": "英文資料整理與邏輯推理表現好，長上下文；中文需自行測試。",
+        "en": "Strong at English summarising and reasoning with long context; test Chinese yourself."
+      }
+    },
+    {
+      "tag": "llama3.2:3b",
+      "size": "2.0 GB",
+      "ram": "6 GB",
+      "langs": ["en"],
+      "caps": ["tools"],
+      "label": {
+        "zh-CN": "英文轻量",
+        "zh-TW": "英文輕量",
+        "en": "Light English chat"
+      },
+      "hint": {
+        "zh-CN": "老旧机器或纯 CPU 上的英文摘要、简单问答。",
+        "zh-TW": "老舊機器或純 CPU 上的英文摘要、簡單問答。",
+        "en": "English summaries and simple Q&A on older or CPU-only machines."
+      }
+    },
+    {
+      "tag": "deepseek-r1:7b",
+      "size": "4.7 GB",
+      "ram": "10 GB",
+      "langs": ["zh", "en"],
+      "caps": ["thinking"],
+      "label": {
+        "zh-CN": "多步推理",
+        "zh-TW": "多步推理",
+        "en": "Step-by-step reasoning"
+      },
+      "hint": {
+        "zh-CN": "数学与多步逻辑题会先推理再回答，耗时较长。",
+        "zh-TW": "數學與多步邏輯題會先推理再回答，耗時較長。",
+        "en": "Thinks before answering maths and multi-step logic; slower responses."
+      }
+    },
+    {
+      "tag": "qwen2.5-coder:7b",
+      "size": "4.7 GB",
+      "ram": "10 GB",
+      "langs": ["code"],
+      "caps": [],
+      "label": {
+        "zh-CN": "代码专用",
+        "zh-TW": "程式碼專用",
+        "en": "Coding"
+      },
+      "hint": {
+        "zh-CN": "代码补全、解释与重构；日常闲聊不是强项。",
+        "zh-TW": "程式碼補全、解釋與重構；日常閒聊不是強項。",
+        "en": "Code completion, explanation and refactoring; not tuned for casual chat."
+      }
+    },
+    {
+      "tag": "llama3.1:8b",
+      "size": "4.9 GB",
+      "ram": "10 GB",
+      "langs": ["en"],
+      "caps": ["tools"],
+      "label": {
+        "zh-CN": "英文通用",
+        "zh-TW": "英文通用",
+        "en": "General English"
+      },
+      "hint": {
+        "zh-CN": "生态完整、英文通用对话与工具调用。",
+        "zh-TW": "生態完整、英文通用對話與工具呼叫。",
+        "en": "Mature ecosystem for general English chat and tool calling."
+      }
+    },
+    {
+      "tag": "qwen3:8b",
+      "size": "5.2 GB",
+      "ram": "10 GB",
+      "langs": ["zh", "en"],
+      "caps": ["thinking", "tools"],
+      "label": {
+        "zh-CN": "中文更稳",
+        "zh-TW": "中文更穩",
+        "en": "More reliable Chinese"
+      },
+      "hint": {
+        "zh-CN": "中文事实问答与写作比 4B 更稳，仍是常用尺寸里较易跑的一档。",
+        "zh-TW": "中文事實問答與寫作比 4B 更穩，仍是常用尺寸裡較易跑的一檔。",
+        "en": "More reliable than 4B for Chinese facts and writing, still manageable on many machines."
+      }
+    },
+    {
+      "tag": "gemma3:12b",
+      "size": "8.2 GB",
+      "ram": "16 GB",
+      "langs": ["multi", "en"],
+      "caps": ["vision"],
+      "label": {
+        "zh-CN": "长文与看图",
+        "zh-TW": "長文與看圖",
+        "en": "Long documents & vision"
+      },
+      "hint": {
+        "zh-CN": "写文件、改文案、图文混合任务；内存要求明显提高。",
+        "zh-TW": "寫文件、改文案、圖文混合任務；記憶體要求明顯提高。",
+        "en": "Documents, copy editing and image-text work; needs considerably more memory."
+      }
+    },
+    {
+      "tag": "phi4",
+      "size": "9.1 GB",
+      "ram": "16 GB",
+      "langs": ["en"],
+      "caps": [],
+      "label": {
+        "zh-CN": "英文资料推理",
+        "zh-TW": "英文資料推理",
+        "en": "English reasoning"
+      },
+      "hint": {
+        "zh-CN": "英文资料整理与推理；中文表现需自行测试。",
+        "zh-TW": "英文資料整理與推理；中文表現需自行測試。",
+        "en": "English document work and reasoning; evaluate Chinese yourself."
+      }
+    },
+    {
+      "tag": "qwen3:14b",
+      "size": "9.3 GB",
+      "ram": "16 GB",
+      "langs": ["zh", "en"],
+      "caps": ["thinking", "tools"],
+      "label": {
+        "zh-CN": "中文高质量",
+        "zh-TW": "中文高品質",
+        "en": "High-quality Chinese"
+      },
+      "hint": {
+        "zh-CN": "更稳的中文长文与复杂问题，适合内存充裕的机器。",
+        "zh-TW": "更穩的中文長文與複雜問題，適合記憶體充裕的機器。",
+        "en": "Stronger Chinese long-form and complex questions; for machines with ample memory."
+      }
+    },
+    {
+      "tag": "gpt-oss:20b",
+      "size": "14 GB",
+      "ram": "24 GB",
+      "langs": ["en", "multi"],
+      "caps": ["thinking", "tools"],
+      "label": {
+        "zh-CN": "开放权重推理",
+        "zh-TW": "開放權重推理",
+        "en": "Open-weight reasoning"
+      },
+      "hint": {
+        "zh-CN": "可调推理强度的开放权重模型，英文为主，体积较大。",
+        "zh-TW": "可調推理強度的開放權重模型，英文為主，體積較大。",
+        "en": "Open-weight model with adjustable reasoning effort; English-first and large."
+      }
+    },
+    {
+      "tag": "gemma3:27b",
+      "size": "17 GB",
+      "ram": "32 GB",
+      "langs": ["multi", "en"],
+      "caps": ["vision"],
+      "label": {
+        "zh-CN": "高配多语",
+        "zh-TW": "高配多語",
+        "en": "High-end multilingual"
+      },
+      "hint": {
+        "zh-CN": "高配机器的多语与图文任务，CPU 上会非常慢。",
+        "zh-TW": "高配機器的多語與圖文任務，CPU 上會非常慢。",
+        "en": "Multilingual and image-text tasks on high-end hardware; very slow on CPU."
+      }
+    },
+    {
+      "tag": "qwen3:30b",
+      "size": "19 GB",
+      "ram": "24 GB",
+      "langs": ["zh", "en"],
+      "caps": ["thinking", "tools"],
+      "label": {
+        "zh-CN": "中文高端（MoE）",
+        "zh-TW": "中文高端（MoE）",
+        "en": "High-end Chinese (MoE)"
+      },
+      "hint": {
+        "zh-CN": "混合专家架构，中文复杂任务质量高，需要大内存或独显。",
+        "zh-TW": "混合專家架構，中文複雜任務品質高，需要大記憶體或獨顯。",
+        "en": "Mixture-of-experts for demanding Chinese tasks; needs large memory or a discrete GPU."
+      }
+    }
+  ]
+}

@@ -99,6 +99,45 @@ async function stopModel(url, model) {
     body: JSON.stringify({ model, keep_alive: 0, stream: false })
   });
 }
+async function pullModel(url, model, onProgress, signal) {
+  const response = await request(`${base(url)}/api/pull`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ model, stream: true }),
+    signal
+  });
+  const consume = (line) => {
+    const text = line.trim();
+    if (!text) return;
+    let chunk;
+    try {
+      chunk = JSON.parse(text);
+    } catch {
+      return;
+    }
+    if (chunk.error) throw new Error(chunk.error);
+    onProgress(chunk);
+  };
+  if (!response.body) {
+    consume(await response.text());
+    return;
+  }
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    buffer += decoder.decode(value, { stream: true });
+    let index = buffer.indexOf("\n");
+    while (index >= 0) {
+      consume(buffer.slice(0, index));
+      buffer = buffer.slice(index + 1);
+      index = buffer.indexOf("\n");
+    }
+  }
+  consume(buffer);
+}
 async function streamChat(url, payload, onChunk, signal) {
   const response = await request(`${base(url)}/api/chat`, {
     method: "POST",
@@ -138,6 +177,52 @@ function formatSize(bytes) {
   if (!bytes || bytes <= 0) return "";
   if (bytes >= 1024 ** 3) return `${(bytes / 1024 ** 3).toFixed(1)} GB`;
   return `${Math.round(bytes / 1024 ** 2)} MB`;
+}
+
+// plugins/ollama-chat/src/recommendedModels.ts
+function localizedText(value, locale) {
+  return value?.[locale] ?? value?.["zh-CN"] ?? value?.en ?? "";
+}
+function stringList(value) {
+  return Array.isArray(value) ? value.filter((item) => typeof item === "string") : [];
+}
+function localizedMap(value) {
+  if (!value || typeof value !== "object" || Array.isArray(value)) return void 0;
+  const source = value;
+  const result = {};
+  ["zh-CN", "zh-TW", "en"].forEach((key) => {
+    if (typeof source[key] === "string") result[key] = source[key];
+  });
+  return result;
+}
+async function fetchRecommendedModels(url) {
+  if (!url) return [];
+  try {
+    const response = await fetch(url, { cache: "no-store" });
+    if (!response.ok) return [];
+    const parsed = JSON.parse(await response.text());
+    if (!parsed || typeof parsed !== "object") return [];
+    const raw = parsed.models;
+    if (!Array.isArray(raw)) return [];
+    return raw.flatMap((item) => {
+      if (!item || typeof item !== "object") return [];
+      const source = item;
+      if (typeof source.tag !== "string" || !source.tag.trim()) return [];
+      return [
+        {
+          tag: source.tag.trim(),
+          size: typeof source.size === "string" ? source.size : void 0,
+          ram: typeof source.ram === "string" ? source.ram : void 0,
+          langs: stringList(source.langs),
+          caps: stringList(source.caps),
+          label: localizedMap(source.label),
+          hint: localizedMap(source.hint)
+        }
+      ];
+    });
+  } catch {
+    return [];
+  }
 }
 
 // plugins/ollama-chat/src/quickPrompts.ts
@@ -233,7 +318,7 @@ function saveQuickPrompts(items) {
 
 // plugins/ollama-chat/src/OllamaChatPage.css
 var style = document.createElement("style");
-style.textContent = "/* \u672C\u5730 AI \u5BF9\u8BDD\u63D2\u4EF6\u6837\u5F0F\uFF1A\u968F bundle \u6CE8\u5165 <style>\uFF0C\u4E0D\u5F71\u54CD\u5E73\u53F0\u5176\u5B83\u9875\u9762\u3002 */\n\n.ollama-chat {\n  --oc-primary: #6366f1;\n  --oc-primary-2: #8b5cf6;\n  --oc-ink: #1f2937;\n  --oc-muted: #8a94a6;\n  --oc-line: #e9edf5;\n  /* \u5DE6\u53F3\u4E24\u680F\u5171\u7528\u540C\u4E00\u9AD8\u5EA6\uFF0C\u5E95\u90E8\u5BF9\u9F50\uFF1B\u6309\u89C6\u53E3\u6536\u655B\u907F\u514D\u6491\u51FA\u6574\u9875\u6EDA\u52A8\u3002 */\n  --oc-panel-height: clamp(320px, calc(100vh - 270px), 540px);\n  max-width: 1280px;\n  margin: 0 auto;\n  padding: 4px 0 12px;\n  color: var(--oc-ink);\n  font-family: inherit;\n  box-sizing: border-box;\n}\n.ollama-chat *,\n.ollama-chat *::before,\n.ollama-chat *::after {\n  box-sizing: border-box;\n}\n\n.ollama-chat__header {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  flex-wrap: wrap;\n  gap: 14px;\n  padding: 14px 20px;\n  margin-bottom: 10px;\n  border-radius: 18px;\n  background: linear-gradient(120deg, #4f46e5 0%, #7c3aed 55%, #a855f7 100%);\n  box-shadow: 0 10px 26px rgba(99, 102, 241, 0.24);\n  color: #fff;\n}\n.ollama-chat__brand {\n  display: flex;\n  align-items: center;\n  gap: 14px;\n}\n.ollama-chat__logo {\n  display: grid;\n  place-items: center;\n  width: 46px;\n  height: 46px;\n  border-radius: 14px;\n  background: rgba(255, 255, 255, 0.18);\n  font-size: 26px;\n}\n.ollama-chat__brand h2 {\n  margin: 0 0 3px;\n  font-size: 19px;\n  font-weight: 700;\n  letter-spacing: 0.3px;\n}\n.ollama-chat__brand p {\n  margin: 0;\n  font-size: 12px;\n  opacity: 0.82;\n}\n.ollama-chat__server {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  flex-wrap: wrap;\n  font-size: 12px;\n}\n.ollama-chat__server label {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  opacity: 0.9;\n}\n.ollama-chat__url {\n  width: 210px;\n  padding: 7px 10px;\n  border: 1px solid rgba(255, 255, 255, 0.4);\n  border-radius: 9px;\n  background: rgba(255, 255, 255, 0.16);\n  color: #fff;\n  font: inherit;\n  font-size: 12px;\n  outline: none;\n}\n.ollama-chat__url:focus {\n  background: rgba(255, 255, 255, 0.24);\n  border-color: #fff;\n}\n.ollama-chat__header .ollama-btn {\n  background: rgba(255, 255, 255, 0.18);\n  border-color: rgba(255, 255, 255, 0.35);\n  color: #fff;\n}\n.ollama-chat__header .ollama-btn:hover {\n  background: rgba(255, 255, 255, 0.3);\n}\n.ollama-badge {\n  display: inline-flex;\n  align-items: center;\n  gap: 6px;\n  padding: 5px 11px;\n  border-radius: 999px;\n  background: rgba(255, 255, 255, 0.18);\n  font-size: 12px;\n  white-space: nowrap;\n}\n.ollama-badge i {\n  width: 7px;\n  height: 7px;\n  border-radius: 50%;\n  background: #fb7185;\n}\n.ollama-badge.is-online i {\n  background: #4ade80;\n  box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.24);\n}\n\n.ollama-chat__error {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  padding: 10px 14px;\n  margin-bottom: 12px;\n  border: 1px solid #fecaca;\n  border-radius: 12px;\n  background: #fff5f5;\n  color: #b91c1c;\n  font-size: 12px;\n}\n.ollama-chat__error button {\n  border: 0;\n  background: transparent;\n  color: #b91c1c;\n  text-decoration: underline;\n  cursor: pointer;\n  font: inherit;\n}\n\n.ollama-chat__layout {\n  display: grid;\n  grid-template-columns: minmax(300px, 400px) minmax(0, 1fr);\n  gap: 14px;\n  align-items: start;\n}\n.ollama-chat__side {\n  display: flex;\n  flex-direction: column;\n  gap: 6px;\n  min-width: 0;\n  /* \u9AD8\u5EA6\u4E0E\u53F3\u4FA7\u5BF9\u8BDD\u6846\u4E00\u81F4\uFF1B\u5185\u5BB9\u8D85\u51FA\u65F6\u53EA\u5728\u8FD9\u680F\u5185\u6EDA\uFF0C\u4E0D\u628A\u6574\u9875\u6491\u957F\u3002 */\n  height: var(--oc-panel-height);\n  overflow-y: auto;\n}\n.ollama-card {\n  padding: 16px;\n  border: 1px solid var(--oc-line);\n  border-radius: 16px;\n  background: #fff;\n  box-shadow: 0 3px 14px rgba(31, 41, 55, 0.05);\n  min-width: 0;\n}\n.ollama-card__head {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 8px;\n  margin-bottom: 12px;\n}\n.ollama-card__head h3 {\n  margin: 0;\n  font-size: 15px;\n  font-weight: 700;\n}\n/* \u5DE6\u4FA7\u4E24\u5F20\u7EF4\u62A4\u5361\u7D27\u51D1\u6392\u5E03\uFF0C\u914D\u5408\u4E00\u5C4F\u9AD8\u5EA6 */\n.ollama-chat__side .ollama-card {\n  padding: 12px;\n}\n.ollama-chat__side .ollama-card__head {\n  margin-bottom: 8px;\n}\n.ollama-check,\n.ollama-select {\n  display: inline-flex;\n  align-items: center;\n  gap: 5px;\n  font-size: 11px;\n  color: var(--oc-muted);\n  white-space: nowrap;\n}\n.ollama-check input {\n  accent-color: var(--oc-primary);\n}\n.ollama-select select {\n  padding: 5px 8px;\n  border: 1px solid var(--oc-line);\n  border-radius: 8px;\n  background: #f8f9fd;\n  color: var(--oc-ink);\n  font: inherit;\n  font-size: 12px;\n  max-width: 160px;\n}\n.ollama-btn {\n  padding: 6px 11px;\n  border: 1px solid var(--oc-line);\n  border-radius: 9px;\n  background: #fff;\n  color: #4b5563;\n  font: inherit;\n  font-size: 12px;\n  cursor: pointer;\n  white-space: nowrap;\n  transition: background 0.15s, box-shadow 0.15s, transform 0.15s;\n}\n.ollama-btn:hover:not(:disabled) {\n  background: #f4f5ff;\n  border-color: #c7d2fe;\n  transform: translateY(-1px);\n}\n.ollama-btn:disabled {\n  opacity: 0.45;\n  cursor: not-allowed;\n}\n.ollama-btn--primary {\n  border-color: transparent;\n  background: linear-gradient(120deg, var(--oc-primary), var(--oc-primary-2));\n  color: #fff;\n  box-shadow: 0 3px 10px rgba(99, 102, 241, 0.24);\n}\n.ollama-btn--primary:hover:not(:disabled) {\n  background: linear-gradient(120deg, #5457e8, #7c3aed);\n}\n.ollama-btn--text {\n  border-color: transparent;\n  background: transparent;\n  color: var(--oc-primary);\n  padding: 5px 7px;\n}\n.ollama-btn--stop {\n  border-color: #fecaca;\n  background: #fff1f2;\n  color: #e11d48;\n}\n.ollama-empty {\n  padding: 22px 12px;\n  text-align: center;\n  color: var(--oc-muted);\n  font-size: 12px;\n}\n\n.ollama-models__batch {\n  display: flex;\n  align-items: center;\n  flex-wrap: wrap;\n  gap: 6px;\n  padding: 6px;\n  margin-bottom: 8px;\n  border-radius: 11px;\n  background: #f7f8ff;\n}\n.ollama-models__count {\n  margin-right: auto;\n  font-size: 11px;\n  color: var(--oc-muted);\n}\n.ollama-models__list {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n.ollama-model {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  padding: 7px;\n  border: 1px solid var(--oc-line);\n  border-left: 3px solid #e5e7eb;\n  border-radius: 11px;\n  background: #fff;\n  transition: border-color 0.15s, background 0.15s;\n}\n.ollama-model.is-running {\n  border-left-color: #22c55e;\n  background: #f7fefa;\n}\n.ollama-model.is-selected {\n  border-color: #c7d2fe;\n  background: #f5f6ff;\n}\n.ollama-model__check input {\n  accent-color: var(--oc-primary);\n}\n.ollama-model__info {\n  flex: 1;\n  min-width: 0;\n}\n.ollama-model__name {\n  font-size: 13px;\n  font-weight: 600;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n.ollama-model__meta {\n  margin-top: 3px;\n  font-size: 10px;\n  color: var(--oc-muted);\n}\n.ollama-model__state {\n  padding: 3px 7px;\n  border-radius: 999px;\n  background: #f1f3f8;\n  color: var(--oc-muted);\n  font-size: 10px;\n  white-space: nowrap;\n}\n.ollama-model__state.is-on {\n  background: #dcfce7;\n  color: #15803d;\n}\n\n.ollama-prompts__hint {\n  margin: -2px 0 6px;\n  font-size: 11px;\n  color: var(--oc-muted);\n}\n.ollama-prompts__source {\n  display: block;\n  margin-top: 2px;\n  opacity: 0.75;\n  font-size: 10px;\n}\n.ollama-prompts__list {\n  display: flex;\n  flex-direction: column;\n  gap: 4px;\n}\n.ollama-prompts__row {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  padding: 3px 8px;\n  border-radius: 9px;\n  background: #f8f9fd;\n  font-size: 11px;\n}\n.ollama-prompts__row span {\n  flex: 1;\n  min-width: 0;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n.ollama-prompts__row button {\n  border: 0;\n  background: transparent;\n  color: var(--oc-primary);\n  font: inherit;\n  font-size: 11px;\n  cursor: pointer;\n}\n.ollama-prompts__row button.is-danger {\n  color: #e11d48;\n}\n.ollama-prompts__form {\n  display: flex;\n  gap: 6px;\n  flex-wrap: wrap;\n  margin-top: 6px;\n}\n.ollama-prompts__form input {\n  flex: 1 1 140px;\n  min-width: 0;\n  padding: 5px 9px;\n  border: 1px solid var(--oc-line);\n  border-radius: 9px;\n  font: inherit;\n  font-size: 12px;\n  outline: none;\n}\n.ollama-prompts__form input:focus {\n  border-color: #a5b4fc;\n}\n\n.ollama-dialog {\n  display: flex;\n  flex-direction: column;\n  /* \u51CF\u6389\u9876\u680F\u3001\u6807\u7B7E\u680F\u3001\u63D2\u4EF6\u6807\u9898\u4E0E\u9875\u811A\u7559\u767D\uFF0C\u5E76\u4E0E\u5DE6\u680F\u5E95\u90E8\u5BF9\u9F50\u3002 */\n  height: var(--oc-panel-height);\n  min-height: 0;\n  padding: 0;\n  overflow: hidden;\n}\n.ollama-dialog__head {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  flex-wrap: wrap;\n  gap: 8px;\n  padding: 10px 14px;\n  border-bottom: 1px solid var(--oc-line);\n  background: #fff;\n}\n.ollama-dialog__title {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  font-size: 14px;\n  font-weight: 700;\n}\n.ollama-dialog__dot {\n  width: 9px;\n  height: 9px;\n  border-radius: 50%;\n  background: linear-gradient(120deg, var(--oc-primary), var(--oc-primary-2));\n  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.14);\n}\n.ollama-dialog__tools {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  flex-wrap: wrap;\n}\n.ollama-dialog__body {\n  flex: 1;\n  min-height: 0;\n  overflow-y: auto;\n  padding: 12px 14px;\n  background: radial-gradient(circle at 12% 8%, #f5f6ff 0%, #fbfcff 45%, #fff 100%);\n  scroll-behavior: smooth;\n}\n.ollama-dialog__body::-webkit-scrollbar,\n.ollama-prompts__list::-webkit-scrollbar {\n  width: 8px;\n}\n.ollama-dialog__body::-webkit-scrollbar-thumb,\n.ollama-prompts__list::-webkit-scrollbar-thumb {\n  border-radius: 999px;\n  background: #dfe3f0;\n}\n.ollama-dialog__welcome {\n  display: grid;\n  place-items: center;\n  align-content: center;\n  gap: 10px;\n  height: 100%;\n  color: var(--oc-muted);\n  font-size: 13px;\n  text-align: center;\n}\n.ollama-dialog__welcome span {\n  font-size: 42px;\n}\n.ollama-dialog__welcome p {\n  margin: 0;\n}\n.ollama-msg {\n  display: flex;\n  gap: 10px;\n  margin-bottom: 12px;\n}\n.ollama-msg.is-user {\n  flex-direction: row-reverse;\n}\n.ollama-msg__avatar {\n  display: grid;\n  place-items: center;\n  flex-shrink: 0;\n  width: 32px;\n  height: 32px;\n  border-radius: 10px;\n  background: #eef0ff;\n  font-size: 17px;\n}\n.ollama-msg.is-user .ollama-msg__avatar {\n  background: #e9fbe9;\n}\n.ollama-msg__main {\n  max-width: min(78%, 720px);\n  min-width: 0;\n}\n.ollama-msg__who {\n  margin-bottom: 5px;\n  font-size: 11px;\n  color: var(--oc-muted);\n}\n.ollama-msg.is-user .ollama-msg__who {\n  text-align: right;\n}\n.ollama-msg__bubble {\n  padding: 9px 12px;\n  border: 1px solid var(--oc-line);\n  border-radius: 14px 14px 14px 4px;\n  background: #fff;\n  box-shadow: 0 2px 8px rgba(31, 41, 55, 0.04);\n  font-size: 13px;\n  line-height: 1.6;\n  white-space: pre-wrap;\n  word-break: break-word;\n}\n.ollama-msg.is-user .ollama-msg__bubble {\n  border-color: transparent;\n  border-radius: 14px 14px 4px 14px;\n  background: linear-gradient(120deg, var(--oc-primary), var(--oc-primary-2));\n  color: #fff;\n}\n.ollama-msg__bubble.is-error {\n  border-color: #fecaca;\n  background: #fff5f5;\n  color: #b91c1c;\n}\n.ollama-msg__thinking {\n  margin-bottom: 7px;\n  border: 1px dashed #d8dcf0;\n  border-radius: 10px;\n  background: #fafaff;\n  font-size: 11px;\n  color: var(--oc-muted);\n}\n.ollama-msg__thinking summary {\n  padding: 7px 10px;\n  cursor: pointer;\n}\n.ollama-msg__thinking pre {\n  max-height: 180px;\n  overflow: auto;\n  margin: 0;\n  padding: 0 10px 10px;\n  font: inherit;\n  white-space: pre-wrap;\n}\n.ollama-msg__cursor {\n  animation: oc-blink 1s steps(2, start) infinite;\n  color: var(--oc-primary);\n}\n@keyframes oc-blink {\n  to {\n    visibility: hidden;\n  }\n}\n.ollama-dialog__foot {\n  padding: 8px 12px 12px;\n  border-top: 1px solid var(--oc-line);\n  background: #fff;\n}\n.ollama-dialog__notice {\n  padding: 7px 10px;\n  margin-bottom: 9px;\n  border: 1px solid #fde68a;\n  border-radius: 9px;\n  background: #fffbeb;\n  color: #92400e;\n  font-size: 11px;\n}\n.ollama-dialog__chips {\n  display: flex;\n  gap: 6px;\n  flex-wrap: wrap;\n  max-height: 76px;\n  overflow-y: auto;\n  margin-bottom: 9px;\n}\n.ollama-chip {\n  max-width: 260px;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  padding: 5px 10px;\n  border: 1px solid #e0e3ff;\n  border-radius: 999px;\n  background: #f7f8ff;\n  color: #5457b1;\n  font: inherit;\n  font-size: 11px;\n  cursor: pointer;\n}\n.ollama-chip:hover {\n  background: #eceeff;\n}\n.ollama-dialog__input {\n  display: flex;\n  align-items: flex-end;\n  gap: 8px;\n}\n.ollama-dialog__input textarea {\n  flex: 1;\n  min-width: 0;\n  min-height: 44px;\n  max-height: 120px;\n  padding: 11px 12px;\n  border: 1px solid var(--oc-line);\n  border-radius: 12px;\n  background: #fbfcff;\n  color: var(--oc-ink);\n  font: inherit;\n  font-size: 13px;\n  line-height: 1.5;\n  resize: vertical;\n  outline: none;\n}\n.ollama-dialog__input textarea:focus {\n  border-color: #a5b4fc;\n  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);\n}\n.ollama-dialog__input .ollama-btn {\n  padding: 11px 16px;\n}\n\n@media (max-width: 980px) {\n  .ollama-chat__layout {\n    grid-template-columns: minmax(0, 1fr);\n  }\n  .ollama-chat__side {\n    height: auto;\n  }\n  .ollama-dialog {\n    height: clamp(300px, calc(100vh - 420px), 440px);\n  }\n}\n";
+style.textContent = "/* \u672C\u5730 AI \u5BF9\u8BDD\u63D2\u4EF6\u6837\u5F0F\uFF1A\u968F bundle \u6CE8\u5165 <style>\uFF0C\u4E0D\u5F71\u54CD\u5E73\u53F0\u5176\u5B83\u9875\u9762\u3002 */\n\n.ollama-chat {\n  --oc-primary: #6366f1;\n  --oc-primary-2: #8b5cf6;\n  --oc-ink: #1f2937;\n  --oc-muted: #8a94a6;\n  --oc-line: #e9edf5;\n  /* \u5DE6\u53F3\u4E24\u680F\u5171\u7528\u540C\u4E00\u9AD8\u5EA6\uFF0C\u5E95\u90E8\u5BF9\u9F50\uFF1B\u6309\u89C6\u53E3\u6536\u655B\u907F\u514D\u6491\u51FA\u6574\u9875\u6EDA\u52A8\u3002 */\n  --oc-panel-height: clamp(320px, calc(100vh - 270px), 540px);\n  max-width: 1280px;\n  margin: 0 auto;\n  padding: 4px 0 12px;\n  color: var(--oc-ink);\n  font-family: inherit;\n  box-sizing: border-box;\n}\n.ollama-chat *,\n.ollama-chat *::before,\n.ollama-chat *::after {\n  box-sizing: border-box;\n}\n\n.ollama-chat__header {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  flex-wrap: wrap;\n  gap: 14px;\n  padding: 14px 20px;\n  margin-bottom: 10px;\n  border-radius: 18px;\n  background: linear-gradient(120deg, #4f46e5 0%, #7c3aed 55%, #a855f7 100%);\n  box-shadow: 0 10px 26px rgba(99, 102, 241, 0.24);\n  color: #fff;\n}\n.ollama-chat__brand {\n  display: flex;\n  align-items: center;\n  gap: 14px;\n}\n.ollama-chat__logo {\n  display: grid;\n  place-items: center;\n  width: 46px;\n  height: 46px;\n  border-radius: 14px;\n  background: rgba(255, 255, 255, 0.18);\n  font-size: 26px;\n}\n.ollama-chat__brand h2 {\n  margin: 0 0 3px;\n  font-size: 19px;\n  font-weight: 700;\n  letter-spacing: 0.3px;\n}\n.ollama-chat__brand p {\n  margin: 0;\n  font-size: 12px;\n  opacity: 0.82;\n}\n.ollama-chat__server {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  flex-wrap: wrap;\n  font-size: 12px;\n}\n.ollama-chat__server label {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  opacity: 0.9;\n}\n.ollama-chat__url {\n  width: 210px;\n  padding: 7px 10px;\n  border: 1px solid rgba(255, 255, 255, 0.4);\n  border-radius: 9px;\n  background: rgba(255, 255, 255, 0.16);\n  color: #fff;\n  font: inherit;\n  font-size: 12px;\n  outline: none;\n}\n.ollama-chat__url:focus {\n  background: rgba(255, 255, 255, 0.24);\n  border-color: #fff;\n}\n.ollama-chat__header .ollama-btn {\n  background: rgba(255, 255, 255, 0.18);\n  border-color: rgba(255, 255, 255, 0.35);\n  color: #fff;\n}\n.ollama-chat__header .ollama-btn:hover {\n  background: rgba(255, 255, 255, 0.3);\n}\n.ollama-badge {\n  display: inline-flex;\n  align-items: center;\n  gap: 6px;\n  padding: 5px 11px;\n  border-radius: 999px;\n  background: rgba(255, 255, 255, 0.18);\n  font-size: 12px;\n  white-space: nowrap;\n}\n.ollama-badge i {\n  width: 7px;\n  height: 7px;\n  border-radius: 50%;\n  background: #fb7185;\n}\n.ollama-badge.is-online i {\n  background: #4ade80;\n  box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.24);\n}\n\n.ollama-chat__error {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n  padding: 10px 14px;\n  margin-bottom: 12px;\n  border: 1px solid #fecaca;\n  border-radius: 12px;\n  background: #fff5f5;\n  color: #b91c1c;\n  font-size: 12px;\n}\n.ollama-chat__error button {\n  border: 0;\n  background: transparent;\n  color: #b91c1c;\n  text-decoration: underline;\n  cursor: pointer;\n  font: inherit;\n}\n\n.ollama-chat__layout {\n  display: grid;\n  grid-template-columns: minmax(300px, 400px) minmax(0, 1fr);\n  gap: 14px;\n  align-items: start;\n}\n.ollama-chat__side {\n  display: flex;\n  flex-direction: column;\n  gap: 6px;\n  min-width: 0;\n  /* \u9AD8\u5EA6\u4E0E\u53F3\u4FA7\u5BF9\u8BDD\u6846\u4E00\u81F4\uFF1B\u5185\u5BB9\u8D85\u51FA\u65F6\u53EA\u5728\u8FD9\u680F\u5185\u6EDA\uFF0C\u4E0D\u628A\u6574\u9875\u6491\u957F\u3002 */\n  height: var(--oc-panel-height);\n  overflow-y: auto;\n}\n.ollama-card {\n  padding: 16px;\n  border: 1px solid var(--oc-line);\n  border-radius: 16px;\n  background: #fff;\n  box-shadow: 0 3px 14px rgba(31, 41, 55, 0.05);\n  min-width: 0;\n}\n.ollama-card__head {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 8px;\n  margin-bottom: 12px;\n}\n.ollama-card__head h3 {\n  margin: 0;\n  font-size: 15px;\n  font-weight: 700;\n}\n/* \u5DE6\u4FA7\u4E24\u5F20\u7EF4\u62A4\u5361\u7D27\u51D1\u6392\u5E03\uFF0C\u914D\u5408\u4E00\u5C4F\u9AD8\u5EA6 */\n.ollama-chat__side .ollama-card {\n  padding: 12px;\n}\n.ollama-chat__side .ollama-card__head {\n  margin-bottom: 8px;\n}\n.ollama-check,\n.ollama-select {\n  display: inline-flex;\n  align-items: center;\n  gap: 5px;\n  font-size: 11px;\n  color: var(--oc-muted);\n  white-space: nowrap;\n}\n.ollama-check input {\n  accent-color: var(--oc-primary);\n}\n.ollama-select select {\n  padding: 5px 8px;\n  border: 1px solid var(--oc-line);\n  border-radius: 8px;\n  background: #f8f9fd;\n  color: var(--oc-ink);\n  font: inherit;\n  font-size: 12px;\n  max-width: 160px;\n}\n.ollama-btn {\n  padding: 6px 11px;\n  border: 1px solid var(--oc-line);\n  border-radius: 9px;\n  background: #fff;\n  color: #4b5563;\n  font: inherit;\n  font-size: 12px;\n  cursor: pointer;\n  white-space: nowrap;\n  transition: background 0.15s, box-shadow 0.15s, transform 0.15s;\n}\n.ollama-btn:hover:not(:disabled) {\n  background: #f4f5ff;\n  border-color: #c7d2fe;\n  transform: translateY(-1px);\n}\n.ollama-btn:disabled {\n  opacity: 0.45;\n  cursor: not-allowed;\n}\n.ollama-btn--primary {\n  border-color: transparent;\n  background: linear-gradient(120deg, var(--oc-primary), var(--oc-primary-2));\n  color: #fff;\n  box-shadow: 0 3px 10px rgba(99, 102, 241, 0.24);\n}\n.ollama-btn--primary:hover:not(:disabled) {\n  background: linear-gradient(120deg, #5457e8, #7c3aed);\n}\n.ollama-btn--text {\n  border-color: transparent;\n  background: transparent;\n  color: var(--oc-primary);\n  padding: 5px 7px;\n}\n.ollama-btn--stop {\n  border-color: #fecaca;\n  background: #fff1f2;\n  color: #e11d48;\n}\n.ollama-empty {\n  padding: 22px 12px;\n  text-align: center;\n  color: var(--oc-muted);\n  font-size: 12px;\n}\n\n.ollama-models__batch {\n  display: flex;\n  align-items: center;\n  flex-wrap: wrap;\n  gap: 6px;\n  padding: 6px;\n  margin-bottom: 8px;\n  border-radius: 11px;\n  background: #f7f8ff;\n}\n.ollama-models__count {\n  margin-right: auto;\n  font-size: 11px;\n  color: var(--oc-muted);\n}\n.ollama-models__list {\n  display: flex;\n  flex-direction: column;\n  gap: 8px;\n}\n.ollama-model {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  padding: 7px;\n  border: 1px solid var(--oc-line);\n  border-left: 3px solid #e5e7eb;\n  border-radius: 11px;\n  background: #fff;\n  transition: border-color 0.15s, background 0.15s;\n}\n.ollama-model.is-running {\n  border-left-color: #22c55e;\n  background: #f7fefa;\n}\n.ollama-model.is-selected {\n  border-color: #c7d2fe;\n  background: #f5f6ff;\n}\n.ollama-model__check input {\n  accent-color: var(--oc-primary);\n}\n.ollama-model__info {\n  flex: 1;\n  min-width: 0;\n}\n.ollama-model__name {\n  font-size: 13px;\n  font-weight: 600;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n.ollama-model__meta {\n  margin-top: 3px;\n  font-size: 10px;\n  color: var(--oc-muted);\n}\n.ollama-model__state {\n  padding: 3px 7px;\n  border-radius: 999px;\n  background: #f1f3f8;\n  color: var(--oc-muted);\n  font-size: 10px;\n  white-space: nowrap;\n}\n.ollama-model__state.is-on {\n  background: #dcfce7;\n  color: #15803d;\n}\n\n.ollama-prompts__hint {\n  margin: -2px 0 6px;\n  font-size: 11px;\n  color: var(--oc-muted);\n}\n.ollama-prompts__source {\n  display: block;\n  margin-top: 2px;\n  opacity: 0.75;\n  font-size: 10px;\n}\n.ollama-prompts__list {\n  display: flex;\n  flex-direction: column;\n  gap: 4px;\n}\n.ollama-prompts__row {\n  display: flex;\n  align-items: center;\n  gap: 6px;\n  padding: 3px 8px;\n  border-radius: 9px;\n  background: #f8f9fd;\n  font-size: 11px;\n}\n.ollama-prompts__row span {\n  flex: 1;\n  min-width: 0;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n.ollama-prompts__row button {\n  border: 0;\n  background: transparent;\n  color: var(--oc-primary);\n  font: inherit;\n  font-size: 11px;\n  cursor: pointer;\n}\n.ollama-prompts__row button.is-danger {\n  color: #e11d48;\n}\n.ollama-prompts__form {\n  display: flex;\n  gap: 6px;\n  flex-wrap: wrap;\n  margin-top: 6px;\n}\n.ollama-prompts__form input {\n  flex: 1 1 140px;\n  min-width: 0;\n  padding: 5px 9px;\n  border: 1px solid var(--oc-line);\n  border-radius: 9px;\n  font: inherit;\n  font-size: 12px;\n  outline: none;\n}\n.ollama-prompts__form input:focus {\n  border-color: #a5b4fc;\n}\n\n.ollama-dialog {\n  display: flex;\n  flex-direction: column;\n  /* \u51CF\u6389\u9876\u680F\u3001\u6807\u7B7E\u680F\u3001\u63D2\u4EF6\u6807\u9898\u4E0E\u9875\u811A\u7559\u767D\uFF0C\u5E76\u4E0E\u5DE6\u680F\u5E95\u90E8\u5BF9\u9F50\u3002 */\n  height: var(--oc-panel-height);\n  min-height: 0;\n  padding: 0;\n  overflow: hidden;\n}\n.ollama-dialog__head {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  flex-wrap: wrap;\n  gap: 8px;\n  padding: 10px 14px;\n  border-bottom: 1px solid var(--oc-line);\n  background: #fff;\n}\n.ollama-dialog__title {\n  display: flex;\n  align-items: center;\n  gap: 8px;\n  font-size: 14px;\n  font-weight: 700;\n}\n.ollama-dialog__dot {\n  width: 9px;\n  height: 9px;\n  border-radius: 50%;\n  background: linear-gradient(120deg, var(--oc-primary), var(--oc-primary-2));\n  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.14);\n}\n.ollama-dialog__tools {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  flex-wrap: wrap;\n}\n.ollama-dialog__body {\n  flex: 1;\n  min-height: 0;\n  overflow-y: auto;\n  padding: 12px 14px;\n  background: radial-gradient(circle at 12% 8%, #f5f6ff 0%, #fbfcff 45%, #fff 100%);\n  scroll-behavior: smooth;\n}\n.ollama-dialog__body::-webkit-scrollbar,\n.ollama-prompts__list::-webkit-scrollbar {\n  width: 8px;\n}\n.ollama-dialog__body::-webkit-scrollbar-thumb,\n.ollama-prompts__list::-webkit-scrollbar-thumb {\n  border-radius: 999px;\n  background: #dfe3f0;\n}\n.ollama-dialog__welcome {\n  display: grid;\n  place-items: center;\n  align-content: center;\n  gap: 10px;\n  height: 100%;\n  color: var(--oc-muted);\n  font-size: 13px;\n  text-align: center;\n}\n.ollama-dialog__welcome span {\n  font-size: 42px;\n}\n.ollama-dialog__welcome p {\n  margin: 0;\n}\n.ollama-msg {\n  display: flex;\n  gap: 10px;\n  margin-bottom: 12px;\n}\n.ollama-msg.is-user {\n  flex-direction: row-reverse;\n}\n.ollama-msg__avatar {\n  display: grid;\n  place-items: center;\n  flex-shrink: 0;\n  width: 32px;\n  height: 32px;\n  border-radius: 10px;\n  background: #eef0ff;\n  font-size: 17px;\n}\n.ollama-msg.is-user .ollama-msg__avatar {\n  background: #e9fbe9;\n}\n.ollama-msg__main {\n  max-width: min(78%, 720px);\n  min-width: 0;\n}\n.ollama-msg__who {\n  margin-bottom: 5px;\n  font-size: 11px;\n  color: var(--oc-muted);\n}\n.ollama-msg.is-user .ollama-msg__who {\n  text-align: right;\n}\n.ollama-msg__bubble {\n  padding: 9px 12px;\n  border: 1px solid var(--oc-line);\n  border-radius: 14px 14px 14px 4px;\n  background: #fff;\n  box-shadow: 0 2px 8px rgba(31, 41, 55, 0.04);\n  font-size: 13px;\n  line-height: 1.6;\n  white-space: pre-wrap;\n  word-break: break-word;\n}\n.ollama-msg.is-user .ollama-msg__bubble {\n  border-color: transparent;\n  border-radius: 14px 14px 4px 14px;\n  background: linear-gradient(120deg, var(--oc-primary), var(--oc-primary-2));\n  color: #fff;\n}\n.ollama-msg__bubble.is-error {\n  border-color: #fecaca;\n  background: #fff5f5;\n  color: #b91c1c;\n}\n.ollama-msg__thinking {\n  margin-bottom: 7px;\n  border: 1px dashed #d8dcf0;\n  border-radius: 10px;\n  background: #fafaff;\n  font-size: 11px;\n  color: var(--oc-muted);\n}\n.ollama-msg__thinking summary {\n  padding: 7px 10px;\n  cursor: pointer;\n}\n.ollama-msg__thinking pre {\n  max-height: 180px;\n  overflow: auto;\n  margin: 0;\n  padding: 0 10px 10px;\n  font: inherit;\n  white-space: pre-wrap;\n}\n.ollama-msg__cursor {\n  animation: oc-blink 1s steps(2, start) infinite;\n  color: var(--oc-primary);\n}\n@keyframes oc-blink {\n  to {\n    visibility: hidden;\n  }\n}\n.ollama-dialog__foot {\n  padding: 8px 12px 12px;\n  border-top: 1px solid var(--oc-line);\n  background: #fff;\n}\n.ollama-dialog__notice {\n  padding: 7px 10px;\n  margin-bottom: 9px;\n  border: 1px solid #fde68a;\n  border-radius: 9px;\n  background: #fffbeb;\n  color: #92400e;\n  font-size: 11px;\n}\n.ollama-dialog__chips {\n  display: flex;\n  gap: 6px;\n  flex-wrap: wrap;\n  max-height: 76px;\n  overflow-y: auto;\n  margin-bottom: 9px;\n}\n.ollama-chip {\n  max-width: 260px;\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  padding: 5px 10px;\n  border: 1px solid #e0e3ff;\n  border-radius: 999px;\n  background: #f7f8ff;\n  color: #5457b1;\n  font: inherit;\n  font-size: 11px;\n  cursor: pointer;\n}\n.ollama-chip:hover {\n  background: #eceeff;\n}\n.ollama-dialog__input {\n  display: flex;\n  align-items: flex-end;\n  gap: 8px;\n}\n.ollama-dialog__input textarea {\n  flex: 1;\n  min-width: 0;\n  min-height: 44px;\n  max-height: 120px;\n  padding: 11px 12px;\n  border: 1px solid var(--oc-line);\n  border-radius: 12px;\n  background: #fbfcff;\n  color: var(--oc-ink);\n  font: inherit;\n  font-size: 13px;\n  line-height: 1.5;\n  resize: vertical;\n  outline: none;\n}\n.ollama-dialog__input textarea:focus {\n  border-color: #a5b4fc;\n  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);\n}\n.ollama-dialog__input .ollama-btn {\n  padding: 11px 16px;\n}\n\n/* \u53EF\u9009\u6A21\u578B\u5F39\u5C42\uFF1A\u4E0D\u5360\u9875\u9762\u9AD8\u5EA6\uFF0C\u6E05\u5355\u7531 AI/models.json \u63D0\u4F9B */\n.ollama-modal {\n  position: fixed;\n  inset: 0;\n  z-index: 1200;\n  display: grid;\n  place-items: center;\n  padding: 24px;\n  background: rgba(17, 24, 39, 0.45);\n}\n.ollama-modal__panel {\n  display: flex;\n  flex-direction: column;\n  width: min(780px, 100%);\n  max-height: min(82vh, 720px);\n  border-radius: 16px;\n  background: #fff;\n  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.28);\n  overflow: hidden;\n}\n.ollama-modal__head {\n  display: flex;\n  align-items: flex-start;\n  justify-content: space-between;\n  gap: 12px;\n  padding: 14px 18px;\n  border-bottom: 1px solid var(--oc-line);\n}\n.ollama-modal__head h3 {\n  margin: 0 0 4px;\n  font-size: 16px;\n}\n.ollama-modal__head p {\n  margin: 0;\n  font-size: 11px;\n  color: var(--oc-muted);\n}\n.ollama-modal__list {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));\n  gap: 10px;\n  overflow-y: auto;\n  padding: 12px 16px 16px;\n}\n.ollama-modal__item {\n  display: flex;\n  flex-direction: column;\n  gap: 5px;\n  padding: 11px 12px;\n  border: 1px solid var(--oc-line);\n  border-radius: 12px;\n  background: #fcfdff;\n}\n.ollama-modal__item.is-installed {\n  border-color: #c7d2fe;\n  background: #f7f8ff;\n}\n.ollama-modal__top {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 8px;\n}\n.ollama-modal__tag {\n  font-size: 13px;\n  font-family: ui-monospace, Consolas, monospace;\n}\n.ollama-modal__state {\n  font-size: 10px;\n  color: var(--oc-muted);\n  white-space: nowrap;\n}\n.ollama-modal__item.is-installed .ollama-modal__state {\n  color: #15803d;\n}\n.ollama-modal__label {\n  font-size: 12px;\n  font-weight: 600;\n}\n.ollama-modal__meta {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 5px;\n}\n.ollama-modal__meta span {\n  padding: 2px 6px;\n  border-radius: 6px;\n  background: #eef0f8;\n  color: #6b7280;\n  font-size: 10px;\n}\n.ollama-modal__hint {\n  margin: 2px 0 0;\n  font-size: 11px;\n  line-height: 1.5;\n  color: var(--oc-muted);\n}\n.ollama-modal__progress {\n  font-size: 10px;\n  color: var(--oc-primary);\n  overflow: hidden;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n.ollama-modal__actions {\n  display: flex;\n  justify-content: flex-end;\n  margin-top: auto;\n  padding-top: 4px;\n}\n\n@media (max-width: 980px) {\n  .ollama-chat__layout {\n    grid-template-columns: minmax(0, 1fr);\n  }\n  .ollama-chat__side {\n    height: auto;\n  }\n  .ollama-dialog {\n    height: clamp(300px, calc(100vh - 420px), 440px);\n  }\n}\n";
 style.dataset.openeduPlugin = "ollama-chat";
 document.head.appendChild(style);
 
@@ -269,13 +354,18 @@ function preferredModel(list) {
   );
   return best?.name ?? list[0]?.name ?? "";
 }
+function langLabel(code, t) {
+  const key = `ollama.models.lang.${code}`;
+  const value = t(key);
+  return value === key ? code : value;
+}
 function describeError(cause, t) {
   const text = cause instanceof Error ? cause.message : String(cause ?? "");
   if (/^HTTP \d+/.test(text)) return `${t("ollama.error.http")} (${text})`;
   const hint = typeof window !== "undefined" && window.location.protocol === "file:" ? ` \xB7 ${t("ollama.error.cors")}` : "";
   return `${t("ollama.error.connection")}${hint}`;
 }
-function OllamaChatPage({ t, locale, promptUrl }) {
+function OllamaChatPage({ t, locale, promptUrl, modelsUrl }) {
   const [baseUrl, setBaseUrl] = useState(() => readSetting(BASE_URL_KEY, DEFAULT_BASE_URL));
   const [models, setModels] = useState([]);
   const [running, setRunning] = useState([]);
@@ -296,7 +386,13 @@ function OllamaChatPage({ t, locale, promptUrl }) {
   const [promptFromFile, setPromptFromFile] = useState(false);
   const [draft, setDraft] = useState("");
   const [editingId, setEditingId] = useState(null);
+  const [recommended, setRecommended] = useState([]);
+  const [showModels, setShowModels] = useState(false);
+  const [pulling, setPulling] = useState(null);
+  const [pullStatus, setPullStatus] = useState("");
+  const [pullError, setPullError] = useState("");
   const abortRef = useRef(null);
+  const pullAbortRef = useRef(null);
   const scrollRef = useRef(null);
   const inputRef = useRef(null);
   const draftRef = useRef(null);
@@ -317,6 +413,15 @@ function OllamaChatPage({ t, locale, promptUrl }) {
       cancelled = true;
     };
   }, [promptUrl, locale]);
+  useEffect(() => {
+    let cancelled = false;
+    void fetchRecommendedModels(modelsUrl).then((list) => {
+      if (!cancelled) setRecommended(list);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [modelsUrl]);
   const refresh = useCallback(async () => {
     try {
       const [list, active] = await Promise.all([fetchModels(baseUrl), fetchRunning(baseUrl)]);
@@ -352,6 +457,7 @@ function OllamaChatPage({ t, locale, promptUrl }) {
   useEffect(
     () => () => {
       abortRef.current?.abort();
+      pullAbortRef.current?.abort();
     },
     []
   );
@@ -480,6 +586,38 @@ function OllamaChatPage({ t, locale, promptUrl }) {
     setDraft(item.text);
     draftRef.current?.focus();
   };
+  const chooseRecommended = (tag) => {
+    setActiveModel(tag);
+    setShowModels(false);
+  };
+  const startPull = async (tag) => {
+    if (pulling) return;
+    const controller = new AbortController();
+    pullAbortRef.current = controller;
+    setPulling(tag);
+    setPullStatus("");
+    setPullError("");
+    try {
+      await pullModel(
+        baseUrl,
+        tag,
+        (progress) => {
+          setPullStatus(
+            progress.total && progress.completed ? `${progress.status ?? ""} ${Math.round(progress.completed / progress.total * 100)}%` : progress.status ?? ""
+          );
+        },
+        controller.signal
+      );
+      await refresh();
+      setActiveModel(tag);
+    } catch (cause) {
+      if (!controller.signal.aborted) setPullError(describeError(cause, t));
+    } finally {
+      pullAbortRef.current = null;
+      setPulling(null);
+      setPullStatus("");
+    }
+  };
   const selectedLabel = useMemo(() => `${t("ollama.model.selected")} ${selected.length}`, [selected.length, t]);
   const activeInfo = useMemo(
     () => models.find((item) => item.name === activeModel),
@@ -508,7 +646,16 @@ function OllamaChatPage({ t, locale, promptUrl }) {
       checked: autoRefresh,
       onChange: (event) => setAutoRefresh(event.target.checked)
     }
-  ), t("ollama.model.autoRefresh"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-models__batch" }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { className: "ollama-models__count" }, selectedLabel), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+  ), t("ollama.model.autoRefresh")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+    "button",
+    {
+      type: "button",
+      className: "ollama-btn ollama-btn--text",
+      onClick: () => setShowModels(true)
+    },
+    "\u{1F4CB} ",
+    t("ollama.models.open")
+  )), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-models__batch" }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { className: "ollama-models__count" }, selectedLabel), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
     "button",
     {
       type: "button",
@@ -689,7 +836,59 @@ function OllamaChatPage({ t, locale, promptUrl }) {
     },
     "\u27A4 ",
     t("ollama.chat.send")
-  ))))));
+  ))))), showModels ? /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+    "div",
+    {
+      className: "ollama-modal",
+      onClick: () => {
+        if (!pulling) setShowModels(false);
+      }
+    },
+    /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-modal__panel", onClick: (event) => event.stopPropagation() }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-modal__head" }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", null, /* @__PURE__ */ __OPENEDU_REACT__.createElement("h3", null, t("ollama.models.title")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("p", null, t("ollama.models.hint"), " \xB7 AI/models.json")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("button", { type: "button", className: "ollama-btn", onClick: () => setShowModels(false) }, "\u2715 ", t("ollama.models.close"))), pullError ? /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-chat__error" }, "\u26A0\uFE0F ", pullError) : null, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-modal__list" }, !recommended.length ? /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-empty" }, t("ollama.models.emptyFile")) : recommended.map((item) => {
+      const installed = models.some((model) => model.name === item.tag);
+      const isPulling = pulling === item.tag;
+      return /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+        "div",
+        {
+          key: item.tag,
+          className: `ollama-modal__item ${installed ? "is-installed" : ""}`
+        },
+        /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-modal__top" }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("strong", { className: "ollama-modal__tag" }, item.tag), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { className: "ollama-modal__state" }, installed ? t("ollama.models.installed") : item.size ?? "")),
+        /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-modal__label" }, localizedText(item.label, locale)),
+        /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-modal__meta" }, item.ram ? /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", null, t("ollama.models.ram"), " ", item.ram) : null, item.langs?.length ? /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", null, t("ollama.models.langs"), " ", item.langs.map((code) => langLabel(code, t)).join(" / ")) : null, item.caps?.map((cap) => /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { key: cap }, cap))),
+        /* @__PURE__ */ __OPENEDU_REACT__.createElement("p", { className: "ollama-modal__hint" }, localizedText(item.hint, locale)),
+        isPulling && pullStatus ? /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-modal__progress" }, pullStatus) : null,
+        /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { className: "ollama-modal__actions" }, installed ? /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+          "button",
+          {
+            type: "button",
+            className: "ollama-btn ollama-btn--primary",
+            onClick: () => chooseRecommended(item.tag)
+          },
+          t("ollama.models.choose")
+        ) : isPulling ? /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+          "button",
+          {
+            type: "button",
+            className: "ollama-btn ollama-btn--stop",
+            onClick: () => pullAbortRef.current?.abort()
+          },
+          "\u25A0 ",
+          t("ollama.models.stopPull")
+        ) : /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+          "button",
+          {
+            type: "button",
+            className: "ollama-btn",
+            disabled: Boolean(pulling),
+            onClick: () => void startPull(item.tag)
+          },
+          "\u2B07 ",
+          t("ollama.models.pull")
+        ))
+      );
+    })))
+  ) : null);
 }
 
 // shared/pluginI18n.ts
@@ -727,6 +926,21 @@ var messages = {
     "ollama.model.clearSelection": "\u53D6\u6D88\u9009\u62E9",
     "ollama.model.selected": "\u5DF2\u9009",
     "ollama.model.autoRefresh": "\u6BCF 5 \u79D2\u81EA\u52A8\u5237\u65B0\u72B6\u6001",
+    "ollama.models.open": "\u53EF\u9009\u6A21\u578B",
+    "ollama.models.title": "\u53EF\u9009\u6A21\u578B\u6E05\u5355",
+    "ollama.models.hint": "\u6309\u4F60\u81EA\u5DF1\u7684\u673A\u5668\u5185\u5B58\u4E0E\u8BED\u8A00\u6311\u9009\uFF0C\u6E05\u5355\u53EF\u81EA\u884C\u7EF4\u62A4",
+    "ollama.models.installed": "\u5DF2\u5B89\u88C5",
+    "ollama.models.choose": "\u9009\u7528",
+    "ollama.models.pull": "\u62C9\u53D6",
+    "ollama.models.stopPull": "\u505C\u6B62\u62C9\u53D6",
+    "ollama.models.close": "\u5173\u95ED",
+    "ollama.models.ram": "\u5185\u5B58",
+    "ollama.models.langs": "\u8BED\u8A00",
+    "ollama.models.emptyFile": "\u6E05\u5355\u4E3A\u7A7A\u6216\u4E0D\u53EF\u8BFB\uFF0C\u8BF7\u68C0\u67E5 AI/models.json",
+    "ollama.models.lang.zh": "\u4E2D\u6587",
+    "ollama.models.lang.en": "\u82F1\u6587",
+    "ollama.models.lang.multi": "\u591A\u8BED",
+    "ollama.models.lang.code": "\u4EE3\u7801",
     "ollama.chat.title": "\u5BF9\u8BDD",
     "ollama.chat.model": "\u6A21\u578B",
     "ollama.chat.placeholder": "\u8F93\u5165\u6D88\u606F\uFF0C\u6309 Enter \u53D1\u9001\u2026",
@@ -779,6 +993,21 @@ var messages = {
     "ollama.model.clearSelection": "\u53D6\u6D88\u9078\u64C7",
     "ollama.model.selected": "\u5DF2\u9078",
     "ollama.model.autoRefresh": "\u6BCF 5 \u79D2\u81EA\u52D5\u66F4\u65B0\u72C0\u614B",
+    "ollama.models.open": "\u53EF\u9078\u6A21\u578B",
+    "ollama.models.title": "\u53EF\u9078\u6A21\u578B\u6E05\u55AE",
+    "ollama.models.hint": "\u4F9D\u4F60\u81EA\u5DF1\u7684\u6A5F\u5668\u8A18\u61B6\u9AD4\u8207\u8A9E\u8A00\u6311\u9078\uFF0C\u6E05\u55AE\u53EF\u81EA\u884C\u7DAD\u8B77",
+    "ollama.models.installed": "\u5DF2\u5B89\u88DD",
+    "ollama.models.choose": "\u9078\u7528",
+    "ollama.models.pull": "\u62C9\u53D6",
+    "ollama.models.stopPull": "\u505C\u6B62\u62C9\u53D6",
+    "ollama.models.close": "\u95DC\u9589",
+    "ollama.models.ram": "\u8A18\u61B6\u9AD4",
+    "ollama.models.langs": "\u8A9E\u8A00",
+    "ollama.models.emptyFile": "\u6E05\u55AE\u70BA\u7A7A\u6216\u4E0D\u53EF\u8B80\uFF0C\u8ACB\u6AA2\u67E5 AI/models.json",
+    "ollama.models.lang.zh": "\u4E2D\u6587",
+    "ollama.models.lang.en": "\u82F1\u6587",
+    "ollama.models.lang.multi": "\u591A\u8A9E",
+    "ollama.models.lang.code": "\u7A0B\u5F0F\u78BC",
     "ollama.chat.title": "\u5C0D\u8A71",
     "ollama.chat.model": "\u6A21\u578B",
     "ollama.chat.placeholder": "\u8F38\u5165\u8A0A\u606F\uFF0C\u6309 Enter \u50B3\u9001\u2026",
@@ -831,6 +1060,21 @@ var messages = {
     "ollama.model.clearSelection": "Clear selection",
     "ollama.model.selected": "Selected",
     "ollama.model.autoRefresh": "Auto-refresh every 5s",
+    "ollama.models.open": "Model list",
+    "ollama.models.title": "Recommended models",
+    "ollama.models.hint": "Pick by your own hardware and language; this list is maintained separately",
+    "ollama.models.installed": "Installed",
+    "ollama.models.choose": "Use",
+    "ollama.models.pull": "Pull",
+    "ollama.models.stopPull": "Stop pull",
+    "ollama.models.close": "Close",
+    "ollama.models.ram": "RAM",
+    "ollama.models.langs": "Languages",
+    "ollama.models.emptyFile": "List is empty or unreadable \u2014 check AI/models.json",
+    "ollama.models.lang.zh": "Chinese",
+    "ollama.models.lang.en": "English",
+    "ollama.models.lang.multi": "Multilingual",
+    "ollama.models.lang.code": "Code",
     "ollama.chat.title": "Chat",
     "ollama.chat.model": "Model",
     "ollama.chat.placeholder": "Type a message, press Enter to send\u2026",
@@ -881,6 +1125,7 @@ var plugin = {
     if (!dashboardApi) throw new Error("ollama-chat requires the platform dashboard API");
     const contentApi = ctx.getApi("content-core");
     const promptUrl = contentApi?.assetUrl("AI", "prompt.json") ?? null;
+    const modelsUrl = contentApi?.assetUrl("AI", "models.json") ?? null;
     const t = createT(ctx);
     const title = t("ollama.menu.title");
     dashboardApi.registerDashboard({
@@ -893,7 +1138,15 @@ var plugin = {
     ctx.registerRoute({
       path: ROUTE,
       title,
-      component: ({ ctx: routeCtx }) => /* @__PURE__ */ __OPENEDU_REACT__.createElement(OllamaChatPage, { t: createT(routeCtx), locale: routeCtx.locale, promptUrl })
+      component: ({ ctx: routeCtx }) => /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+        OllamaChatPage,
+        {
+          t: createT(routeCtx),
+          locale: routeCtx.locale,
+          promptUrl,
+          modelsUrl
+        }
+      )
     });
     cleanup = () => dashboardApi.unregisterDashboard(ENTRY_ID);
   },
