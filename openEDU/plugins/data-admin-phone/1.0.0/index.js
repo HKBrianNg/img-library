@@ -1094,6 +1094,8 @@ var messages = {
     "dataAdmin.phone.sortName": "\u6309\u540D\u79F0\u6392\u5E8F",
     "dataAdmin.phone.sortNameAsc": "\u540D\u79F0 \u2191",
     "dataAdmin.phone.sortNameDesc": "\u540D\u79F0 \u2193",
+    "dataAdmin.phone.resultLoaded": "\u5DF2\u8F7D\u5165",
+    "dataAdmin.phone.resultNoItems": "\u6863\u91CC\u6CA1\u6709\u53EF\u7F16\u8F91\u7684\u6761\u76EE\uFF0C\u6216 JSON \u65E0\u6CD5\u89E3\u6790",
     "dataAdmin.phone.aiSomeFailed": "\u90E8\u5206\u56FE\u7247\u8BC6\u522B\u5931\u8D25\uFF0C\u8BE6\u60C5\u89C1\u4E0B\u65B9\u6E05\u5355\u3002",
     "dataAdmin.videos.capabilityNote": "\u5728\u7EBF\u641C\u7D22\u3001\u5BFC\u5165\u4E0E\u6293\u5B57\u5E55\u4F9D\u8D56\u540E\u7AEF yt-dlp\uFF1B\u7F3A\u5931\u65F6\u540E\u7AEF\u4F1A\u8FD4\u56DE\u660E\u786E\u9519\u8BEF\u3002",
     "dataAdmin.phone.setSaveDir": "\u6307\u5B9A\u6587\u4EF6\u5939",
@@ -1207,6 +1209,8 @@ var messages = {
     "dataAdmin.phone.sortName": "\u6309\u540D\u7A31\u6392\u5E8F",
     "dataAdmin.phone.sortNameAsc": "\u540D\u7A31 \u2191",
     "dataAdmin.phone.sortNameDesc": "\u540D\u7A31 \u2193",
+    "dataAdmin.phone.resultLoaded": "\u5DF2\u8F09\u5165",
+    "dataAdmin.phone.resultNoItems": "\u6A94\u6848\u88E1\u6C92\u6709\u53EF\u7DE8\u8F2F\u7684\u689D\u76EE\uFF0C\u6216 JSON \u7121\u6CD5\u89E3\u6790",
     "dataAdmin.phone.aiSomeFailed": "\u90E8\u5206\u5716\u7247\u8FA8\u8B58\u5931\u6557\uFF0C\u8A73\u60C5\u8ACB\u898B\u4E0B\u65B9\u6E05\u55AE\u3002",
     "dataAdmin.videos.capabilityNote": "\u7DDA\u4E0A\u641C\u5C0B\u3001\u532F\u5165\u8207\u6293\u5B57\u5E55\u4F9D\u8CF4\u5F8C\u7AEF yt-dlp\uFF1B\u7F3A\u5931\u6642\u5F8C\u7AEF\u6703\u56DE\u50B3\u660E\u78BA\u932F\u8AA4\u3002",
     "dataAdmin.phone.setSaveDir": "\u6307\u5B9A\u8CC7\u6599\u593E",
@@ -1320,6 +1324,8 @@ var messages = {
     "dataAdmin.phone.sortName": "Sort by name",
     "dataAdmin.phone.sortNameAsc": "Name \u2191",
     "dataAdmin.phone.sortNameDesc": "Name \u2193",
+    "dataAdmin.phone.resultLoaded": "Loaded",
+    "dataAdmin.phone.resultNoItems": "No editable entries in the file, or the JSON cannot be parsed",
     "dataAdmin.phone.aiSomeFailed": "Some images failed recognition; see the list below.",
     "dataAdmin.videos.capabilityNote": "Online search, import and transcript fetching need backend yt-dlp; the backend returns a clear error when it is missing.",
     "dataAdmin.phone.setSaveDir": "Set folder",
@@ -1531,28 +1537,53 @@ function appendBookItems(jsonText, newItems, bookTitle) {
     2
   );
 }
-function extractItems(parsed) {
-  const valid = (entry) => !!entry && typeof entry === "object";
-  if (Array.isArray(parsed)) return parsed.filter(valid);
-  const chapters = asRecord(parsed).chapters;
-  if (!Array.isArray(chapters)) return [];
-  return chapters.flatMap((chapter) => {
-    const content = asRecord(chapter).content;
-    return Array.isArray(content) ? content.filter(valid) : [];
+function extractEntries(parsed) {
+  const rows = [];
+  const add = (value, fallback) => {
+    if (!value || typeof value !== "object") return;
+    const item = value;
+    const filename = asString(item.filename ?? asRecord(item.content).imageLink ?? item.imageLink) || fallback;
+    rows.push({ item, filename });
+  };
+  if (Array.isArray(parsed)) {
+    parsed.forEach((value) => add(value, ""));
+  } else {
+    const chapters = asRecord(parsed).chapters;
+    if (Array.isArray(chapters)) {
+      chapters.forEach((chapter) => {
+        const row = asRecord(chapter);
+        const fallback = asString(asRecord(row.title).imageLink ?? row.imageLink);
+        if (Array.isArray(row.content)) row.content.forEach((value) => add(value, fallback));
+      });
+    }
+  }
+  const used = /* @__PURE__ */ new Map();
+  return rows.map(({ item, filename }, index) => {
+    const base = filename.split(",").map((name) => name.trim()).filter(Boolean)[0] || `item-${index + 1}`;
+    const seen = (used.get(base) ?? 0) + 1;
+    used.set(base, seen);
+    return { item, filename, key: seen === 1 ? base : `${base}#${seen}` };
   });
 }
-function itemImageLink(item) {
-  return asString(item.filename ?? asRecord(item.content).imageLink ?? item.imageLink);
+function itemField(item) {
+  if (typeof item.content === "string") return "content";
+  const content = asRecord(item.content);
+  if (asString(content.zh) || !asString(content.en)) return "zh";
+  return "en";
 }
 function itemText(item) {
-  if (typeof item.content === "string") return item.content;
-  return asString(asRecord(item.content).zh ?? item.zh);
+  const field = itemField(item);
+  if (field === "content") return asString(item.content);
+  if (field === "zh") return asString(asRecord(item.content).zh);
+  if (field === "en") return asString(asRecord(item.content).en);
+  return asString(item.zh ?? item.en);
 }
 function setItemText(item, text) {
-  if (typeof item.content === "string" || !item.content || typeof item.content !== "object") {
+  const field = itemField(item);
+  if (!item.content || typeof item.content !== "object") {
     item.content = text;
   } else {
-    asRecord(item.content).zh = text;
+    asRecord(item.content)[field] = text;
   }
 }
 function collectDoneImages(jsonText) {
@@ -1563,8 +1594,8 @@ function collectDoneImages(jsonText) {
   } catch {
     return done;
   }
-  extractItems(parsed).forEach((item) => {
-    itemImageLink(item).split(",").map((name) => name.trim()).filter(Boolean).forEach((name) => done.add(name));
+  extractEntries(parsed).forEach(({ filename }) => {
+    filename.split(",").map((name) => name.trim()).filter(Boolean).forEach((name) => done.add(name));
   });
   return done;
 }
@@ -1575,7 +1606,7 @@ function renderEditableText(jsonText) {
   } catch {
     return "";
   }
-  return extractItems(parsed).map((item) => `### ${itemImageLink(item)}
+  return extractEntries(parsed).map(({ item, key }) => `### ${key}
 ${itemText(item)}`).filter((block) => block !== "### \n").join("\n\n");
 }
 function applyEditableText(jsonText, edited) {
@@ -1591,15 +1622,14 @@ function applyEditableText(jsonText, edited) {
   } catch {
     parsed = { chapters: [{ content: [] }] };
   }
-  const items = extractItems(parsed);
+  const entries = extractEntries(parsed);
   let updated = 0;
-  items.forEach((item) => {
-    const link = itemImageLink(item);
-    if (!blocks.has(link)) return;
-    setItemText(item, blocks.get(link) ?? "");
+  entries.forEach(({ item, key }) => {
+    if (!blocks.has(key)) return;
+    setItemText(item, blocks.get(key) ?? "");
     updated += 1;
   });
-  const known = new Set(items.map(itemImageLink));
+  const known = new Set(entries.map(({ key }) => key));
   return {
     json: JSON.stringify(parsed, null, 2),
     updated,
@@ -1885,9 +1915,16 @@ function PhonePage({ dataApi, t }) {
     try {
       const result = await adminCall(dataApi, "phone", "readJson", { file: targetFile });
       const json = pickText(result, "json", "content", "text");
+      const text = renderEditableText(json);
+      const count = text.split(/^### /m).length - 1;
+      const file = pickText(result, "file") || `tmp/${targetFile}`;
       setContentJson(json);
-      setEditableText(renderEditableText(json));
-      setSavedFile(pickText(result, "file") || `tmp/${targetFile}`);
+      setEditableText(text);
+      setSavedFile(file);
+      setStatus(`${t("dataAdmin.phone.resultLoaded", "\u5DF2\u8F7D\u5165")}: ${file} \xB7 ${count}`);
+      if (json.trim() && count === 0) {
+        setError(`${file}: ${t("dataAdmin.phone.resultNoItems", "\u6863\u91CC\u6CA1\u6709\u53EF\u7F16\u8F91\u7684\u6761\u76EE\uFF0C\u6216 JSON \u65E0\u6CD5\u89E3\u6790")}`);
+      }
     } catch (reason) {
       setError(`${t("dataAdmin.phone.aiLoadFailed")}: ${errorMessage(reason)}`);
     }

@@ -15,6 +15,12 @@
         "en": "Kindergarten Songs",
         "icon": "",
         "contentLink": "幼稚园歌曲.json"
+        },
+        {
+        "name": "幼稚园英文歌曲",
+        "en": "Kindergarten English Songs",
+        "icon": "",
+        "contentLink": "幼稚园英文歌曲.json"
         }
     ]
 }
