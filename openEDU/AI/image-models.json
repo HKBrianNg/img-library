@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "tag": "Z-Image Turbo",
+      "mode": "workflow",
+      "license": "Apache-2.0",
+      "vram": "8 GB (FP8) / 5-6 GB (GGUF)",
+      "steps": 8,
+      "cfg": 1,
+      "width": 1024,
+      "height": 1024,
+      "label": {
+        "zh-CN": "速度与许可均衡（推荐默认）",
+        "zh-TW": "速度與授權均衡（推薦預設）",
+        "en": "Balanced speed & license (recommended)"
+      },
+      "hint": {
+        "zh-CN": "6B，8 步出图，中英双语文字渲染，Apache 2.0 可商用。ComfyUI 通常用 UNETLoader + 文本编码器工作流，请导入对应的 API 格式工作流。",
+        "zh-TW": "6B，8 步出圖，中英雙語文字渲染，Apache 2.0 可商用。ComfyUI 通常用 UNETLoader + 文字編碼器工作流，請匯入對應的 API 格式工作流。",
+        "en": "6B, 8 steps, renders Chinese and English text, Apache 2.0. ComfyUI usually uses a UNETLoader + text encoder workflow; import the matching API-format workflow."
+      }
+    },
+    {
+      "tag": "FLUX.2 [klein] 4B",
+      "mode": "workflow",
+      "license": "Apache-2.0",
+      "vram": "8-13 GB",
+      "steps": 4,
+      "cfg": 1,
+      "width": 1024,
+      "height": 1024,
+      "label": {
+        "zh-CN": "最快出图",
+        "zh-TW": "最快出圖",
+        "en": "Fastest"
+      },
+      "hint": {
+        "zh-CN": "4 步出图，图内文字与多图参考表现好，Apache 2.0 可商用；需导入 FLUX.2 Klein 的 API 工作流。",
+        "zh-TW": "4 步出圖，圖內文字與多圖參考表現好，Apache 2.0 可商用；需匯入 FLUX.2 Klein 的 API 工作流。",
+        "en": "4 steps, strong text rendering and multi-reference editing, Apache 2.0. Import a FLUX.2 Klein API workflow."
+      }
+    },
+    {
+      "tag": "FLUX.1 [schnell]",
+      "mode": "checkpoint",
+      "checkpoint": "flux1-schnell.safetensors",
+      "license": "Apache-2.0",
+      "vram": "约 12 GB (FP8/GGUF)",
+      "steps": 4,
+      "cfg": 1,
+      "width": 1024,
+      "height": 1024,
+      "label": {
+        "zh-CN": "简易模式可直用",
+        "zh-TW": "簡易模式可直用",
+        "en": "Works in simple mode"
+      },
+      "hint": {
+        "zh-CN": "12B 蒸馏版，4 步快速出图，Apache 2.0 可商用；若为单文件 checkpoint 可直接用简易模式。",
+        "zh-TW": "12B 蒸餾版，4 步快速出圖，Apache 2.0 可商用；若為單檔 checkpoint 可直接用簡易模式。",
+        "en": "12B distilled, 4 steps, Apache 2.0. If installed as a single-file checkpoint, simple mode works directly."
+      }
+    },
+    {
+      "tag": "SDXL 1.0",
+      "mode": "checkpoint",
+      "checkpoint": "sd_xl_base_1.0.safetensors",
+      "license": "CreativeML OpenRAIL++",
+      "vram": "6-8 GB",
+      "steps": 30,
+      "cfg": 7,
+      "width": 1024,
+      "height": 1024,
+      "label": {
+        "zh-CN": "LoRA 生态最广",
+        "zh-TW": "LoRA 生態最廣",
+        "en": "Largest LoRA ecosystem"
+      },
+      "hint": {
+        "zh-CN": "2.6B，简易模式直接可用，风格微调与 LoRA 最多，但图内文字较弱。",
+        "zh-TW": "2.6B，簡易模式直接可用，風格微調與 LoRA 最多，但圖內文字較弱。",
+        "en": "2.6B, works in simple mode; the widest style/LoRA ecosystem, but weak at text inside images."
+      }
+    },
+    {
+      "tag": "Stable Diffusion 1.5",
+      "mode": "checkpoint",
+      "checkpoint": "v1-5-pruned-emaonly.safetensors",
+      "license": "CreativeML OpenRAIL-M",
+      "vram": "4-6 GB",
+      "steps": 20,
+      "cfg": 7,
+      "width": 512,
+      "height": 512,
+      "label": {
+        "zh-CN": "最低硬件门槛",
+        "zh-TW": "最低硬體門檻",
+        "en": "Lowest hardware bar"
+      },
+      "hint": {
+        "zh-CN": "老模型，512×512，速度最快、生态成熟；画质与文字能力已明显落后新模型。",
+        "zh-TW": "舊模型，512×512，速度最快、生態成熟；畫質與文字能力已明顯落後新模型。",
+        "en": "Legacy 512x512 model, fastest with a mature ecosystem; image quality and text are well behind newer models."
+      }
+    },
+    {
+      "tag": "Qwen-Image (20B)",
+      "mode": "workflow",
+      "license": "Apache-2.0",
+      "vram": "约 24 GB / GGUF 约 12 GB",
+      "width": 1328,
+      "height": 1328,
+      "label": {
+        "zh-CN": "中文排版最强之一",
+        "zh-TW": "中文排版最強之一",
+        "en": "Best Chinese text rendering"
+      },
+      "hint": {
+        "zh-CN": "20B MMDiT，Apache 2.0 可商用，图内中文文字渲染强；需导入官方 API 工作流。",
+        "zh-TW": "20B MMDiT，Apache 2.0 可商用，圖內中文文字渲染強；需匯入官方 API 工作流。",
+        "en": "20B MMDiT, Apache 2.0, excellent Chinese text in images; import the official API workflow."
+      }
+    },
+    {
+      "tag": "FLUX.1 [dev]",
+      "mode": "workflow",
+      "license": "FLUX [dev] 非商用许可",
+      "vram": "12-15 GB (FP8) / 7-9 GB (GGUF Q4)",
+      "steps": 20,
+      "cfg": 1,
+      "width": 1024,
+      "height": 1024,
+      "label": {
+        "zh-CN": "提示词遵循好（非商用）",
+        "zh-TW": "提示詞遵循好（非商用）",
+        "en": "Prompt adherence (non-commercial)"
+      },
+      "hint": {
+        "zh-CN": "12B，写实与提示词遵循好、插件多；权重仅供非商业用途，商用需另购授权。",
+        "zh-TW": "12B，寫實與提示詞遵循好、外掛多；權重僅供非商業用途，商用需另購授權。",
+        "en": "12B, strong photorealism and prompt adherence; weights are non-commercial only and require a separate license for business use."
+      }
+    },
+    {
+      "tag": "Qwen-Image-2.1",
+      "mode": "workflow",
+      "license": "Qwen Research License（仅研究评测）",
+      "vram": "文件约 7-33 GB",
+      "width": 2048,
+      "height": 2048,
+      "label": {
+        "zh-CN": "2K / 透明图（仅研究）",
+        "zh-TW": "2K / 透明圖（僅研究）",
+        "en": "2K / RGBA (research only)"
+      },
+      "hint": {
+        "zh-CN": "原生 RGBA、最多 10 张参考图、2K 输出；改为研究许可，商用需单独申请。",
+        "zh-TW": "原生 RGBA、最多 10 張參考圖、2K 輸出；改為研究授權，商用需單獨申請。",
+        "en": "Native RGBA, up to 10 reference images, 2K output; now research-only and requires a separate commercial request."
+      }
+    }
+  ]
+}
