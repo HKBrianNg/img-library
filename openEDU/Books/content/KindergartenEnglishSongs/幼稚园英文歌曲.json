@@ -37,7 +37,7 @@
           },
           "content": {
             "zh": "",
-            "en": "Good morning (afternoon),\nGood morning (afternoon),\nGood morning (afternoon) to you,\nGood morning (afternoon),\nGood morning (afternoon),\nHow nice to see you.\n\nGood morning!\nGood afternoon!"
+            "en": "Good morning (afternoon),\nGood morning (afternoon),\nGood morning (afternoon) to you,\nGood morning (afternoon),\nGood morning (afternoon),\nHow nice to see you.\nGood morning!\nGood afternoon!"
           }
         },
         {
@@ -64,15 +64,15 @@
     },
     {
       "title": {
-        "zh": "",
-        "en": "School",
+        "zh": "同学",
+        "en": "Classmate",
         "imageLink": "3.jpg"
       },
       "content": [
         {
           "title": {
             "zh": "",
-            "en": "It's a happy day"
+            "en": ""
           },
           "content": {
             "zh": "",
@@ -82,7 +82,7 @@
         {
           "title": {
             "zh": "",
-            "en": "Friends"
+            "en": ""
           },
           "content": {
             "zh": "",
@@ -92,7 +92,7 @@
         {
           "title": {
             "zh": "",
-            "en": "There Are Seven Days in a Week"
+            "en": ""
           },
           "content": {
             "zh": "",
@@ -103,7 +103,7 @@
     },
     {
       "title": {
-        "zh": "",
+        "zh": "朋友",
         "en": "Friend",
         "imageLink": "4.jpg"
       },
@@ -144,7 +144,7 @@
       "title": {
         "zh": "",
         "en": "",
-        "imageLink": "x.jpg"
+        "imageLink": ""
       },
       "content": [
         {
@@ -183,7 +183,7 @@
       "title": {
         "zh": "",
         "en": "",
-        "imageLink": "x.jpg"
+        "imageLink": ""
       },
       "content": [
         {
