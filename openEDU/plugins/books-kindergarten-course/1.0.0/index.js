@@ -1146,7 +1146,7 @@ function ChapterContentModal({
       "\u{1F399} ",
       zhReadMode === "yue" ? t("books.kindergarten.zhReadYue") : t("books.kindergarten.zhReadNormal")
     )
-  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { padding: "14px 24px 20px" } }, chapter.description && /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 16, alignItems: "flex-start" } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0, padding: "14px 24px 20px" } }, chapter.description && /* @__PURE__ */ __OPENEDU_REACT__.createElement(
     SpeakText,
     {
       ...readProps(`${prefix}-chapter-desc`, displayText(chapter.description), "zh-CN", chapterContentEntry),
@@ -1160,7 +1160,7 @@ function ChapterContentModal({
       t,
       style: { fontSize: 13, lineHeight: 1.7, color: "#666", ...multilineStyle }
     }
-  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(ImageRow, { links: imageUrls(chapter.imageLink), width: 240, urlsFor: imageUrl }), (chapter.content || []).map((item, ii) => {
+  ), (chapter.content || []).map((item, ii) => {
     const zh = displayText(item.content?.zh);
     const en = displayText(item.content?.en);
     const itemRow = rowIndexes?.chapters[chapterIndex]?.items[ii];
@@ -1214,7 +1214,7 @@ function ChapterContentModal({
         }
       )
     );
-  }), !chapter.description && (chapter.content || []).length === 0 && /* @__PURE__ */ __OPENEDU_REACT__.createElement(EmptyHint, { text: t("books.kindergarten.noContent") }))));
+  }), !chapter.description && (chapter.content || []).length === 0 && /* @__PURE__ */ __OPENEDU_REACT__.createElement(EmptyHint, { text: t("books.kindergarten.noContent") })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: "0 0 280px", width: 280, padding: "14px 24px 20px 0" } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(ImageRow, { links: imageUrls(chapter.imageLink), width: 280, urlsFor: imageUrl })))));
 }
 function BooksPage({
   contentApi,

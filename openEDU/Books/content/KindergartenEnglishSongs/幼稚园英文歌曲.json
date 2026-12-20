@@ -140,11 +140,11 @@
         }
       ]
     },
-       {
+    {
       "title": {
         "zh": "",
-        "en": "",
-        "imageLink": ""
+        "en": "Body",
+        "imageLink": "5.jpg"
       },
       "content": [
         {
@@ -154,7 +154,7 @@
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "I am a boy,\nI am a boy,\nI am a boy,\nI am a boy,\nA (happy/clever) boy.\n\nI am a girl,\nI am a girl,\nI am a girl,\nA (happy/clever) girl.\n\n"
           }
         },
         {
@@ -164,7 +164,7 @@
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Head, shoulders, knees and toes,\nKnees and toes,\nHead, shoulders, knees and toes,\nKnees and toes,\nAnd eyes, and ears, and mouth, and nose,\nHead, shoulders, knees and toes,\nKnees and toes.\n\n"
           }
         },
         {
@@ -174,16 +174,16 @@
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "With my little hands I clap, clap, clap,\nWith my little feet I tap, tap, tap,\nWith my little eyes I peek-a-boo,\nWith my little arms I wave bye, bye."
           }
         }
       ]
     },
-       {
+    {
       "title": {
         "zh": "",
-        "en": "",
-        "imageLink": ""
+        "en": "Emotions",
+        "imageLink": "6.jpg"
       },
       "content": [
         {
@@ -193,7 +193,7 @@
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "If You’re Happy and You Know It, clap your hands,\n(stamp your feet, shout hooray),\nIf you’re happy and you know it, clap your hands,\n(stamp your feet, shout hooray),\nIf you’re happy and you know it, then your face will surely show it,\nIf you’re happy and you know it, clap your hands,\n(stamp your feet, shout hooray).\n\n"
           }
         },
         {
@@ -203,7 +203,7 @@
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Sometimes I am...\nSometimes I am happy,\nSometimes I am sad.\nI am ... today.\n\n"
           }
         },
         {
@@ -213,16 +213,16 @@
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Please and Thank You\n\"Please\" and \"thank you\",\n\"Please\" and \"thank you\",\nSay it every day,\n\"Please\" and \"thank you\",\n\"Please\" and \"thank you\",\nAre kind words to say."
           }
         }
       ]
     },
-       {
+    {
       "title": {
         "zh": "",
-        "en": "",
-        "imageLink": "x.jpg"
+        "en": "Counting 1-5",
+        "imageLink": "7.jpg"
       },
       "content": [
         {
@@ -232,7 +232,7 @@
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "One Little Finger,\nOne little finger,\nOne little finger,\nOne little finger,\nTop, tap, tap, 1 2 3 4 5\nPoint to the ceiling, Point to the floor and put it on your lap, lap.\n\n"
           }
         },
         {
@@ -242,7 +242,7 @@
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Two Little Dicky Birds\nTwo little Dicky birds sitting on a wall,\nOne named Peter, one named Paul,\nFly away Peter! Fly away Paul!\nCome back Peter! Come back Paul!\n\n"
           }
         },
         {
@@ -252,163 +252,389 @@
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Five Little Monkeys Jumping on the Bed\nFive (four / three / two) little monkeys jumping on the bed,\nOne fell off and bumped his/her head,\nMama called the doctor and the doctor said,\nNO more monkeys jumping on the bed.\n\nOne little monkey jumping on the bed,\nHe/she fell off and bumped his/her head,\nMama called the doctor and the doctor said,\nNO more monkeys jumping on the bed."
           }
         }
       ]
     },
-       {
+    {
       "title": {
         "zh": "",
-        "en": "",
-        "imageLink": "x.jpg"
+        "en": "Family/Home",
+        "imageLink": "8.jpg"
       },
       "content": [
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "My Family Song\n"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Mummy, daddy,\nMummy, daddy,\nBaby small, baby small.\nBrother and sister,\nBrother and sister\nand me too, and me too.\n\nGrandma, grandpa,\nGrandma, grandpa\nI love you, I love you.\nI love you Grandma,\nI love you Grandpa,\nI love you, I love you.\nI Love You, You Love Me\n"
           }
         },
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "Happy Family"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "I love you,\nYou love me,\nWe’re a happy family,\nWith a great big hug,\nAnd a kiss from me to you,\nWon’t you say you love me too?\n"
           }
         },
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "My House"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Does Your House Have a Roof?\nDoes your house have a roof?\nDoes your house have walls?\nDoes your house have windows?\nDoes it have a door?"
           }
         }
       ]
     },
-       {
+    {
       "title": {
         "zh": "",
-        "en": "",
-        "imageLink": "x.jpg"
+        "en": "Food",
+        "imageLink": "9.jpg,10.jpg"
       },
       "content": [
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "Five (four / three / two) fat sausages sizzling in a pan.\n"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Five (four / three / two) fat sausages sizzling in a pan.\nSizzle, sizzle, one went bang.\nThere are four (three / two / one) fat sausage(s) in the pan.\n\nOne fat sausage sizzling in a pan.\nOne fat sausage sizzling in a pan.\nSizzle, sizzle, it went bang.\nThere are no more sausages sizzling in the pan.\n\n"
           }
         },
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "Milk and Cookies\n"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Milk and cookies,\nMilk and cookies,\nYummy in my tummy,\nMilk and cookies,\nYummy in my tummy.\n(Sing along to suggestions of food choice).\n\n"
           }
         },
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "Do You Like Fruit?\n"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Do you like fruit? Do you like fruit?\nYes, I really do!\nDo you like grapes (apples, pears)?\nDo you like grapes (apples, pears)?\nYes, I really do!"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "Are You Hungry?\n"
+          },
+          "content": {
+            "zh": "",
+            "en": "Are you hungry?\nAre you hungry?\nYes, I am. Yes, I am.\nAre you hungry?\nAre you hungry?\nYes, I am. Yes, I am.\n\nOnce the song is finished, suggest a food. If they like the food, pretend to eat it and say \"Yum, yum, yum, yum, yum, yum\".\nIf they don't like the food, say \"No, no, no, no, thank you\". Or \"I'm full!\" at the end.\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "Breakfast Song\n"
+          },
+          "content": {
+            "zh": "",
+            "en": "Breakfast is cooking in the kitchen,\nSomething yummy I know,\nBreakfast is cooking in the kitchen,\nCooking on the stove."
           }
         }
       ]
     },
-       {
+    {
       "title": {
         "zh": "",
-        "en": "",
-        "imageLink": "x.jpg"
+        "en": "Transport",
+        "imageLink": "11.jpg,12.jpg"
       },
       "content": [
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "I’m a Little Aeroplane\n"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "I’m a little aeroplane,\nWatch me fly!\nHere are my wings,\nTo make me fly,\nFirst I get revved up.\nThen I fly,\nLifting off into the sky!\n\n"
           }
         },
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "Row, Row, Row Your Boat\n"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Row, row, row your boat,\nGently down the stream,\nMerrily, merily, merrily, merrily,\nLife is but a dream.\nRow, row, row your boat,\nGently down the stream,\nIf you see a crocodile,\nDon’t forget to scream.\n\n"
           }
         },
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "Chug, Chug, Chugger, Chugger, Big Red Car\n"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "Lyrics:\nChug, chug, chugger, chugger, big red car,\nWe travel near and we travel far,\nChug, chug, chugger, chugger, big red car,\nI am gonna ride the whole day long.\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "The wheels on the Bus"
+          },
+          "content": {
+            "zh": "",
+            "en": "The wheels on the bus go round and round,\nRound and round, round and round,\nThe wheels on the bus go round and round,\nAll day long.\n\nThe wipers on the bus go swish, swish, swish.\nThe driver on the bus goes \"move on back\".\nThe people on the bus go up and down.\nThe horn on the bus goes beep, beep, beep.\nThe baby on the bus goes \"whaa, whaa, whaa\".\nThe mummies on the bus go \"shh, shh, shh\".\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "Look Both Ways\n"
+          },
+          "content": {
+            "zh": "",
+            "en": "Lyrics:\nStop at the lights,\nLook both ways,\nLook both ways again,\nWait for the traffic to come to a stop,\nThen cross the road with friends.\n\n"
           }
         }
       ]
     },
-       {
+    {
       "title": {
         "zh": "",
-        "en": "",
-        "imageLink": "x.jpg"
+        "en": "Weather / Seasons",
+        "imageLink": "13.jpg,14.jpg"
       },
       "content": [
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "What’s the Weather Like Today?"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "What’s the weather like today, like today, like today?\nWhat’s the weather like today,\n\nIt’s a sunny (cloudy, windy, rainy) day.\n\nSUNNY CLOUDY RAIN STORM FOGGY SNOW STRONG WIND RAINBOW\n\n"
           }
         },
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "How is the Weather Today?"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "How is the weather today?\nHow is the weather today?\nIt’s sunny (rainy, snowy), it’s sunny (rainy, snowy).\nI am hot (wet, cold) today.\n\n"
           }
         },
         {
           "title": {
             "zh": "",
-            "en": ""
+            "en": "I Hear Thunder"
           },
           "content": {
             "zh": "",
-            "en": ""
+            "en": "I hear thunder! I hear thunder!\nHark don’t you, hark don’t you?\nPitter, patter raindrops,\nPitter, patter raindrops,\nI’m wet through,\nSo are you!"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "Mr. Sun"
+          },
+          "content": {
+            "zh": "",
+            "en": "Oh, Mr. Sun, Mr. Mr. Golden Sun,\nPlease shine down on me.\n\nOh, Mr. Sun, Mr. Golden Sun,\nHiding behind a tree.\nThese little children are asking you,\nTo please come out so we can play with you.\nOh, Mr. Sun, Mr. Golden Sun,\nPlease shine down on me!\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "What’s Your Favourite Season?"
+          },
+          "content": {
+            "zh": "",
+            "en": "What’s your favourite?\nWhat’s your favourite season? Season?\nSpring and summer, autumn, winter.\nWhich season do you like?\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "I Can Sing a Rainbow"
+          },
+          "content": {
+            "zh": "",
+            "en": "Red and yellow and pink and green,\nPurple and orange and blue.\nI can sing a rainbow,\nSing a rainbow,\nSing a rainbow too.\n\n"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "",
+        "en": "People Who Help Us",
+        "imageLink": "15.jpg, 18.jpg"
+      },
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": "Miss Polly"
+          },
+          "content": {
+            "zh": "",
+            "en": "Miss Polly had a dolly who was sick, sick, sick.\nShe so called for the doctor to come quick, quick, quick.\nThe doctor came with his bag and his hat,\nAnd he knocked on the door with a rat-a-tat-tat.\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "Brush, Brush, Brush Your Teeth"
+          },
+          "content": {
+            "zh": "",
+            "en": "Brush, brush, brush your teeth,\nBrush them day and night.\nBrush, brush, brush your teeth,\nKeep them clean and white.\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "Hurry, Hurry Drive the Fire Truck"
+          },
+          "content": {
+            "zh": "",
+            "en": "Hurry, hurry drive the fire truck.\nHurry, hurry drive the fire truck.\nHurry, hurry drive the fire truck.\nDing, ding, ding, ding, ding!\n\nHurry, hurry, (climb the ladder / squirt the water / back to the station),\nHurry, hurry, (climb the ladder / squirt the water / back to the station),\nHurry, hurry, (climb the ladder / squirt the water / back to the station).\nDing, ding, ding, ding!\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "Carpenters' Build a House"
+          },
+          "content": {
+            "zh": "",
+            "en": "Carpenters' hammers goes 'rap, rap, rap'.\nAnd the saw goes 'see saw see'.\nThey hammer and hammer and saw and saw,\nAnd build a house for me.\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "Going to the Dentist"
+          },
+          "content": {
+            "zh": "",
+            "en": "The dentist says open your mouth wide,\nLet me take a mirror and look inside.\nDid you eat too many sweets?\nDid you brush your teeth?\nI'll be going to the dentist, he is kind."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "",
+        "en": "Party / Christmas",
+        "imageLink": "16.jpg"
+      },
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": "Jingle Bells"
+          },
+          "content": {
+            "zh": "",
+            "en": "Jingle jingle, jingle bells,\nJingle all the way.\nOh, what fun it is to ride,\nIn a one-horse open sleigh. Hey!\nJingle jingle, jingle bells,\nJingle all the way.\nOh, what fun it is to ride,\nIn a one-horse open sleigh.\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "It’s a Dance Party"
+          },
+          "content": {
+            "zh": "",
+            "en": "It’s a dance party, dance party.\nEverybody dance!\nIt’s a dance party, dance party,\nLet’s get up and dance.\nIt’s a dance party, dance party.\nEverybody dance!\nIt’s a dance party, dance party,\nLet’s get up and dance.\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "S-A-N-T-A"
+          },
+          "content": {
+            "zh": "",
+            "en": "Red hat, white beard, twinkle in his eye.\nSanta is his name-o.\nS-A-N-T-A\nS-A-N-T-A\nS-A-N-T-A\nAnd Santa is his name-o.\n\nRed hat, white beard, twinkle in his eye.\n* -A-N-T-A\n* -A-N-T-A\nAnd Santa is his name-o.\n(* clap your hands)\n\n"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "",
+        "en": "Places Around Us",
+        "imageLink": "17.jpg"
+      },
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": "Let’s Go Shopping"
+          },
+          "content": {
+            "zh": "",
+            "en": "Let’s go shopping, let’s go shopping.\nLet’s go shopping, you and me.\nLet’s go shopping, let’s go shopping.\nLet’s go shopping, you and me.\n\nThe toy store, here we go!\nThe supermarket, here we go!\nThe bakery, here we go!\nLet’s go shopping, you and me.\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "Playground"
+          },
+          "content": {
+            "zh": "",
+            "en": "Let’s have fun,\nLet’s all play,\nPlay in the playground all day.\nLet’s have fun,\nLet’s all play,\nOn the slide and swings,\nLet’s play."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "zh": "",
+        "en": "Chinese New Year",
+        "imageLink": "19.jpg"
+      },
+      "content": [
+        {
+          "title": {
+            "zh": "",
+            "en": "Happy New Year Song"
+          },
+          "content": {
+            "zh": "",
+            "en": "Lyrics:\nHappy New Year,\nHappy New Year,\nHappy New Year to us all.\nHappy New Year,\nHappy New Year to us all.\nKung Hei Fat Choi,\nKung Hei Fat Choi,\nKung Hei Fat Choi to us all.\n\n"
+          }
+        },
+        {
+          "title": {
+            "zh": "",
+            "en": "See the Lion Dance and Prance"
+          },
+          "content": {
+            "zh": "",
+            "en": "See the lion dance and prance, dance and prance, dance and prance.\nSee the lion dance and prance on Chinese New Year’s Day.\nHear the firecrackers pop, pop, pop, pop, pop, pop, pop, pop.\nHear the firecrackers pop, pop, pop, pop on Chinese New Year’s Day.\nSee the dragon dip and spin, dip and spin, dip and spin.\nSee the dragon dip and spin on Chinese New Year’s Day.\nSee the children laugh and clap, laugh and clap, laugh and clap,\nSee the children laugh and clap, on Chinese New Year’s Day. "
           }
         }
       ]
