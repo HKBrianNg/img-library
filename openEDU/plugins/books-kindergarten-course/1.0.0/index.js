@@ -89,7 +89,13 @@ async function safeJsonFetch(url) {
 
 // shared/books/bookContent.ts
 var COURSE_ID = "Books";
-var CONTENT_DIRS = ["content/KindergartenChineseLesson1", "content/KindergartehSongs", "content"];
+var CONTENT_DIRS = [
+  "content/KindergartenChineseLesson1",
+  "content/KindergartehSongs",
+  "content/KindergartenEnglishSongs",
+  "content"
+];
+var ENGLISH_SONGS_FILES = ["\u5E7C\u7A1A\u56ED\u82F1\u6587\u6B4C\u66F2.json", "data.json", "EnglishSongs.json", "songs.json"];
 function displayText(text) {
   if (!text) return "";
   return text.replace(/\/n/g, "\n").replace(/\\n/g, "\n");
@@ -117,9 +123,14 @@ async function resolveBookContent(contentApi, contentLink, bust = false) {
   const link = String(contentLink || "").trim();
   if (!link) return null;
   const stem = link.replace(/\.json$/i, "");
-  const preferredDir = link.includes("\u5E7C\u7A1A\u56ED\u6B4C\u66F2") ? "content/KindergartehSongs" : CONTENT_DIRS[0];
+  const isEnglishSongs = link.includes("\u5E7C\u7A1A\u56ED\u82F1\u6587\u6B4C\u66F2") || link.includes("EnglishSongs");
+  const preferredDir = isEnglishSongs ? "content/KindergartenEnglishSongs" : link.includes("\u5E7C\u7A1A\u56ED\u6B4C\u66F2") ? "content/KindergartehSongs" : CONTENT_DIRS[0];
   const orderedDirs = [preferredDir, ...CONTENT_DIRS.filter((dir) => dir !== preferredDir)];
-  const candidates = [...orderedDirs.map((dir) => `${dir}/${link}`), `${stem}/${stem}.json`];
+  const candidates = [
+    ...orderedDirs.map((dir) => `${dir}/${link}`),
+    ...isEnglishSongs ? ENGLISH_SONGS_FILES.map((file) => `content/KindergartenEnglishSongs/${file}`) : [],
+    `${stem}/${stem}.json`
+  ];
   for (const rel of candidates) {
     const dir = rel.includes("/") ? rel.slice(0, rel.lastIndexOf("/")) : "";
     let url = contentApi.assetUrl(COURSE_ID, rel);
@@ -287,7 +298,7 @@ function audioUrlFor(contentApi, dir, entry, lang, provided = false) {
 function usesChapterPicker(book) {
   if (!book) return false;
   const link = String(book.contentLink || "");
-  return link === "\u5E7C\u7A1A\u56ED\u4E2D\u6587\u8BFE\u7A0B1.json" || link === "\u5E7C\u7A1A\u56ED\u4E2D\u6587\u8BFE\u7A0B1" || book.name === "\u5E7C\u7A1A\u56ED\u4E2D\u6587\u8BFE\u7A0B1" || link === "\u5E7C\u7A1A\u56ED\u6B4C\u66F2.json" || link === "\u5E7C\u7A1A\u56ED\u6B4C\u66F2" || book.name === "\u5E7C\u7A1A\u56ED\u6B4C\u66F2";
+  return link === "\u5E7C\u7A1A\u56ED\u4E2D\u6587\u8BFE\u7A0B1.json" || link === "\u5E7C\u7A1A\u56ED\u4E2D\u6587\u8BFE\u7A0B1" || book.name === "\u5E7C\u7A1A\u56ED\u4E2D\u6587\u8BFE\u7A0B1" || link === "\u5E7C\u7A1A\u56ED\u6B4C\u66F2.json" || link === "\u5E7C\u7A1A\u56ED\u6B4C\u66F2" || book.name === "\u5E7C\u7A1A\u56ED\u6B4C\u66F2" || link === "\u5E7C\u7A1A\u56ED\u82F1\u6587\u6B4C\u66F2.json" || link === "\u5E7C\u7A1A\u56ED\u82F1\u6587\u6B4C\u66F2" || book.name === "\u5E7C\u7A1A\u56ED\u82F1\u6587\u6B4C\u66F2";
 }
 function usesProvidedAudio(book) {
   if (!book) return false;
@@ -1003,6 +1014,9 @@ function SpeakText({
 }
 
 // plugins/books-kindergarten-course/src/BooksPage.tsx
+function hasTitleText(title) {
+  return Boolean(String(title?.zh ?? "").trim() || String(title?.en ?? "").trim());
+}
 function ChapterPicker({
   content,
   onSelect,
@@ -1099,7 +1113,7 @@ function ChapterContentModal({
     /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { fontSize: 12, color: theme.color, fontWeight: 600, marginBottom: 4 } }, chapterIndex + 1), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
       SpeakText,
       {
-        ...readProps(`${prefix}-chapter-title`, chapterTitleZh, "zh-CN", chapterTitleEntry),
+        ...readProps(`${prefix}-chapter-title`, chapterTitleZh, "zh-CN", chapterTitleEntry, hasTitleText(chapter.title)),
         t,
         style: { fontSize: 20, fontWeight: 700, color: "#222" }
       }
@@ -1162,7 +1176,7 @@ function ChapterContentModal({
       /* @__PURE__ */ __OPENEDU_REACT__.createElement(
         SpeakText,
         {
-          ...readProps(`${prefix}-${ii}-title`, itemTitleZh, "zh-CN", itemTitleEntry),
+          ...readProps(`${prefix}-${ii}-title`, itemTitleZh, "zh-CN", itemTitleEntry, hasTitleText(item.title)),
           t,
           style: { fontSize: 15, fontWeight: 600, color: "#222" }
         }
@@ -1387,14 +1401,14 @@ function BooksPage({
     [contentApi, resolvedDir, selected]
   );
   const readProps = useCallback(
-    (key, text, lang, entry) => {
+    (key, text, lang, entry, allowSpeak = true) => {
       const effectiveLang = lang === "zh-CN" && zhReadMode === "yue" ? "zh-HK" : lang;
       const audioUrl = audioUrlForEntry(entry, effectiveLang);
       return {
         text,
         lang: effectiveLang,
         speaking: speakingKey === key,
-        canSpeak: Boolean(audioUrl) || speechSupported,
+        canSpeak: allowSpeak && (Boolean(audioUrl) || speechSupported),
         onToggle: () => toggleRead(key, text, effectiveLang, audioUrl)
       };
     },
@@ -1650,7 +1664,8 @@ function BooksPage({
             `${ci}-chapter-title`,
             chapter.title?.zh || chapter.title?.en || `Chapter ${ci + 1}`,
             "zh-CN",
-            voiceEntryAt(rowIndexes?.chapters[ci]?.top, "title")
+            voiceEntryAt(rowIndexes?.chapters[ci]?.top, "title"),
+            hasTitleText(chapter.title)
           ),
           t,
           style: { fontSize: 18, fontWeight: 700, color: "#222" }
@@ -1715,7 +1730,8 @@ function BooksPage({
                 `${ci}-${ii}-title`,
                 item.title?.zh || item.title?.en || "\u2014",
                 "zh-CN",
-                voiceEntryAt(itemRow, "title")
+                voiceEntryAt(itemRow, "title"),
+                hasTitleText(item.title)
               ),
               t,
               style: { fontSize: 15, fontWeight: 600, color: "#222" }
@@ -1861,6 +1877,8 @@ var messages = {
     "books.menu.course.desc": "\u6309\u7AE0\u8282\u9605\u8BFB\u5E7C\u7A1A\u56ED\u4E2D\u6587\u8BFE\u7A0B\uFF0C\u652F\u6301\u70B9\u8BFB\u6717\u8BFB\u4E0E\u5355\u6587\u4EF6\u5BFC\u51FA\u3002",
     "books.menu.songs.title": "\u5E7C\u7A1A\u56ED\u6B4C\u66F2",
     "books.menu.songs.desc": "\u6309\u7AE0\u8282\u6D4F\u89C8\u5E7C\u7A1A\u56ED\u6B4C\u66F2\uFF0C\u652F\u6301\u70B9\u8BFB\u6717\u8BFB\u4E0E\u5355\u6587\u4EF6\u5BFC\u51FA\u3002",
+    "books.menu.englishSongs.title": "\u5E7C\u7A1A\u56ED\u82F1\u6587\u6B4C\u66F2",
+    "books.menu.englishSongs.desc": "\u6309\u7AE0\u8282\u6D4F\u89C8\u5E7C\u7A1A\u56ED\u82F1\u6587\u6B4C\u66F2\uFF0C\u82F1\u6587\u4F18\u5148\u663E\u793A\uFF0C\u652F\u6301\u70B9\u8BFB\u6717\u8BFB\u4E0E\u5355\u6587\u4EF6\u5BFC\u51FA\u3002",
     "books.kindergarten.loading": "\u6B63\u5728\u52A0\u8F7D\u4E66\u5355\u2026",
     "books.kindergarten.loadFailed": "\u4E66\u5355\u52A0\u8F7D\u5931\u8D25",
     "books.kindergarten.empty": "\u6682\u65E0\u56FE\u4E66",
@@ -1887,6 +1905,8 @@ var messages = {
     "books.menu.course.desc": "\u6309\u7AE0\u7BC0\u95B1\u8B80\u5E7C\u7A1A\u5712\u4E2D\u6587\u8AB2\u7A0B\uFF0C\u652F\u63F4\u9EDE\u8B80\u6717\u8B80\u8207\u55AE\u6A94\u532F\u51FA\u3002",
     "books.menu.songs.title": "\u5E7C\u7A1A\u5712\u6B4C\u66F2",
     "books.menu.songs.desc": "\u6309\u7AE0\u7BC0\u700F\u89BD\u5E7C\u7A1A\u5712\u6B4C\u66F2\uFF0C\u652F\u63F4\u9EDE\u8B80\u6717\u8B80\u8207\u55AE\u6A94\u532F\u51FA\u3002",
+    "books.menu.englishSongs.title": "\u5E7C\u7A1A\u5712\u82F1\u6587\u6B4C\u66F2",
+    "books.menu.englishSongs.desc": "\u6309\u7AE0\u7BC0\u700F\u89BD\u5E7C\u7A1A\u5712\u82F1\u6587\u6B4C\u66F2\uFF0C\u82F1\u6587\u512A\u5148\u986F\u793A\uFF0C\u652F\u63F4\u9EDE\u8B80\u6717\u8B80\u8207\u55AE\u6A94\u532F\u51FA\u3002",
     "books.kindergarten.loading": "\u6B63\u5728\u8F09\u5165\u66F8\u55AE\u2026",
     "books.kindergarten.loadFailed": "\u66F8\u55AE\u8F09\u5165\u5931\u6557",
     "books.kindergarten.empty": "\u66AB\u7121\u5716\u66F8",
@@ -1913,6 +1933,8 @@ var messages = {
     "books.menu.course.desc": "Read the course by chapter with tap-to-read audio and single-file export.",
     "books.menu.songs.title": "Kindergarten Songs",
     "books.menu.songs.desc": "Browse songs by chapter with tap-to-read audio and single-file export.",
+    "books.menu.englishSongs.title": "Kindergarten English Songs",
+    "books.menu.englishSongs.desc": "Browse Kindergarten English Songs by chapter with English-first text, tap-to-read audio and single-file export.",
     "books.kindergarten.loading": "Loading book list\u2026",
     "books.kindergarten.loadFailed": "Failed to load book list",
     "books.kindergarten.empty": "No books yet",

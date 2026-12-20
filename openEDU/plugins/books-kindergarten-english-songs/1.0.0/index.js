@@ -1063,6 +1063,9 @@ function SpeakText({
 }
 
 // plugins/books-kindergarten-english-songs/src/BooksPage.tsx
+function hasTitleText(title) {
+  return Boolean(String(title?.zh ?? "").trim() || String(title?.en ?? "").trim());
+}
 function ChapterPicker({
   content,
   onSelect,
@@ -1159,7 +1162,7 @@ function ChapterContentModal({
     /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { fontSize: 12, color: theme.color, fontWeight: 600, marginBottom: 4 } }, chapterIndex + 1), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
       SpeakText,
       {
-        ...readProps(`${prefix}-chapter-title`, chapterTitleEn, "en-US", chapterTitleEntry),
+        ...readProps(`${prefix}-chapter-title`, chapterTitleEn, "en-US", chapterTitleEntry, hasTitleText(chapter.title)),
         t,
         style: { fontSize: 20, fontWeight: 700, color: "#222" }
       }
@@ -1222,7 +1225,7 @@ function ChapterContentModal({
       /* @__PURE__ */ __OPENEDU_REACT__.createElement(
         SpeakText,
         {
-          ...readProps(`${prefix}-${ii}-title`, itemTitleEn, "en-US", itemTitleEntry),
+          ...readProps(`${prefix}-${ii}-title`, itemTitleEn, "en-US", itemTitleEntry, hasTitleText(item.title)),
           t,
           style: { fontSize: 15, fontWeight: 600, color: "#222" }
         }
@@ -1448,14 +1451,14 @@ function BooksPage({
     [contentApi, resolvedDir, selected]
   );
   const readProps = useCallback(
-    (key, text, lang, entry) => {
+    (key, text, lang, entry, allowSpeak = true) => {
       const effectiveLang = lang === "zh-CN" && zhReadMode === "yue" ? "zh-HK" : lang;
       const audioUrl = audioUrlForEntry(entry, effectiveLang);
       return {
         text,
         lang: effectiveLang,
         speaking: speakingKey === key,
-        canSpeak: Boolean(audioUrl) || speechSupported,
+        canSpeak: allowSpeak && (Boolean(audioUrl) || speechSupported),
         onToggle: () => toggleRead(key, text, effectiveLang, audioUrl)
       };
     },
@@ -1712,7 +1715,8 @@ function BooksPage({
             `${ci}-chapter-title`,
             chapter.title?.en || chapter.title?.zh || `Chapter ${ci + 1}`,
             "en-US",
-            voiceEntryAt(rowIndexes?.chapters[ci]?.top, "title")
+            voiceEntryAt(rowIndexes?.chapters[ci]?.top, "title"),
+            hasTitleText(chapter.title)
           ),
           t,
           style: { fontSize: 18, fontWeight: 700, color: "#222" }
@@ -1777,7 +1781,8 @@ function BooksPage({
                 `${ci}-${ii}-title`,
                 item.title?.en || item.title?.zh || "\u2014",
                 "en-US",
-                voiceEntryAt(itemRow, "title")
+                voiceEntryAt(itemRow, "title"),
+                hasTitleText(item.title)
               ),
               t,
               style: { fontSize: 15, fontWeight: 600, color: "#222" }
