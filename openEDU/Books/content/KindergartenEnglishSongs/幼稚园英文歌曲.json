@@ -1,12 +1,12 @@
 {
   "title": {
-    "zh": "英文歌",
+    "zh": "",
     "en": "English Songs"
   },
   "chapters": [
     {
       "title": {
-        "zh": "致家长们",
+        "zh": "",
         "en": "To Parents",
         "imageLink": "1.jpg"
       },
@@ -25,7 +25,7 @@
     },
     {
       "title": {
-        "zh": "学校",
+        "zh": "",
         "en": "School",
         "imageLink": "2.jpg"
       },
@@ -64,7 +64,7 @@
     },
     {
       "title": {
-        "zh": "同学",
+        "zh": "",
         "en": "Classmate",
         "imageLink": "3.jpg"
       },
@@ -103,7 +103,7 @@
     },
     {
       "title": {
-        "zh": "朋友",
+        "zh": "",
         "en": "Friend",
         "imageLink": "4.jpg"
       },
