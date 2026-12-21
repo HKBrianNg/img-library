@@ -255,6 +255,125 @@
         "zh-TW": "混合專家架構，中文複雜任務品質高，需要大記憶體或獨顯。",
         "en": "Mixture-of-experts for demanding Chinese tasks; needs large memory or a discrete GPU."
       }
+    },
+    {
+      "tag": "qwen2.5vl:7b",
+      "size": "6.0 GB",
+      "ram": "12 GB",
+      "langs": ["multi", "zh", "en"],
+      "caps": ["vision", "ocr"],
+      "label": {
+        "zh-CN": "文档文字辨识",
+        "zh-TW": "文件文字辨識",
+        "en": "Document OCR"
+      },
+      "hint": {
+        "zh-CN": "视觉语言模型，擅长密集文字、表格与扫描件；第三方 7 模型 OCR 实测中唯一三项零错字，约 40–48 秒/页。",
+        "zh-TW": "視覺語言模型，擅長密集文字、表格與掃描件；第三方 7 模型 OCR 實測中唯一三項零錯字，約 40–48 秒/頁。",
+        "en": "Vision-language model for dense text, tables and scans; the only model with zero errors in a third-party 7-model OCR test, around 40–48 s per page."
+      }
+    },
+    {
+      "tag": "qwen2.5vl:3b",
+      "size": "3.2 GB",
+      "ram": "8 GB",
+      "langs": ["multi", "zh", "en"],
+      "caps": ["vision", "ocr"],
+      "label": {
+        "zh-CN": "轻量文档辨识",
+        "zh-TW": "輕量文件辨識",
+        "en": "Light document OCR"
+      },
+      "hint": {
+        "zh-CN": "qwen2.5vl 系列的小尺寸版本，体积约为 7B 的一半，文字辨识能力需自行用同一张图验证。",
+        "zh-TW": "qwen2.5vl 系列的小尺寸版本，體積約為 7B 的一半，文字辨識能力需自行用同一張圖驗證。",
+        "en": "Smaller member of the qwen2.5vl family at about half the size; verify OCR quality on your own images."
+      }
+    },
+    {
+      "tag": "gemma4:e4b",
+      "size": "6.6–9.5 GB",
+      "ram": "12 GB",
+      "langs": ["multi", "en"],
+      "caps": ["vision"],
+      "label": {
+        "zh-CN": "新一代多语看图",
+        "zh-TW": "新一代多語看圖",
+        "en": "Next-gen multilingual vision"
+      },
+      "hint": {
+        "zh-CN": "比 gemma3 快且文字更稳，适合截图与草稿；长数字串仍可能漏零，正式文件请核对。",
+        "zh-TW": "比 gemma3 快且文字更穩，適合截圖與草稿；長數字串仍可能漏零，正式文件請核對。",
+        "en": "Faster and steadier on text than gemma3, good for screenshots and drafts; long digit strings can still lose zeros."
+      }
+    },
+    {
+      "tag": "glm-ocr:q8_0",
+      "size": "1.8 GB",
+      "ram": "4 GB",
+      "langs": ["multi", "zh", "en"],
+      "caps": ["vision", "ocr"],
+      "label": {
+        "zh-CN": "专用 OCR（小）",
+        "zh-TW": "專用 OCR（小）",
+        "en": "Dedicated OCR (small)"
+      },
+      "hint": {
+        "zh-CN": "0.9B 专用 OCR，OmniDocBench V1.5 94.62，MIT 授权；需要固定提示词，输出 Markdown，与一般视觉模型用法不同。",
+        "zh-TW": "0.9B 專用 OCR，OmniDocBench V1.5 94.62，MIT 授權；需要固定提示詞，輸出 Markdown，與一般視覺模型用法不同。",
+        "en": "0.9B dedicated OCR model, 94.62 on OmniDocBench V1.5, MIT licensed; needs fixed prompts and outputs Markdown, unlike general vision models."
+      }
+    },
+    {
+      "tag": "richardyoung/xiaomi-ocr-0:Q5_K_M",
+      "size": "0.8 GB",
+      "ram": "4 GB",
+      "langs": ["multi"],
+      "caps": ["vision", "ocr"],
+      "label": {
+        "zh-CN": "专用 OCR（极小）",
+        "zh-TW": "專用 OCR（極小）",
+        "en": "Dedicated OCR (tiny)"
+      },
+      "hint": {
+        "zh-CN": "0.8B 文档解析模型，Real5-OmniDocBench 95.24 第一；要用固定提示 Extract the text in the image.，不适合自由提示词。",
+        "zh-TW": "0.8B 文件解析模型，Real5-OmniDocBench 95.24 第一；要用固定提示 Extract the text in the image.，不適合自由提示詞。",
+        "en": "0.8B document parser, #1 on Real5-OmniDocBench (95.24); requires the fixed prompt 'Extract the text in the image.' rather than free-form prompts."
+      }
+    },
+    {
+      "tag": "richardyoung/lightonocr-3-4b:Q4_K_M",
+      "size": "3.4 GB",
+      "ram": "8 GB",
+      "langs": ["multi"],
+      "caps": ["vision", "ocr"],
+      "label": {
+        "zh-CN": "整页转 Markdown",
+        "zh-TW": "整頁轉 Markdown",
+        "en": "Page to Markdown"
+      },
+      "hint": {
+        "zh-CN": "整页 OCR，空提示即输出 Markdown，也支持带标注与边界框；官方说明其它指令属于分布外，需搭配专用提示词模式。",
+        "zh-TW": "整頁 OCR，空提示即輸出 Markdown，也支援標註與邊界框；官方說明其它指令屬於分布外，需搭配專用提示詞模式。",
+        "en": "Whole-page OCR; an empty prompt returns Markdown and grounding is available. The model card says other instructions are out of distribution, so use a dedicated prompt mode."
+      }
+    },
+    {
+      "tag": "llamaindex/ocria-1",
+      "size": "5.8 GB",
+      "ram": "12 GB",
+      "langs": ["multi"],
+      "caps": ["vision", "ocr"],
+      "label": {
+        "zh-CN": "文件解析专用",
+        "zh-TW": "文件解析專用",
+        "en": "Document parsing specialist"
+      },
+      "hint": {
+        "zh-CN": "ParseBench 2 开源权重第一，整页转 Markdown（表格、公式）；官方示例用空提示与 images 字段。",
+        "zh-TW": "ParseBench 2 開源權重第一，整頁轉 Markdown（表格、公式）；官方範例用空提示與 images 欄位。",
+        "en": "#1 open-weight model on ParseBench 2; whole-page Markdown including tables and formulas. Official examples use an empty prompt with the images field."
+      }
     }
   ]
 }

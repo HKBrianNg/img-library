@@ -1071,6 +1071,9 @@ var messages = {
     "dataAdmin.menu.onedrive": "OneDrive \u6D4F\u89C8",
     "dataAdmin.desc.onedrive": "\u53EA\u8BFB\u6D4F\u89C8 OneDrive \u672C\u5730\u540C\u6B65\u76EE\u5F55\u3002",
     "dataAdmin.title.onedrive": "OneDrive \u8D44\u6599\u6D4F\u89C8",
+    "dataAdmin.menu.imagegen": "\u6587\u5B57\u751F\u56FE",
+    "dataAdmin.desc.imagegen": "\u8F93\u5165\u4E00\u6BB5\u6587\u5B57\uFF0C\u7528\u672C\u673A ComfyUI \u670D\u52A1\u751F\u6210\u56FE\u7247\uFF1B\u6A21\u578B\u4E0E\u914D\u7F6E\u6765\u81EA\u53EF\u9009\u6E05\u5355\u3002",
+    "dataAdmin.title.imagegen": "\u6587\u5B57\u751F\u6210\u56FE\u7247",
     "dataAdmin.images.deleteFailed": "\u5220\u9664\u5931\u8D25",
     "dataAdmin.phone.loadFailed": "\u52A0\u8F7D\u5931\u8D25",
     "dataAdmin.songs.import.importSuccess": "\u5BFC\u5165\u6210\u529F",
@@ -1106,7 +1109,7 @@ var messages = {
     "dataAdmin.phone.aiRefreshModels": "\u5237\u65B0\u6A21\u578B",
     "dataAdmin.phone.aiExtract": "AI \u6587\u5B57\u652B\u53D6",
     "dataAdmin.phone.aiStop": "\u505C\u6B62",
-    "dataAdmin.phone.aiNoModel": "\u6CA1\u6709\u5DF2\u5B89\u88C5\u4E14\u652F\u6301 vision \u7684\u6A21\u578B\uFF0C\u8BF7\u5148\u5728 Ollama \u5B89\u88C5\u540E\u5237\u65B0\u6A21\u578B\u3002",
+    "dataAdmin.phone.aiNoModel": "\u8FD8\u6CA1\u6709\u5DF2\u5B89\u88C5\u4E14\u652F\u6301 vision \u7684\u6A21\u578B\uFF1B\u53EF\u5728\u4E0A\u65B9\u4E0B\u62C9\u6846\u9009\u300C\u53EF\u62C9\u53D6\u300D\u7684\u6A21\u578B\u5E76\u70B9\u300C\u62C9\u53D6\u5B89\u88C5\u300D\u3002",
     "dataAdmin.phone.aiModelsFailed": "\u8BFB\u53D6 Ollama \u6A21\u578B\u6E05\u5355\u5931\u8D25",
     "dataAdmin.phone.aiModelsLoaded": "\u53EF\u7528 vision \u6A21\u578B",
     "dataAdmin.phone.aiBusy": "AI \u8BC6\u522B\u4E2D",
@@ -1115,7 +1118,38 @@ var messages = {
     "dataAdmin.phone.aiFailed": "\u5931\u8D25",
     "dataAdmin.phone.aiNoText": "\u65E0\u6587\u5B57",
     "dataAdmin.phone.aiStopped": "\u5DF2\u505C\u6B62",
-    "dataAdmin.phone.aiNote": "AI \u8BC6\u522B\u4F7F\u7528\u539F\u56FE\u3001temperature 0 \u4E0E\u9010\u5B57\u8F6C\u5199\u63D0\u793A\uFF1B\u7ED3\u679C\u4EE5\u6BCF\u56FE\u4E00\u6761 { filename, content } \u5199\u5165 openEDU/tmp \u4E0B\u53EF\u81EA\u8BA2\u6863\u540D\u7684 JSON\uFF0C\u53F3\u4FA7\u6587\u5B57\u53EF\u76F4\u63A5\u4FEE\u6539\uFF0C\u6539\u5B8C\u70B9\u300C\u4FDD\u5B58 JSON\u300D\u5199\u56DE\u540C\u4E00\u6587\u4EF6\u3002\u4E2D\u65AD\u540E\u518D\u6B21\u70B9\u51FB\u4F1A\u8DF3\u8FC7\u5DF2\u5B8C\u6210\u56FE\u7247\u3002",
+    "dataAdmin.phone.aiNote": "\u5148\u7528\u672C\u673A vision \u6A21\u578B\u9010\u5F20\u652B\u53D6\u6587\u5B57\uFF1A\u4E00\u56FE\u4E00\u4E2A chapter\uFF0C\u4E2D\u6587\u653E zh\u3001\u82F1\u6587\u653E en\uFF0C\u7AE0\u8282\u6807\u9898\u7559\u7A7A\uFF0CimageLink \u4F9D\u5E8F\u6307\u5411 1.jpg\u30012.jpg\u2026\uFF1B\u7ED3\u679C\u5199\u5165 openEDU/tmp \u4E0B\u53EF\u81EA\u8BA2\u6863\u540D\u7684 JSON\uFF0C\u53F3\u4FA7\u6587\u5B57\u53EF\u76F4\u63A5\u4FEE\u6539\u3002\u518D\u9009\u4E00\u5F20\u56FE\u70B9\u300C\u652B\u53D6\u56FE\u300D\uFF0C\u624B\u52A8\u64E6\u6389\u6587\u5B57\u4E0E\u80CC\u666F\u3001\u7F6E\u4E2D\u6362\u7EAF\u8272\u80CC\u666F\uFF0C\u6EE1\u610F\u540E\u5B58\u6210\u5BF9\u5E94\u5E8F\u53F7\u7684 JPG\u3002\u4E2D\u65AD\u540E\u518D\u6B21\u70B9\u51FB\u4F1A\u8DF3\u8FC7\u5DF2\u5B8C\u6210\u56FE\u7247\u3002",
+    "dataAdmin.phone.imageExtract": "\u652B\u53D6\u56FE",
+    "dataAdmin.phone.imageToolbarHint": "\u9009\u4E00\u5F20\u56FE \u2192 \u64E6\u6389\u6587\u5B57\u4E0E\u80CC\u666F \u2192 \u7EAF\u8272\u80CC\u666F\u7F6E\u4E2D \u2192 \u6EE1\u610F\u4FDD\u5B58 JPG",
+    "dataAdmin.phone.imageBrush": "\u64E6\u9664\u753B\u7B14",
+    "dataAdmin.phone.imageRect": "\u6846\u9009\u64E6\u9664",
+    "dataAdmin.phone.imageBrushSize": "\u7B14\u5237",
+    "dataAdmin.phone.imageBackground": "\u80CC\u666F\u8272",
+    "dataAdmin.phone.imageReset": "\u8FD8\u539F",
+    "dataAdmin.phone.imageSave": "\u6EE1\u610F\uFF0C\u4FDD\u5B58 JPG",
+    "dataAdmin.phone.imageHint": "\u5DE6\u56FE\u7528\u753B\u7B14\u6216\u6846\u9009\u64E6\u6389\u6587\u5B57\u548C\u80CC\u666F\uFF0C\u53F3\u8FB9\u5373\u65F6\u663E\u793A\u7F6E\u4E2D\u3001\u6362\u597D\u80CC\u666F\u7684\u6210\u54C1\uFF1B\u6EE1\u610F\u518D\u4FDD\u5B58\u3002",
+    "dataAdmin.phone.imageNeedOcr": "\u8BF7\u5148\u6267\u884C AI \u6587\u5B57\u64F7\u53D6\uFF0C\u8BA9\u8FD9\u5F20\u56FE\u5BF9\u5E94\u4E00\u4E2A\u7AE0\u8282\u3002",
+    "dataAdmin.phone.imageResult": "\u52FE\u5B8C\u7684\u56FE",
+    "dataAdmin.phone.imageZoom": "\u653E\u5927\u6210\u54C1",
+    "dataAdmin.phone.imageLoadFailed": "\u56FE\u7247\u8BFB\u53D6\u5931\u8D25",
+    "dataAdmin.phone.imageSaveFailed": "\u4FDD\u5B58\u56FE\u7247\u5931\u8D25",
+    "dataAdmin.phone.imageSaved": "\u5DF2\u4FDD\u5B58\u56FE\u7247",
+    "dataAdmin.phone.externalApply": "\u7528\u5143\u5B9D\u6587\u5B57\u751F\u6210 JSON",
+    "dataAdmin.phone.externalHint": "\u628A\u5143\u5B9D\u8BC6\u522B\u7684\u6587\u5B57\u6309 ### \u56FE\u7247\u540D\uFF08\u6216 ### 1\u3001### 2\uFF09\u8D34\u5728\u4E0A\u9762\uFF0C\u70B9\u300C\u7528\u5143\u5B9D\u6587\u5B57\u751F\u6210 JSON\u300D\uFF1B\u4E2D\u6587\u8FDB zh\u3001\u82F1\u6587\u8FDB en\uFF0C\u65B0\u7AE0\u8282\u81EA\u52A8\u7F16\u53F7 1.jpg\u2026",
+    "dataAdmin.phone.externalDone": "\u5DF2\u5199\u5165\u7AE0\u8282",
+    "dataAdmin.phone.externalAdded": "\u65B0\u589E\u7AE0\u8282",
+    "dataAdmin.phone.externalEmpty": "\u6CA1\u6709\u53EF\u89E3\u6790\u7684\u6587\u5B57\u533A\u5757\uFF1B\u8BF7\u7528 ### \u56FE\u7247\u540D \u5206\u5757\uFF0C\u6216\u53EA\u9009\u4E00\u5F20\u56FE\u8D34\u7EAF\u6587\u5B57\u3002",
+    "dataAdmin.phone.externalFailed": "\u5199\u5165\u5931\u8D25",
+    "dataAdmin.phone.modelInstalled": "\u5DF2\u5B89\u88C5",
+    "dataAdmin.phone.modelAvailable": "\u53EF\u62C9\u53D6",
+    "dataAdmin.phone.modelPull": "\u62C9\u53D6\u5B89\u88C5",
+    "dataAdmin.phone.modelPulling": "\u62C9\u53D6\u4E2D",
+    "dataAdmin.phone.modelPulled": "\u5DF2\u5B89\u88C5\u6A21\u578B",
+    "dataAdmin.phone.modelPullFailed": "\u62C9\u53D6\u5931\u8D25",
+    "dataAdmin.phone.modelPullStop": "\u505C\u6B62\u62C9\u53D6",
+    "dataAdmin.phone.modelRam": "\u5185\u5B58",
+    "dataAdmin.phone.modelOcr": "OCR \u4E13\u7528",
+    "dataAdmin.phone.modelNotInstalled": "\u8BF7\u5148\u4ECE\u4E0B\u62C9\u6846\u9009\u6A21\u578B\u5E76\u70B9\u300C\u62C9\u53D6\u5B89\u88C5\u300D\uFF0C\u518D\u6267\u884C\u6587\u5B57\u64F7\u53D6\u3002",
     "dataAdmin.phone.aiSelectAll": "\u5168\u9009\u56FE\u7247",
     "dataAdmin.phone.aiResultTitle": "\u652B\u53D6\u6587\u5B57\uFF08\u53EF\u76F4\u63A5\u4FEE\u6539\uFF09",
     "dataAdmin.phone.aiUpdated": "\u5DF2\u66F4\u65B0\u6761\u76EE",
@@ -1186,6 +1220,9 @@ var messages = {
     "dataAdmin.menu.onedrive": "OneDrive \u700F\u89BD",
     "dataAdmin.desc.onedrive": "\u552F\u8B80\u700F\u89BD OneDrive \u672C\u6A5F\u540C\u6B65\u76EE\u9304\u3002",
     "dataAdmin.title.onedrive": "OneDrive \u8CC7\u6599\u700F\u89BD",
+    "dataAdmin.menu.imagegen": "\u6587\u5B57\u751F\u5716",
+    "dataAdmin.desc.imagegen": "\u8F38\u5165\u4E00\u6BB5\u6587\u5B57\uFF0C\u7528\u672C\u6A5F ComfyUI \u670D\u52D9\u7522\u751F\u5716\u7247\uFF1B\u6A21\u578B\u8207\u8A2D\u5B9A\u4F86\u81EA\u53EF\u9078\u6E05\u55AE\u3002",
+    "dataAdmin.title.imagegen": "\u6587\u5B57\u751F\u6210\u5716\u7247",
     "dataAdmin.images.deleteFailed": "\u522A\u9664\u5931\u6557",
     "dataAdmin.phone.loadFailed": "\u8F09\u5165\u5931\u6557",
     "dataAdmin.songs.import.importSuccess": "\u532F\u5165\u6210\u529F",
@@ -1221,7 +1258,7 @@ var messages = {
     "dataAdmin.phone.aiRefreshModels": "\u91CD\u65B0\u6574\u7406\u6A21\u578B",
     "dataAdmin.phone.aiExtract": "AI \u6587\u5B57\u64F7\u53D6",
     "dataAdmin.phone.aiStop": "\u505C\u6B62",
-    "dataAdmin.phone.aiNoModel": "\u6C92\u6709\u5DF2\u5B89\u88DD\u4E14\u652F\u63F4 vision \u7684\u6A21\u578B\uFF0C\u8ACB\u5148\u5728 Ollama \u5B89\u88DD\u5F8C\u91CD\u65B0\u6574\u7406\u6A21\u578B\u3002",
+    "dataAdmin.phone.aiNoModel": "\u9084\u6C92\u6709\u5DF2\u5B89\u88DD\u4E14\u652F\u63F4 vision \u7684\u6A21\u578B\uFF1B\u53EF\u5728\u4E0A\u65B9\u4E0B\u62C9\u6846\u9078\u300C\u53EF\u62C9\u53D6\u300D\u7684\u6A21\u578B\u4E26\u9EDE\u300C\u62C9\u53D6\u5B89\u88DD\u300D\u3002",
     "dataAdmin.phone.aiModelsFailed": "\u8B80\u53D6 Ollama \u6A21\u578B\u6E05\u55AE\u5931\u6557",
     "dataAdmin.phone.aiModelsLoaded": "\u53EF\u7528 vision \u6A21\u578B",
     "dataAdmin.phone.aiBusy": "AI \u8FA8\u8B58\u4E2D",
@@ -1230,7 +1267,38 @@ var messages = {
     "dataAdmin.phone.aiFailed": "\u5931\u6557",
     "dataAdmin.phone.aiNoText": "\u7121\u6587\u5B57",
     "dataAdmin.phone.aiStopped": "\u5DF2\u505C\u6B62",
-    "dataAdmin.phone.aiNote": "AI \u8FA8\u8B58\u4F7F\u7528\u539F\u5716\u3001temperature 0 \u8207\u9010\u5B57\u8F49\u5BEB\u63D0\u793A\uFF1B\u7D50\u679C\u4EE5\u6BCF\u5716\u4E00\u7B46 { filename, content } \u5BEB\u5165 openEDU/tmp \u4E0B\u53EF\u81EA\u8A02\u6A94\u540D\u7684 JSON\uFF0C\u53F3\u5074\u6587\u5B57\u53EF\u76F4\u63A5\u4FEE\u6539\uFF0C\u6539\u5B8C\u9EDE\u300C\u4FDD\u5B58 JSON\u300D\u5BEB\u56DE\u540C\u4E00\u6A94\u6848\u3002\u4E2D\u65B7\u5F8C\u518D\u6B21\u9EDE\u64CA\u6703\u7565\u904E\u5DF2\u5B8C\u6210\u5716\u7247\u3002",
+    "dataAdmin.phone.aiNote": "\u5148\u7528\u672C\u6A5F vision \u6A21\u578B\u9010\u5F35\u64F7\u53D6\u6587\u5B57\uFF1A\u4E00\u5716\u4E00\u500B chapter\uFF0C\u4E2D\u6587\u653E zh\u3001\u82F1\u6587\u653E en\uFF0C\u7AE0\u7BC0\u6A19\u984C\u7559\u7A7A\uFF0CimageLink \u4F9D\u5E8F\u6307\u5411 1.jpg\u30012.jpg\u2026\uFF1B\u7D50\u679C\u5BEB\u5165 openEDU/tmp \u4E0B\u53EF\u81EA\u8A02\u6A94\u540D\u7684 JSON\uFF0C\u53F3\u5074\u6587\u5B57\u53EF\u76F4\u63A5\u4FEE\u6539\u3002\u518D\u9078\u4E00\u5F35\u5716\u9EDE\u300C\u652B\u53D6\u5716\u300D\uFF0C\u624B\u52D5\u64E6\u6389\u6587\u5B57\u8207\u80CC\u666F\u3001\u7F6E\u4E2D\u63DB\u7D14\u8272\u80CC\u666F\uFF0C\u6EFF\u610F\u5F8C\u5B58\u6210\u5C0D\u61C9\u5E8F\u865F\u7684 JPG\u3002\u4E2D\u65B7\u5F8C\u518D\u6B21\u9EDE\u64CA\u6703\u7565\u904E\u5DF2\u5B8C\u6210\u5716\u7247\u3002",
+    "dataAdmin.phone.imageExtract": "\u652B\u53D6\u5716",
+    "dataAdmin.phone.imageToolbarHint": "\u9078\u4E00\u5F35\u5716 \u2192 \u64E6\u6389\u6587\u5B57\u8207\u80CC\u666F \u2192 \u7D14\u8272\u80CC\u666F\u7F6E\u4E2D \u2192 \u6EFF\u610F\u4FDD\u5B58 JPG",
+    "dataAdmin.phone.imageBrush": "\u64E6\u9664\u756B\u7B46",
+    "dataAdmin.phone.imageRect": "\u6846\u9078\u64E6\u9664",
+    "dataAdmin.phone.imageBrushSize": "\u7B46\u5237",
+    "dataAdmin.phone.imageBackground": "\u80CC\u666F\u8272",
+    "dataAdmin.phone.imageReset": "\u9084\u539F",
+    "dataAdmin.phone.imageSave": "\u6EFF\u610F\uFF0C\u4FDD\u5B58 JPG",
+    "dataAdmin.phone.imageHint": "\u5DE6\u5716\u7528\u756B\u7B46\u6216\u6846\u9078\u64E6\u6389\u6587\u5B57\u548C\u80CC\u666F\uFF0C\u53F3\u908A\u5373\u6642\u986F\u793A\u7F6E\u4E2D\u3001\u63DB\u597D\u80CC\u666F\u7684\u6210\u54C1\uFF1B\u6EFF\u610F\u518D\u4FDD\u5B58\u3002",
+    "dataAdmin.phone.imageNeedOcr": "\u8ACB\u5148\u57F7\u884C AI \u6587\u5B57\u64F7\u53D6\uFF0C\u8B93\u9019\u5F35\u5716\u5C0D\u61C9\u4E00\u500B\u7AE0\u7BC0\u3002",
+    "dataAdmin.phone.imageResult": "\u52FE\u5B8C\u7684\u5716",
+    "dataAdmin.phone.imageZoom": "\u653E\u5927\u6210\u54C1",
+    "dataAdmin.phone.imageLoadFailed": "\u5716\u7247\u8B80\u53D6\u5931\u6557",
+    "dataAdmin.phone.imageSaveFailed": "\u4FDD\u5B58\u5716\u7247\u5931\u6557",
+    "dataAdmin.phone.imageSaved": "\u5DF2\u4FDD\u5B58\u5716\u7247",
+    "dataAdmin.phone.externalApply": "\u7528\u5143\u5BF6\u6587\u5B57\u7522\u751F JSON",
+    "dataAdmin.phone.externalHint": "\u628A\u5143\u5BF6\u8FA8\u8B58\u7684\u6587\u5B57\u6309 ### \u5716\u7247\u540D\uFF08\u6216 ### 1\u3001### 2\uFF09\u8CBC\u5728\u4E0A\u9762\uFF0C\u9EDE\u300C\u7528\u5143\u5BF6\u6587\u5B57\u7522\u751F JSON\u300D\uFF1B\u4E2D\u6587\u9032 zh\u3001\u82F1\u6587\u9032 en\uFF0C\u65B0\u7AE0\u7BC0\u81EA\u52D5\u7DE8\u865F 1.jpg\u2026",
+    "dataAdmin.phone.externalDone": "\u5DF2\u5BEB\u5165\u7AE0\u7BC0",
+    "dataAdmin.phone.externalAdded": "\u65B0\u589E\u7AE0\u7BC0",
+    "dataAdmin.phone.externalEmpty": "\u6C92\u6709\u53EF\u89E3\u6790\u7684\u6587\u5B57\u5340\u584A\uFF1B\u8ACB\u7528 ### \u5716\u7247\u540D \u5206\u584A\uFF0C\u6216\u53EA\u9078\u4E00\u5F35\u5716\u8CBC\u7D14\u6587\u5B57\u3002",
+    "dataAdmin.phone.externalFailed": "\u5BEB\u5165\u5931\u6557",
+    "dataAdmin.phone.modelInstalled": "\u5DF2\u5B89\u88DD",
+    "dataAdmin.phone.modelAvailable": "\u53EF\u62C9\u53D6",
+    "dataAdmin.phone.modelPull": "\u62C9\u53D6\u5B89\u88DD",
+    "dataAdmin.phone.modelPulling": "\u62C9\u53D6\u4E2D",
+    "dataAdmin.phone.modelPulled": "\u5DF2\u5B89\u88DD\u6A21\u578B",
+    "dataAdmin.phone.modelPullFailed": "\u62C9\u53D6\u5931\u6557",
+    "dataAdmin.phone.modelPullStop": "\u505C\u6B62\u62C9\u53D6",
+    "dataAdmin.phone.modelRam": "\u8A18\u61B6\u9AD4",
+    "dataAdmin.phone.modelOcr": "OCR \u5C08\u7528",
+    "dataAdmin.phone.modelNotInstalled": "\u8ACB\u5148\u5F9E\u4E0B\u62C9\u6846\u9078\u6A21\u578B\u4E26\u9EDE\u300C\u62C9\u53D6\u5B89\u88DD\u300D\uFF0C\u518D\u57F7\u884C\u6587\u5B57\u64F7\u53D6\u3002",
     "dataAdmin.phone.aiSelectAll": "\u5168\u9078\u5716\u7247",
     "dataAdmin.phone.aiResultTitle": "\u64F7\u53D6\u6587\u5B57\uFF08\u53EF\u76F4\u63A5\u4FEE\u6539\uFF09",
     "dataAdmin.phone.aiUpdated": "\u5DF2\u66F4\u65B0\u9805\u76EE",
@@ -1301,6 +1369,9 @@ var messages = {
     "dataAdmin.menu.onedrive": "OneDrive Browser",
     "dataAdmin.desc.onedrive": "Read-only browser for the local OneDrive sync folder.",
     "dataAdmin.title.onedrive": "OneDrive Browser",
+    "dataAdmin.menu.imagegen": "Text to Image",
+    "dataAdmin.desc.imagegen": "Turn text into an image with a local ComfyUI server; models come from an optional list.",
+    "dataAdmin.title.imagegen": "Text to Image",
     "dataAdmin.images.deleteFailed": "Delete failed",
     "dataAdmin.phone.loadFailed": "Load failed",
     "dataAdmin.songs.import.importSuccess": "Imported successfully",
@@ -1336,7 +1407,7 @@ var messages = {
     "dataAdmin.phone.aiRefreshModels": "Refresh models",
     "dataAdmin.phone.aiExtract": "AI text extraction",
     "dataAdmin.phone.aiStop": "Stop",
-    "dataAdmin.phone.aiNoModel": "No installed vision model. Install one in Ollama and refresh models.",
+    "dataAdmin.phone.aiNoModel": 'No installed vision model yet. Pick a "Pull" entry in the dropdown above and click "Install".',
     "dataAdmin.phone.aiModelsFailed": "Could not load Ollama models",
     "dataAdmin.phone.aiModelsLoaded": "Vision models",
     "dataAdmin.phone.aiBusy": "AI reading",
@@ -1345,7 +1416,38 @@ var messages = {
     "dataAdmin.phone.aiFailed": "failed",
     "dataAdmin.phone.aiNoText": "no text",
     "dataAdmin.phone.aiStopped": "Stopped",
-    "dataAdmin.phone.aiNote": 'AI extraction sends the original image with temperature 0 and a strict transcription prompt. Each image is written as one { filename, content } entry into a renameable JSON file in openEDU/tmp; edit the text on the right and click "Save JSON" to write it back. Clicking again resumes by skipping finished images.',
+    "dataAdmin.phone.aiNote": 'First the local vision model extracts text image by image: one image per chapter, Chinese into zh and English into en, empty chapter titles, imageLink pointing to 1.jpg, 2.jpg\u2026 The result is a renameable JSON in openEDU/tmp whose text you can edit on the right. Then select a single image and click "Extract image": manually erase text and background, center on a solid background, and save the numbered JPG when satisfied. Clicking again resumes by skipping finished images.',
+    "dataAdmin.phone.imageExtract": "Extract image",
+    "dataAdmin.phone.imageToolbarHint": "Select one image \u2192 erase text/background \u2192 center on solid color \u2192 save JPG",
+    "dataAdmin.phone.imageBrush": "Eraser brush",
+    "dataAdmin.phone.imageRect": "Erase selection",
+    "dataAdmin.phone.imageBrushSize": "Brush",
+    "dataAdmin.phone.imageBackground": "Background",
+    "dataAdmin.phone.imageReset": "Reset",
+    "dataAdmin.phone.imageSave": "Save JPG",
+    "dataAdmin.phone.imageHint": "Erase text and background on the left with the brush or a selection; the centered result on a plain background appears on the right. Save when satisfied.",
+    "dataAdmin.phone.imageNeedOcr": "Run AI text extraction first so this image maps to a chapter.",
+    "dataAdmin.phone.imageResult": "Cut-out image",
+    "dataAdmin.phone.imageZoom": "Enlarge result",
+    "dataAdmin.phone.imageLoadFailed": "Could not read image",
+    "dataAdmin.phone.imageSaveFailed": "Could not save image",
+    "dataAdmin.phone.imageSaved": "Image saved",
+    "dataAdmin.phone.externalApply": "Build JSON from pasted text",
+    "dataAdmin.phone.externalHint": 'Paste Yuanbao/OCR text above as ### image-name (or ### 1, ### 2) blocks, then click "Build JSON from pasted text". Chinese goes to zh, English to en; new chapters get 1.jpg\u2026 links.',
+    "dataAdmin.phone.externalDone": "Chapters written",
+    "dataAdmin.phone.externalAdded": "chapters added",
+    "dataAdmin.phone.externalEmpty": "No parsable text blocks; use ### image-name blocks, or select one image and paste plain text.",
+    "dataAdmin.phone.externalFailed": "Could not write",
+    "dataAdmin.phone.modelInstalled": "Installed",
+    "dataAdmin.phone.modelAvailable": "Pull",
+    "dataAdmin.phone.modelPull": "Install",
+    "dataAdmin.phone.modelPulling": "Pulling",
+    "dataAdmin.phone.modelPulled": "Model installed",
+    "dataAdmin.phone.modelPullFailed": "Pull failed",
+    "dataAdmin.phone.modelPullStop": "Stop pull",
+    "dataAdmin.phone.modelRam": "RAM",
+    "dataAdmin.phone.modelOcr": "OCR specialist",
+    "dataAdmin.phone.modelNotInstalled": 'Pick a model in the dropdown and click "Install" before running text extraction.',
     "dataAdmin.phone.aiSelectAll": "Select all images",
     "dataAdmin.phone.aiResultTitle": "Extracted text (editable)",
     "dataAdmin.phone.aiUpdated": "updated",
@@ -1463,8 +1565,89 @@ var TRANSCRIBE_PROMPT = [
   "For a character you cannot read with confidence, write [?] instead of guessing.",
   "If the image contains no text at all, reply exactly: NO TEXT"
 ].join(" ");
+function dict(value) {
+  return asRecord(value) ?? {};
+}
+function detectTextLanguage(text) {
+  const han = (text.match(/[\u3400-\u9fff]/g) ?? []).length;
+  const latin = (text.match(/[A-Za-z]/g) ?? []).length;
+  return han > 0 && han * 4 >= latin ? "zh" : "en";
+}
+function chapterList(book) {
+  return Array.isArray(book.chapters) ? book.chapters : [];
+}
+function toBook(parsed) {
+  if (Array.isArray(parsed)) {
+    const book = { title: { zh: "", en: "" }, chapters: [] };
+    parsed.forEach((row) => appendItem(book, {
+      filename: asString(dict(row).filename),
+      content: asString(dict(row).content)
+    }));
+    return book;
+  }
+  const raw = dict(parsed);
+  const title = dict(raw.title);
+  const chapters = chapterList(raw).map((chapter, index) => {
+    const chapterTitle = dict(chapter.title);
+    const items = (Array.isArray(chapter.content) ? chapter.content : []).map((value) => {
+      const item = dict(value);
+      const content = dict(item.content);
+      return {
+        ...item,
+        filename: asString(item.filename),
+        title: { ...dict(item.title), zh: asString(dict(item.title).zh), en: asString(dict(item.title).en) },
+        content: typeof item.content === "string" ? { zh: asString(item.content), en: "" } : { ...content, zh: asString(content.zh), en: asString(content.en) }
+      };
+    });
+    return {
+      ...chapter,
+      title: {
+        ...chapterTitle,
+        zh: asString(chapterTitle.zh),
+        en: asString(chapterTitle.en),
+        imageLink: asString(chapterTitle.imageLink ?? chapter.imageLink) || `${index + 1}.jpg`
+      },
+      content: items
+    };
+  });
+  return {
+    ...raw,
+    title: {
+      ...title,
+      zh: typeof raw.title === "string" ? asString(raw.title) : asString(title.zh),
+      en: asString(title.en)
+    },
+    chapters
+  };
+}
+function appendItem(book, item) {
+  const chapters = chapterList(book);
+  const language = detectTextLanguage(item.content);
+  chapters.push({
+    title: { zh: "", en: "", imageLink: `${chapters.length + 1}.jpg` },
+    content: [{
+      filename: item.filename,
+      title: { zh: "", en: "" },
+      content: {
+        zh: language === "zh" ? item.content : "",
+        en: language === "en" ? item.content : ""
+      }
+    }]
+  });
+  book.chapters = chapters;
+}
 function baseUrl(url) {
   return url.trim().replace(/\/+$/, "") || DEFAULT_OLLAMA_URL;
+}
+async function fetchInstalledModels(url) {
+  const response = await fetch(`${baseUrl(url)}/api/tags`);
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const data = asRecord(await response.json());
+  const models = Array.isArray(data.models) ? data.models : [];
+  return models.flatMap((entry) => {
+    const name = asString(asRecord(entry).name);
+    return name ? [name] : [];
+  });
 }
 async function fetchVisionModels(url) {
   const response = await fetch(`${baseUrl(url)}/api/tags`);
@@ -1478,6 +1661,75 @@ async function fetchVisionModels(url) {
     if (!name || !capabilities.includes("vision")) return [];
     return [{ name, size: Number(row.size ?? 0) }];
   });
+}
+async function fetchVisionOptions(url, locale) {
+  if (!url) return [];
+  try {
+    const response = await fetch(url, { cache: "no-store" });
+    if (!response.ok) return [];
+    const parsed = asRecord(await response.json());
+    const rows = Array.isArray(parsed?.models) ? parsed.models : [];
+    return rows.flatMap((value) => {
+      const row = asRecord(value);
+      if (!row) return [];
+      const caps = Array.isArray(row.caps) ? row.caps : [];
+      if (!caps.includes("vision")) return [];
+      const label = asRecord(row.label);
+      const hint = asRecord(row.hint);
+      const tag = asString(row.tag);
+      if (!tag) return [];
+      return [{
+        tag,
+        size: asString(row.size),
+        ram: asString(row.ram),
+        label: asString(label?.[locale] ?? label?.["zh-CN"] ?? label?.en),
+        hint: asString(hint?.[locale] ?? hint?.["zh-CN"] ?? hint?.en),
+        ocr: caps.includes("ocr")
+      }];
+    });
+  } catch {
+    return [];
+  }
+}
+async function pullVisionModel(url, model, onProgress, signal) {
+  const response = await fetch(`${baseUrl(url)}/api/pull`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ model, stream: true }),
+    signal
+  });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const consume = (line) => {
+    const text = line.trim();
+    if (!text) return;
+    let chunk;
+    try {
+      chunk = JSON.parse(text);
+    } catch {
+      return;
+    }
+    if (chunk.error) throw new Error(chunk.error);
+    onProgress(chunk);
+  };
+  if (!response.body) {
+    consume(await response.text());
+    return;
+  }
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    buffer += decoder.decode(value, { stream: true });
+    let index = buffer.indexOf("\n");
+    while (index >= 0) {
+      consume(buffer.slice(0, index));
+      buffer = buffer.slice(index + 1);
+      index = buffer.indexOf("\n");
+    }
+  }
+  consume(buffer);
 }
 async function transcribeImage(url, model, imageBase64Value, signal) {
   const response = await fetch(`${baseUrl(url)}/api/chat`, {
@@ -1504,38 +1756,90 @@ function imageBase64(dataUrl) {
   const match = /^data:[^;]+;base64,([\s\S]*)$/.exec(dataUrl.trim());
   return match ? match[1].replace(/\s/g, "") : "";
 }
-function appendBookItems(jsonText, newItems, bookTitle) {
+function appendBookItems(jsonText, newItems) {
   let parsed = null;
   try {
     parsed = JSON.parse(jsonText);
   } catch {
   }
-  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
-    const existing = Array.isArray(parsed) ? parsed : [];
-    return JSON.stringify([...existing, ...newItems], null, 2);
+  const book = toBook(parsed);
+  newItems.forEach((item) => appendItem(book, item));
+  return JSON.stringify(book, null, 2);
+}
+function chapterImageLink(jsonText, filename) {
+  let parsed = null;
+  try {
+    parsed = JSON.parse(jsonText);
+  } catch {
+    return "";
   }
-  const book = parsed;
-  const chapters = Array.isArray(book.chapters) ? [...book.chapters] : [];
-  if (chapters.length) {
-    const last = chapters.length - 1;
-    chapters[last] = {
-      ...chapters[last],
-      content: [
-        ...Array.isArray(chapters[last].content) ? chapters[last].content : [],
-        ...newItems
-      ]
-    };
-    return JSON.stringify({ ...book, chapters }, null, 2);
-  }
-  return JSON.stringify(
-    {
-      ...book,
-      title: book.title || bookTitle,
-      chapters: [{ title: { zh: bookTitle, en: book.titleEn || "" }, content: newItems }]
-    },
-    null,
-    2
+  const hit = chapterList(toBook(parsed)).find(
+    (chapter) => (Array.isArray(chapter.content) ? chapter.content : []).some(
+      (item) => asString(dict(item).filename) === filename
+    )
   );
+  return hit ? asString(dict(hit.title).imageLink) : "";
+}
+function parseTextBlocks(edited, filenames) {
+  const parts = edited.split(/^###[ \t]+(.+?)[ \t]*$/m);
+  const blocks = [];
+  for (let index = 1; index < parts.length; index += 2) {
+    const key = parts[index].trim();
+    const text2 = (parts[index + 1] ?? "").replace(/^\r?\n/, "").replace(/\s+$/, "");
+    if (key) blocks.push({ key, text: text2 });
+  }
+  if (blocks.length) return blocks;
+  const text = edited.replace(/\s+$/, "").trim();
+  return text && filenames.length === 1 ? [{ key: filenames[0], text }] : [];
+}
+function resolveFilename(key, filenames) {
+  if (filenames.includes(key)) return key;
+  const numeric = /^(\d+)(?:\.jpe?g)?$/i.exec(key);
+  if (numeric) return filenames[Number(numeric[1]) - 1] ?? key;
+  return key;
+}
+function applyExternalText(jsonText, edited, filenames) {
+  const blocks = parseTextBlocks(edited, filenames);
+  if (!blocks.length) return { json: jsonText, updated: 0, added: 0 };
+  let parsed = null;
+  try {
+    parsed = JSON.parse(jsonText);
+  } catch {
+  }
+  const book = toBook(parsed);
+  const chapters = chapterList(book);
+  let updated = 0;
+  let added = 0;
+  blocks.forEach(({ key, text }) => {
+    const filename = resolveFilename(key, filenames);
+    const language = detectTextLanguage(text);
+    const content = { zh: language === "zh" ? text : "", en: language === "en" ? text : "" };
+    const hit = chapters.find(
+      (chapter) => (Array.isArray(chapter.content) ? chapter.content : []).some(
+        (item) => asString(dict(item).filename) === filename
+      )
+    );
+    if (hit) {
+      const items = Array.isArray(hit.content) ? hit.content : [];
+      const first = dict(items[0]);
+      const title = dict(first.title);
+      hit.content = [{
+        ...first,
+        filename,
+        title: { ...title, zh: asString(title.zh), en: asString(title.en) },
+        content
+      }];
+      updated += 1;
+    } else {
+      chapters.push({
+        title: { zh: "", en: "", imageLink: `${chapters.length + 1}.jpg` },
+        content: [{ filename, title: { zh: "", en: "" }, content }]
+      });
+      added += 1;
+    }
+  });
+  book.chapters = chapters;
+  return { json: JSON.stringify(book, null, 2), updated, added };
 }
 function extractEntries(parsed) {
   const rows = [];
@@ -1835,7 +2139,193 @@ function shrinkThumb(dataUrl, size = 168) {
     image.src = dataUrl;
   });
 }
-function PhonePage({ dataApi, t }) {
+var MAX_EDIT_SIDE = 1600;
+var ALPHA_THRESHOLD = 12;
+function compositeCentered(mask, background) {
+  const { width, height } = mask;
+  const context = mask.getContext("2d");
+  if (!context || !width || !height) return "";
+  const pixels = context.getImageData(0, 0, width, height).data;
+  let minX = width;
+  let minY = height;
+  let maxX = -1;
+  let maxY = -1;
+  for (let y = 0; y < height; y += 1) {
+    for (let x = 0; x < width; x += 1) {
+      if (pixels[(y * width + x) * 4 + 3] <= ALPHA_THRESHOLD) continue;
+      if (x < minX) minX = x;
+      if (x > maxX) maxX = x;
+      if (y < minY) minY = y;
+      if (y > maxY) maxY = y;
+    }
+  }
+  const out = document.createElement("canvas");
+  out.width = width;
+  out.height = height;
+  const ctx = out.getContext("2d");
+  if (!ctx) return "";
+  ctx.fillStyle = background;
+  ctx.fillRect(0, 0, width, height);
+  if (maxX < minX || maxY < minY) return out.toDataURL("image/jpeg", 0.9);
+  const cropW = maxX - minX + 1;
+  const cropH = maxY - minY + 1;
+  const scale = Math.min(width * 0.9 / cropW, height * 0.9 / cropH);
+  const drawW = cropW * scale;
+  const drawH = cropH * scale;
+  ctx.drawImage(mask, minX, minY, cropW, cropH, (width - drawW) / 2, (height - drawH) / 2, drawW, drawH);
+  return out.toDataURL("image/jpeg", 0.9);
+}
+function ImageExtractModal({
+  dataApi,
+  t,
+  target,
+  onClose,
+  onSaved
+}) {
+  const canvasRef = useRef(null);
+  const drawing = useRef(null);
+  const [result, setResult] = useState("");
+  const [background, setBackground] = useState("#ffffff");
+  const [brush, setBrush] = useState(28);
+  const [mode, setMode] = useState("brush");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [savedFile, setSavedFile] = useState("");
+  const [showLarge, setShowLarge] = useState(false);
+  const paintSource = useCallback((color) => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const image = new Image();
+    image.onload = () => {
+      const scale = Math.min(1, MAX_EDIT_SIDE / Math.max(image.naturalWidth, image.naturalHeight));
+      canvas.width = Math.max(1, Math.round(image.naturalWidth * scale));
+      canvas.height = Math.max(1, Math.round(image.naturalHeight * scale));
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+      setResult(compositeCentered(canvas, color));
+    };
+    image.onerror = () => setError(t("dataAdmin.phone.imageLoadFailed", "\u56FE\u7247\u8BFB\u53D6\u5931\u8D25"));
+    image.src = target.src;
+  }, [target.src, t]);
+  useEffect(() => {
+    paintSource("#ffffff");
+  }, [paintSource]);
+  const render = (color) => {
+    if (canvasRef.current) setResult(compositeCentered(canvasRef.current, color));
+  };
+  const pointOf = (event) => {
+    const canvas = canvasRef.current;
+    if (!canvas) return { x: 0, y: 0 };
+    const rect = canvas.getBoundingClientRect();
+    return {
+      x: (event.clientX - rect.left) * (canvas.width / rect.width),
+      y: (event.clientY - rect.top) * (canvas.height / rect.height)
+    };
+  };
+  const erase = (from, to, rectangular) => {
+    const ctx = canvasRef.current?.getContext("2d");
+    if (!ctx) return;
+    ctx.save();
+    ctx.globalCompositeOperation = "destination-out";
+    if (rectangular) {
+      ctx.fillRect(
+        Math.min(from.x, to.x),
+        Math.min(from.y, to.y),
+        Math.abs(to.x - from.x),
+        Math.abs(to.y - from.y)
+      );
+    } else {
+      ctx.lineWidth = brush * 2;
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      ctx.beginPath();
+      ctx.moveTo(from.x, from.y);
+      ctx.lineTo(to.x, to.y);
+      ctx.stroke();
+    }
+    ctx.restore();
+  };
+  const onPointerDown = (event) => {
+    event.currentTarget.setPointerCapture(event.pointerId);
+    const point = pointOf(event);
+    drawing.current = point;
+    if (mode === "brush") erase(point, point, false);
+  };
+  const onPointerMove = (event) => {
+    if (!drawing.current || mode !== "brush") return;
+    const point = pointOf(event);
+    erase(drawing.current, point, false);
+    drawing.current = point;
+  };
+  const onPointerUp = (event) => {
+    if (!drawing.current) return;
+    const start = drawing.current;
+    const end = pointOf(event);
+    drawing.current = null;
+    if (mode === "rect") erase(start, end, true);
+    render(background);
+  };
+  const save = async () => {
+    if (!target.imageLink || !result || busy) return;
+    setBusy(true);
+    setError("");
+    try {
+      const response = await adminCall(dataApi, "phone", "saveImage", {
+        file: target.imageLink,
+        dataUrl: result
+      });
+      const file = pickText(response, "file") || `tmp/${target.imageLink}`;
+      setSavedFile(file);
+      onSaved(file, result);
+    } catch (reason) {
+      setError(`${t("dataAdmin.phone.imageSaveFailed", "\u4FDD\u5B58\u56FE\u7247\u5931\u8D25")}: ${errorMessage(reason)}`);
+    } finally {
+      setBusy(false);
+    }
+  };
+  return /* @__PURE__ */ __OPENEDU_REACT__.createElement(Modal, { title: `${t("dataAdmin.phone.imageExtract", "\u652B\u53D6\u56FE")} \xB7 ${target.name}`, onClose, width: 1180 }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+    Select,
+    {
+      value: mode,
+      options: [
+        { value: "brush", label: t("dataAdmin.phone.imageBrush", "\u64E6\u9664\u753B\u7B14") },
+        { value: "rect", label: t("dataAdmin.phone.imageRect", "\u6846\u9009\u64E6\u9664") }
+      ],
+      onChange: (value) => setMode(value === "rect" ? "rect" : "brush"),
+      style: { width: 140 }
+    }
+  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.imageBrushSize", "\u7B14\u5237")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { type: "range", min: 6, max: 120, value: brush, onChange: (event) => setBrush(Number(event.target.value)) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, brush), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.imageBackground", "\u80CC\u666F\u8272")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { type: "color", value: background, onChange: (event) => {
+    setBackground(event.target.value);
+    render(event.target.value);
+  } }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => paintSource(background) }, t("dataAdmin.phone.imageReset", "\u8FD8\u539F")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void save(), disabled: busy || !result || !target.imageLink }, t("dataAdmin.phone.imageSave", "\u6EE1\u610F\uFF0C\u4FDD\u5B58 JPG"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { ...mutedStyle, marginBottom: 6 } }, t("dataAdmin.phone.imageHint", "\u5DE6\u56FE\u7528\u753B\u7B14\u6216\u6846\u9009\u64E6\u6389\u6587\u5B57\u548C\u80CC\u666F\uFF0C\u53F3\u8FB9\u5373\u65F6\u663E\u793A\u7F6E\u4E2D\u3001\u6362\u597D\u80CC\u666F\u7684\u6210\u54C1\uFF1B\u6EE1\u610F\u518D\u4FDD\u5B58\u3002")), !target.imageLink && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { color: "#c0392b", marginBottom: 6 } }, t("dataAdmin.phone.imageNeedOcr", "\u8BF7\u5148\u6267\u884C AI \u6587\u5B57\u64F7\u53D6\uFF0C\u8BA9\u8FD9\u5F20\u56FE\u5BF9\u5E94\u4E00\u4E2A\u7AE0\u8282\u3002")), error && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { color: "#c0392b", marginBottom: 6 } }, error), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 12, alignItems: "flex-start" } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+    "canvas",
+    {
+      ref: canvasRef,
+      onPointerDown,
+      onPointerMove,
+      onPointerUp,
+      onPointerCancel: () => {
+        drawing.current = null;
+      },
+      style: { maxWidth: "100%", maxHeight: "64vh", cursor: "crosshair", touchAction: "none", border: "1px solid #ddd", borderRadius: 6 }
+    }
+  )), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0, textAlign: "center" } }, result ? /* @__PURE__ */ __OPENEDU_REACT__.createElement("img", { src: result, alt: t("dataAdmin.phone.imageResult", "\u52FE\u5B8C\u7684\u56FE"), style: { maxWidth: "100%", maxHeight: "64vh", objectFit: "contain", border: "1px solid #ddd", borderRadius: 6 } }) : /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.imageResult", "\u52FE\u5B8C\u7684\u56FE")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { ...toolbarStyle, justifyContent: "center", marginTop: 6 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { disabled: !result, onClick: () => setShowLarge(true) }, t("dataAdmin.phone.imageZoom", "\u653E\u5927\u6210\u54C1"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, savedFile || `openEDU/tmp/${target.imageLink || "?.jpg"}`))), showLarge && result && /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+    "div",
+    {
+      onClick: () => setShowLarge(false),
+      style: { position: "fixed", inset: 0, background: "rgba(0,0,0,0.82)", display: "flex", alignItems: "center", justifyContent: "center", zIndex: 1e4, cursor: "zoom-out" }
+    },
+    /* @__PURE__ */ __OPENEDU_REACT__.createElement("img", { src: result, alt: t("dataAdmin.phone.imageResult", "\u52FE\u5B8C\u7684\u56FE"), style: { maxWidth: "96vw", maxHeight: "94vh", objectFit: "contain" } })
+  ));
+}
+function PhonePage({
+  dataApi,
+  t,
+  modelsUrl = null,
+  locale = "zh-CN"
+}) {
   const [dirPath, setDirPath] = useState("");
   const [dirInput, setDirInput] = useState("");
   const [files, setFiles] = useState([]);
@@ -1861,8 +2351,13 @@ function PhonePage({ dataApi, t }) {
   const [resultDraft, setResultDraft] = useState("ocr.json");
   const [renameDrafts, setRenameDrafts] = useState({});
   const [nameSort, setNameSort] = useState("none");
+  const [extractTarget, setExtractTarget] = useState(null);
+  const [extractPreview, setExtractPreview] = useState(null);
+  const [visionOptions, setVisionOptions] = useState([]);
+  const [pulling, setPulling] = useState("");
   const resultTouched = useRef(false);
   const aiAbortRef = useRef(null);
+  const pullAbortRef = useRef(null);
   const defaultFile = useMemo(() => {
     const rawBase = dirPath.split(/[\\/]/).filter(Boolean).pop() || "ocr";
     const base = rawBase === "." || !/^[\w\u4e00-\u9fa5.-]+$/.test(rawBase) ? "ocr" : rawBase;
@@ -1929,24 +2424,58 @@ function PhonePage({ dataApi, t }) {
       setError(`${t("dataAdmin.phone.aiLoadFailed")}: ${errorMessage(reason)}`);
     }
   }, [dataApi, t, targetFile]);
-  const loadAiModels = useCallback(async () => {
+  const loadAiModels = useCallback(async (options = visionOptions) => {
     try {
-      const list = await fetchVisionModels(aiUrl);
-      setAiModels(list);
+      const [list, installed] = await Promise.all([
+        fetchVisionModels(aiUrl),
+        fetchInstalledModels(aiUrl)
+      ]);
+      const allowed = new Set(options.map((item) => item.tag));
+      const extra = installed.filter((name) => allowed.has(name) && !list.some((item) => item.name === name)).map((name) => ({ name, size: 0 }));
+      const merged = [...list, ...extra];
+      setAiModels(merged);
       setAiModel(
-        (previous) => list.some((item) => item.name === previous) ? previous : list[0]?.name ?? ""
+        (previous) => merged.some((item) => item.name === previous) ? previous : merged[0]?.name ?? ""
       );
-      setStatus(`${t("dataAdmin.phone.aiModelsLoaded")}: ${list.length}`);
+      setStatus(`${t("dataAdmin.phone.aiModelsLoaded")}: ${merged.length}`);
     } catch (reason) {
       setAiModels([]);
       setError(`${t("dataAdmin.phone.aiModelsFailed")}: ${errorMessage(reason)}`);
     }
-  }, [aiUrl, t]);
+  }, [aiUrl, t, visionOptions]);
+  const startPull = async () => {
+    const tag = aiModel;
+    if (!tag || pulling || aiModels.some((item) => item.name === tag)) return;
+    const controller = new AbortController();
+    pullAbortRef.current = controller;
+    setPulling(tag);
+    setError("");
+    try {
+      await pullVisionModel(aiUrl, tag, (progress2) => {
+        const percent = progress2.total && typeof progress2.completed === "number" ? ` ${Math.round(progress2.completed / progress2.total * 100)}%` : "";
+        setStatus(`${t("dataAdmin.phone.modelPulling")}: ${tag}${progress2.status ? ` \xB7 ${progress2.status}` : ""}${percent}`);
+      }, controller.signal);
+      await loadAiModels();
+      setAiModel(tag);
+      setStatus(`${t("dataAdmin.phone.modelPulled")}: ${tag}`);
+    } catch (reason) {
+      if (!controller.signal.aborted) {
+        setError(`${t("dataAdmin.phone.modelPullFailed")}: ${errorMessage(reason)}`);
+      }
+    } finally {
+      pullAbortRef.current = null;
+      setPulling("");
+    }
+  };
   useEffect(() => {
     void loadState();
   }, [loadState]);
   useEffect(() => {
-    void loadAiModels();
+    void (async () => {
+      const options = await fetchVisionOptions(modelsUrl, locale);
+      setVisionOptions(options);
+      await loadAiModels(options);
+    })();
   }, []);
   useEffect(() => writeSetting(AI_MODEL_KEY, aiModel), [aiModel]);
   useEffect(() => writeSetting(AI_URL_KEY, aiUrl), [aiUrl]);
@@ -1996,6 +2525,16 @@ function PhonePage({ dataApi, t }) {
     return nameSort === "desc" ? sorted.reverse() : sorted;
   }, [files, nameSort]);
   const selectedFiles = useMemo(() => sortedFiles.filter((file) => selectedKeys.includes(file.file)), [sortedFiles, selectedKeys]);
+  const installedNames = useMemo(() => new Set(aiModels.map((item) => item.name)), [aiModels]);
+  const selectedInstalled = installedNames.has(aiModel);
+  const selectedOption = useMemo(() => visionOptions.find((item) => item.tag === aiModel), [visionOptions, aiModel]);
+  const modelChoices = useMemo(() => [
+    ...aiModels.map((item) => ({ value: item.name, label: `${t("dataAdmin.phone.modelInstalled")} \xB7 ${item.name}` })),
+    ...visionOptions.filter((item) => !installedNames.has(item.tag)).map((item) => ({
+      value: item.tag,
+      label: `${t("dataAdmin.phone.modelAvailable")} \xB7 ${item.tag}${item.size ? ` (${item.size})` : ""}${item.label ? ` \u2014 ${item.label}` : ""}`
+    }))
+  ], [aiModels, visionOptions, installedNames, t]);
   const applySaveDir = async () => {
     const dir = dirInput.trim();
     if (!dir) return;
@@ -2013,8 +2552,8 @@ function PhonePage({ dataApi, t }) {
   };
   const runAiOcr = async () => {
     if (aiRunning || busy) return;
-    if (!aiModel) {
-      setError(t("dataAdmin.phone.aiNoModel"));
+    if (!aiModel || !installedNames.has(aiModel)) {
+      setError(t("dataAdmin.phone.modelNotInstalled"));
       return;
     }
     const targets = selectedFiles.filter((file) => IMAGE_RE.test(file.name));
@@ -2023,7 +2562,6 @@ function PhonePage({ dataApi, t }) {
       return;
     }
     const outputFile = commitResultName();
-    const bookTitle = outputFile.replace(/\.json$/i, "");
     const readTarget = () => adminCall(dataApi, "phone", "readJson", { file: outputFile });
     const writeTarget = (json2) => adminCall(dataApi, "phone", "saveJson", { file: outputFile, json: json2 });
     setAiRunning(true);
@@ -2062,7 +2600,7 @@ function PhonePage({ dataApi, t }) {
         if (!encoded) throw new Error("ollama.badImage");
         const result = await transcribeImage(aiUrl, aiModel, encoded, controller.signal);
         const items = [{ filename: file.name, content: result.text }];
-        json = appendBookItems(json, items, bookTitle);
+        json = appendBookItems(json, items);
         await writeTarget(json);
         setContentJson(json);
         setEditableText(renderEditableText(json));
@@ -2110,6 +2648,33 @@ function PhonePage({ dataApi, t }) {
       );
     } catch (reason) {
       setError(`${t("dataAdmin.phone.saveFail", "Save failed")}: ${errorMessage(reason)}`);
+    } finally {
+      setBusy(false);
+    }
+  };
+  const applyExternal = async () => {
+    if (busy || aiRunning) return;
+    setBusy(true);
+    setError("");
+    try {
+      const outputFile = commitResultName();
+      const result = await adminCall(dataApi, "phone", "readJson", { file: outputFile });
+      const json = pickText(result, "json", "content", "text");
+      const filenames = sortedFiles.filter((file) => IMAGE_RE.test(file.name)).map((file) => file.name);
+      const applied = applyExternalText(json, editableText, filenames);
+      if (!applied.updated && !applied.added) {
+        setError(t("dataAdmin.phone.externalEmpty", "\u6CA1\u6709\u53EF\u89E3\u6790\u7684\u6587\u5B57\u533A\u5757\uFF1B\u8BF7\u7528 ### \u56FE\u7247\u540D \u5206\u5757\uFF0C\u6216\u53EA\u9009\u4E00\u5F20\u56FE\u8D34\u7EAF\u6587\u5B57\u3002"));
+        return;
+      }
+      const saved = await adminCall(dataApi, "phone", "saveJson", { file: outputFile, json: applied.json });
+      setContentJson(applied.json);
+      setEditableText(renderEditableText(applied.json));
+      setSavedFile(pickText(saved, "file", "path") || `tmp/${outputFile}`);
+      setStatus(
+        `${t("dataAdmin.phone.externalDone", "\u5DF2\u5199\u5165\u7AE0\u8282")}: ${t("dataAdmin.phone.aiUpdated")} ${applied.updated} \xB7 ${t("dataAdmin.phone.externalAdded", "\u65B0\u589E\u7AE0\u8282")} ${applied.added}`
+      );
+    } catch (reason) {
+      setError(`${t("dataAdmin.phone.externalFailed", "\u5199\u5165\u5931\u8D25")}: ${errorMessage(reason)}`);
     } finally {
       setBusy(false);
     }
@@ -2187,6 +2752,28 @@ function PhonePage({ dataApi, t }) {
       setError(`${t("dataAdmin.phone.previewFail")}: ${errorMessage(reason)}`);
     }
   };
+  const openImageExtract = async () => {
+    const file = selectedFiles[0];
+    if (!file || !IMAGE_RE.test(file.name) || busy || aiRunning) return;
+    setError("");
+    try {
+      const [raw, jsonResult] = await Promise.all([
+        adminCall(dataApi, "phone", "readImage", { file: file.file }),
+        adminCall(dataApi, "phone", "readJson", { file: targetFile })
+      ]);
+      const src = dataUrlFrom(raw);
+      if (!src) throw new Error("emptyImage");
+      const json = pickText(jsonResult, "json", "content", "text");
+      setContentJson(json);
+      setExtractTarget({ name: file.name, src, imageLink: chapterImageLink(json, file.name) });
+    } catch (reason) {
+      setError(`${t("dataAdmin.phone.imageLoadFailed", "\u56FE\u7247\u8BFB\u53D6\u5931\u8D25")}: ${errorMessage(reason)}`);
+    }
+  };
+  const onImageSaved = (file, dataUrl) => {
+    setExtractPreview({ file, src: dataUrl });
+    setStatus(`${t("dataAdmin.phone.imageSaved", "\u5DF2\u4FDD\u5B58\u56FE\u7247")}: ${file}`);
+  };
   const fileColumns = [
     {
       key: "thumb",
@@ -2235,15 +2822,7 @@ function PhonePage({ dataApi, t }) {
     { key: "size", title: t("dataAdmin.phone.colSize", "\u5927\u5C0F"), width: 80, render: (file) => formatSize(file.size) },
     { key: "at", title: t("dataAdmin.phone.colTime", "\u65F6\u95F4"), width: 140, render: (file) => file.mtime ? new Date(file.mtime).toLocaleString() : "\u2014" }
   ];
-  return /* @__PURE__ */ __OPENEDU_REACT__.createElement(PageFrame, { status, error }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 12, flex: 1, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, placeholder: t("dataAdmin.phone.saveDir", "Directory"), value: dirInput, onChange: (event) => setDirInput(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void applySaveDir(), disabled: busy || aiRunning }, t("dataAdmin.phone.setSaveDir")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadDirFn(dirInput) }, t("dataAdmin.phone.refresh", "\u5237\u65B0")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: reloadThumbs, disabled: aiRunning }, t("dataAdmin.phone.reloadThumbs", "\u91CD\u6293\u9884\u89C8"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiModel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
-    Select,
-    {
-      value: aiModel,
-      options: aiModels.map((item) => ({ value: item.name, label: item.name })),
-      onChange: setAiModel,
-      style: { width: 180 }
-    }
-  ), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadAiModels(), disabled: aiRunning }, t("dataAdmin.phone.aiRefreshModels")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void runAiOcr(), disabled: busy || aiRunning || !aiModel || selectedKeys.length === 0 }, t("dataAdmin.phone.aiExtract")), aiRunning && /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: stopAiOcr }, t("dataAdmin.phone.aiStop"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiUrl")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, value: aiUrl, onChange: (event) => setAiUrl(event.target.value) })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(SelectAllButton, { label: t("dataAdmin.phone.aiSelectAll"), checked: selectedKeys.length === files.length && files.length > 0, onChange: (checked) => setSelectedKeys(checked ? sortedFiles.map((file) => file.file) : []) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setNameSort((previous) => previous === "none" ? "asc" : previous === "asc" ? "desc" : "none") }, nameSort === "asc" ? t("dataAdmin.phone.sortNameAsc", "\u540D\u79F0 \u2191") : nameSort === "desc" ? t("dataAdmin.phone.sortNameDesc", "\u540D\u79F0 \u2193") : t("dataAdmin.phone.sortName", "\u6309\u540D\u79F0\u6392\u5E8F"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNote")), !aiModels.length && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNoModel")), progress.total > 0 && /* @__PURE__ */ __OPENEDU_REACT__.createElement(ProgressLine, { done: progress.done, total: progress.total, text: t("dataAdmin.phone.aiBusy") }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(DataTable, { columns: fileColumns, rows: sortedFiles, rowKey: (file) => file.file, selectedKeys, onSelectionChange: setSelectedKeys, empty: t("dataAdmin.phone.emptyDir", "No files") })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { width: 420, flexShrink: 0, display: "flex", flexDirection: "column", gap: 8, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, "openEDU/tmp/"), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+  return /* @__PURE__ */ __OPENEDU_REACT__.createElement(PageFrame, { status, error }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", gap: 12, flex: 1, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { flex: 1, minWidth: 0, display: "flex", flexDirection: "column", gap: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, placeholder: t("dataAdmin.phone.saveDir", "Directory"), value: dirInput, onChange: (event) => setDirInput(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void applySaveDir(), disabled: busy || aiRunning }, t("dataAdmin.phone.setSaveDir")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadDirFn(dirInput) }, t("dataAdmin.phone.refresh", "\u5237\u65B0")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: reloadThumbs, disabled: aiRunning }, t("dataAdmin.phone.reloadThumbs", "\u91CD\u6293\u9884\u89C8"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiModel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(Select, { value: aiModel, options: modelChoices, onChange: setAiModel, style: { width: 420 } }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadAiModels(), disabled: aiRunning || Boolean(pulling) }, t("dataAdmin.phone.aiRefreshModels")), aiModel && !selectedInstalled && /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void startPull(), disabled: aiRunning || Boolean(pulling) }, t("dataAdmin.phone.modelPull")), pulling && /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => pullAbortRef.current?.abort() }, t("dataAdmin.phone.modelPullStop")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void runAiOcr(), disabled: busy || aiRunning || Boolean(pulling) || !aiModel || !selectedInstalled || selectedKeys.length === 0 }, t("dataAdmin.phone.aiExtract")), aiRunning && /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: stopAiOcr }, t("dataAdmin.phone.aiStop"))), selectedOption && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, selectedOption.label, selectedOption.size ? ` \xB7 ${selectedOption.size}` : "", selectedOption.ram ? ` \xB7 ${t("dataAdmin.phone.modelRam")} ${selectedOption.ram}` : "", selectedOption.ocr ? ` \xB7 ${t("dataAdmin.phone.modelOcr")}` : "", selectedOption.hint ? ` \u2014 ${selectedOption.hint}` : ""), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.aiUrl")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("input", { style: { ...inputStyle, flex: 1 }, value: aiUrl, onChange: (event) => setAiUrl(event.target.value) })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(SelectAllButton, { label: t("dataAdmin.phone.aiSelectAll"), checked: selectedKeys.length === files.length && files.length > 0, onChange: (checked) => setSelectedKeys(checked ? sortedFiles.map((file) => file.file) : []) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setNameSort((previous) => previous === "none" ? "asc" : previous === "asc" ? "desc" : "none") }, nameSort === "asc" ? t("dataAdmin.phone.sortNameAsc", "\u540D\u79F0 \u2191") : nameSort === "desc" ? t("dataAdmin.phone.sortNameDesc", "\u540D\u79F0 \u2193") : t("dataAdmin.phone.sortName", "\u6309\u540D\u79F0\u6392\u5E8F"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void openImageExtract(), disabled: busy || aiRunning || selectedFiles.length !== 1 }, t("dataAdmin.phone.imageExtract", "\u652B\u53D6\u56FE")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.imageToolbarHint", "\u9009\u4E00\u5F20\u56FE \u2192 \u64E6\u6389\u6587\u5B57\u4E0E\u80CC\u666F \u2192 \u7EAF\u8272\u80CC\u666F\u7F6E\u4E2D \u2192 \u6EE1\u610F\u4FDD\u5B58 JPG"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNote")), !aiModels.length && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiNoModel")), progress.total > 0 && /* @__PURE__ */ __OPENEDU_REACT__.createElement(ProgressLine, { done: progress.done, total: progress.total, text: t("dataAdmin.phone.aiBusy") }), /* @__PURE__ */ __OPENEDU_REACT__.createElement(DataTable, { columns: fileColumns, rows: sortedFiles, rowKey: (file) => file.file, selectedKeys, onSelectionChange: setSelectedKeys, empty: t("dataAdmin.phone.emptyDir", "No files") })), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { width: 420, flexShrink: 0, display: "flex", flexDirection: "column", gap: 8, minHeight: 0 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, "openEDU/tmp/"), /* @__PURE__ */ __OPENEDU_REACT__.createElement(
     "input",
     {
       "aria-label": t("dataAdmin.phone.resultFile", "Result file"),
@@ -2270,14 +2849,23 @@ function PhonePage({ dataApi, t }) {
       }
     },
     t("dataAdmin.phone.resultFileApply", "Apply name")
-  )), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiResultTitle"), " \xB7 openEDU/tmp/", targetFile), /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, flex: 1, minHeight: 180, resize: "none" }, value: editableText, onChange: (event) => setEditableText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy || aiRunning }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadResult(), disabled: aiRunning }, t("dataAdmin.phone.aiReload")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setEditableText("") }, t("dataAdmin.phone.aiClear")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(true) }, t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, savedFile || ""), logText && /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { readOnly: true, style: { ...textareaStyle, height: 100 }, value: logText }))), zoomImage && /* @__PURE__ */ __OPENEDU_REACT__.createElement(Modal, { title: zoomImage.name, onClose: () => setZoomImage(null), width: 1100 }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", justifyContent: "center", alignItems: "center", minHeight: 200 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+  )), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.aiResultTitle"), " \xB7 openEDU/tmp/", targetFile), /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, flex: 1, minHeight: 180, resize: "none" }, value: editableText, onChange: (event) => setEditableText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: toolbarStyle }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy || aiRunning }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void applyExternal(), disabled: busy || aiRunning }, t("dataAdmin.phone.externalApply", "\u7528\u5143\u5B9D\u6587\u5B57\u751F\u6210 JSON")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => void loadResult(), disabled: aiRunning }, t("dataAdmin.phone.aiReload")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setEditableText("") }, t("dataAdmin.phone.aiClear")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(true) }, t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"))), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, t("dataAdmin.phone.externalHint", "\u628A\u5143\u5B9D\u8BC6\u522B\u7684\u6587\u5B57\u6309 ### \u56FE\u7247\u540D\uFF08\u6216 ### 1\u3001### 2\uFF09\u8D34\u5728\u4E0A\u9762\uFF0C\u70B9\u300C\u7528\u5143\u5B9D\u6587\u5B57\u751F\u6210 JSON\u300D\uFF1B\u4E2D\u6587\u8FDB zh\u3001\u82F1\u6587\u8FDB en\uFF0C\u65B0\u7AE0\u8282\u81EA\u52A8\u7F16\u53F7 1.jpg\u2026")), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: mutedStyle }, savedFile || ""), extractPreview && /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("img", { src: extractPreview.src, alt: extractPreview.file, style: { width: 120, height: 120, objectFit: "contain", border: "1px solid #ddd", borderRadius: 6, cursor: "pointer" }, onClick: () => setZoomImage({ name: extractPreview.file, src: extractPreview.src }) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("span", { style: mutedStyle }, t("dataAdmin.phone.imageResult", "\u52FE\u5B8C\u7684\u56FE"), " \xB7 ", extractPreview.file)), logText && /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { readOnly: true, style: { ...textareaStyle, height: 100 }, value: logText }))), zoomImage && /* @__PURE__ */ __OPENEDU_REACT__.createElement(Modal, { title: zoomImage.name, onClose: () => setZoomImage(null), width: 1100 }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", justifyContent: "center", alignItems: "center", minHeight: 200 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(
     "img",
     {
       src: zoomImage.src,
       alt: zoomImage.name,
       style: { maxWidth: "100%", maxHeight: "76vh", objectFit: "contain", borderRadius: 6 }
     }
-  ))), zoomOpen && /* @__PURE__ */ __OPENEDU_REACT__.createElement(Modal, { title: t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"), onClose: () => setZoomOpen(false), width: 960 }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, width: "100%", minHeight: 480 }, value: editableText, onChange: (event) => setEditableText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", justifyContent: "flex-end", gap: 8, marginTop: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(false) }, t("dataAdmin.songs.cancel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy || aiRunning }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")))));
+  ))), extractTarget && /* @__PURE__ */ __OPENEDU_REACT__.createElement(
+    ImageExtractModal,
+    {
+      dataApi,
+      t,
+      target: extractTarget,
+      onClose: () => setExtractTarget(null),
+      onSaved: onImageSaved
+    }
+  ), zoomOpen && /* @__PURE__ */ __OPENEDU_REACT__.createElement(Modal, { title: t("dataAdmin.phone.zoomEdit", "\u653E\u5927\u7F16\u8F91"), onClose: () => setZoomOpen(false), width: 960 }, /* @__PURE__ */ __OPENEDU_REACT__.createElement("textarea", { style: { ...textareaStyle, width: "100%", minHeight: 480 }, value: editableText, onChange: (event) => setEditableText(event.target.value) }), /* @__PURE__ */ __OPENEDU_REACT__.createElement("div", { style: { display: "flex", justifyContent: "flex-end", gap: 8, marginTop: 8 } }, /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { onClick: () => setZoomOpen(false) }, t("dataAdmin.songs.cancel")), /* @__PURE__ */ __OPENEDU_REACT__.createElement(StyledButton, { variant: "primary", onClick: () => void saveJson(), disabled: busy || aiRunning }, t("dataAdmin.phone.saveJson", "\u4FDD\u5B58 JSON")))));
 }
 
 // plugins/data-admin-phone/src/index.tsx
@@ -2294,6 +2882,8 @@ var plugin = {
   activate(ctx) {
     const dataApi = ctx.getApi("data-admin-core");
     if (!dataApi) throw new Error(`${PLUGIN_ID} requires the platform data admin API`);
+    const contentApi = ctx.getApi("content-core");
+    const modelsUrl = contentApi?.assetUrl("AI", "models.json") ?? null;
     const t = createT(ctx);
     dataApi.registerDataEntry({
       id: PLUGIN_ID,
@@ -2305,7 +2895,7 @@ var plugin = {
     ctx.registerRoute({
       path: ROUTE,
       title: t(TITLE_KEY),
-      component: ({ ctx: routeCtx }) => /* @__PURE__ */ __OPENEDU_REACT__.createElement(PhonePage, { dataApi, t: createT(routeCtx) })
+      component: ({ ctx: routeCtx }) => /* @__PURE__ */ __OPENEDU_REACT__.createElement(PhonePage, { dataApi, t: createT(routeCtx), locale: routeCtx.locale, modelsUrl })
     });
     cleanup = () => dataApi.unregisterDataEntry(PLUGIN_ID);
   },

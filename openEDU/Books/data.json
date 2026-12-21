@@ -21,6 +21,12 @@
         "en": "Kindergarten English Songs",
         "icon": "",
         "contentLink": "幼稚园英文歌曲.json"
+        },
+        {
+        "name": "少年百科全书",
+        "en": "Junior Encyclopedia",
+        "icon": "",
+        "contentLink": "少年百科全书.json"
         }
     ]
 }
