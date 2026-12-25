@@ -1,0 +1,93 @@
+{
+  "title": {
+    "zh": "少儿百科全书",
+    "zh-TW": "少兒百科全書",
+    "en": "Children's Encyclopedia"
+  },
+  "chapters": [
+    {
+      "title": {
+        "zh": "第一章 - 我们的身体",
+        "zh-TW": "第一章 - 我們的身體",
+        "en": "Chapter 1 - Our Bodies",
+        "content": {
+          "zh": "这一章是关于你的。它会告诉你，在身体的内部和外部都发生了什么，它向你解释：为什么你会有头发、皮肤、指甲和趾甲？带你了解骨头、肌肉、血液、心脏、胃以及大脑的工作；向你揭示视觉、听觉、嗅觉、味觉以及触觉的奥秘。它告诉你：你是如何出生，又如何长成现在的模样？你的身体正在发生什么变化？以及长大后你会变成什么样子？它也会聊聊你的小脑袋瓜里都装了些什么，例如你的各种奇思妙想和感受。最后，它会教你如何好好照顾自己，这样你才能强壮、健康地成长。\n\n你可能会好奇：为什么这一章里没有你的一张照片，却有那么多关于你的秘密？其实呀，虽然世界上没有任何一个人与你完全相同，但是大家有很多共同点。大家都有一副身体，都是出生而来，都有感受，都需要吃饱肚子。\n\n",
+          "zh-TW": "這一章是關於你的。它會告訴你，在身體的內部和外部都發生了什麼，它向你解釋：為什麼你會有頭髮、皮膚、指甲和腳趾甲？帶你了解骨頭、肌肉、血液、心臟、胃以及大腦的工作；向你揭示視覺、聽覺、嗅覺、味覺以及觸覺的奧秘。它告訴你：你是如何出生，又如何長成現在的模樣？你的身體正在發生什麼變化？以及長大後你會變成什麼樣子？它也會聊聊你的小腦袋瓜裡都裝了些什麼，例如你的各種奇思妙想和感受。最後，它會教你如何好好照顧自己，這樣你才能強壯、健康地成長。\n\n你可能會好奇：為什麼這一章裡沒有你的一張照片，卻有那麼多關於你的秘密？其實呀，雖然世界上沒有任何一個人與你完全相同，但是大家有很多共同點。大家都有一副身體，都是出生而來，都有感受，都需要吃飽肚子。\n\n",
+          "en": "This chapter is all about you. It will tell you what happens inside and outside your body. It explains why you have hair, skin, nails and toenails. It takes you through how your bones, muscles, blood, heart, stomach and brain work. It reveals the mysteries of sight, hearing, smell, taste and touch. It tells you how you were born and how you grew into who you are today. What changes are happening to your body? And what will you be like when you grow up? It also talks about what goes on inside your little head — your thoughts, ideas and feelings. Finally, it will teach you how to take good care of yourself, so you can grow up strong and healthy.\n\nYou might wonder: why isn't there a photo of you in this chapter, yet there are so many secrets about you? Well, although no one in the world is exactly the same as you, we all have a lot in common. We all have a body, we were all born, we all have feelings, and we all need to eat.\n\n"
+        }
+      },
+      "image": "chapter1.jpg",
+      "section": "chapter1.json"
+    },
+    {
+      "title": {
+        "zh": "第二章 - 我们的地球家园",
+        "zh-TW": "第二章 - 我們的地球家園",
+        "en": "Chapter 2 - Our Home, the Earth",
+        "content": {
+          "zh": "",
+          "zh-TW": "",
+          "en": ""
+        }
+      },
+      "image": "chapter2.jpg",
+      "section": "chapter2.json"
+    },
+    {
+      "title": {
+        "zh": "第三章 - 奇妙的植物世界",
+        "zh-TW": "第三章 - 奇妙的植物世界",
+        "en": "Chapter 3 - The Wonderful World of Plants",
+        "content": {
+          "zh": "",
+          "zh-TW": "",
+          "en": ""
+        }
+      },
+      "image": "chapter3.jpg",
+      "section": "chapter3.json"
+    },
+    {
+      "title": {
+        "zh": "第四章 - 动物大世界",
+        "zh-TW": "第四章 - 動物大世界",
+        "en": "Chapter 4 - The Amazing Animal World",
+        "content": {
+          "zh": "",
+          "zh-TW": "",
+          "en": ""
+        }
+      },
+      "image": "chapter4.jpg",
+      "section": "chapter4.json"
+    },
+    {
+      "title": {
+        "zh": "第五章 - 万物的奥秘",
+        "zh-TW": "第五章 - 萬物的奧秘",
+        "en": "Chapter 5 - Mysteries of Everything",
+        "content": {
+          "zh": "",
+          "zh-TW": "",
+          "en": ""
+        }
+      },
+      "image": "chapter5.jpg",
+      "section": "chapter5.json"
+    },
+    {
+      "title": {
+        "zh": "第六章 - 身边的发明",
+        "zh-TW": "第六章 - 身邊的發明",
+        "en": "Chapter 6 - Inventions Around Us",
+        "content": {
+          "zh": "",
+          "zh-TW": "",
+          "en": ""
+        }
+      },
+      "image": "chapter6.jpg",
+      "section": "chapter6.json"
+    }
+  ]
+}
