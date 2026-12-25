@@ -49,19 +49,20 @@
       "section": "chapter3.json",
       "filename": "chapter3.JPG"
     },
-    {
+   {
       "title": {
         "zh": "第四章 - 动物大世界",
         "zh-TW": "第四章 - 動物大世界",
         "en": "Chapter 4 - The Amazing Animal World",
         "content": {
-          "zh": "",
-          "zh-TW": "",
-          "en": ""
+          "zh": "第四章\n动物大世界\n\n你知道为什么蝙蝠是我们的朋友吗?你知道鲸鱼和\n鱼,蛙和蟾蜍的区别吗?\n在这一章中,你将找到这些问题的答案以及更多丰富\n的内容。你会了解不同种类的动物,知道它们住在哪\n儿、吃什么以及它们有趣的行为。你还会读到有关濒\n危动物的内容,并了解你可以怎样帮助拯救它们。同\n时,你还会了解到一些与动物有关的工作。",
+          "zh-TW": "第四章\n动物大世界\n\n你知道为什么蝙蝠是我们的朋友吗?你知道鲸鱼和\n鱼,蛙和蟾蜍的区别吗?\n在这一章中,你将找到这些问题的答案以及更多丰富\n的内容。你会了解不同种类的动物,知道它们住在哪\n儿、吃什么以及它们有趣的行为。你还会读到有关濒\n危动物的内容,并了解你可以怎样帮助拯救它们。同\n时,你还会了解到一些与动物有关的工作。",
+          "en": "Chapter 4\nThe Big World of Animals\n\nDo you know why bats are our friends? Do you know the differences between whales and fish, frogs and toads?\nIn this chapter, you will find answers to these questions and much more. You will learn about different types of animals, where they live, what they eat, and their interesting behaviors. You will also read about endangered animals and how you can help save them. At the same time, you will learn about some jobs related to animals."
         }
       },
       "image": "chapter4.jpg",
-      "section": "chapter4.json"
+      "section": "chapter4.json",
+      "filename": "chapter4.JPG"
     },
     {
       "title": {
@@ -69,13 +70,14 @@
         "zh-TW": "第五章 - 萬物的奧秘",
         "en": "Chapter 5 - Mysteries of Everything",
         "content": {
-          "zh": "",
-          "zh-TW": "",
-          "en": ""
+          "zh": "第五章\n万物的奥秘\n\n我们生活在一个忙碌的世界里，总有各种事情在发生。在这一章中，你将找到答案，解答你可能每天都会提出的问题——那是怎么回事？\n人们利用机器来改善生活，替我们完成一些工作。例如，一个由轮子和绳子制成的简单机器可用于从深井中提水。而更复杂的机器，如电脑，可以帮助人们完成数学计算、写作以及其他工作或学习任务。\n各种机器帮助我们移动物体、组装东西、拆卸部件、解决问题，甚至会带来乐趣。\n在这一章中，你将了解到是什么让机器运转。滑轮依靠人类的能量或运动来工作。电脑需要来自电的能量才能运行。能量还可以来自风或太阳，来自燃烧木材或汽油等燃料，或者来自叫作原子的微小粒子的运动。\n你还将学习到热是如何产生的，白光是如何分解成各种颜色的，以及声音是如何传播的。长大后，你可能会成为一名科学家，研究这一章中提到的各种知识。\n622",
+          "zh-TW": "第五章\n万物的奥秘\n\n我们生活在一个忙碌的世界里，总有各种事情在发生。在这一章中，你将找到答案，解答你可能每天都会提出的问题——那是怎么回事？\n人们利用机器来改善生活，替我们完成一些工作。例如，一个由轮子和绳子制成的简单机器可用于从深井中提水。而更复杂的机器，如电脑，可以帮助人们完成数学计算、写作以及其他工作或学习任务。\n各种机器帮助我们移动物体、组装东西、拆卸部件、解决问题，甚至会带来乐趣。\n在这一章中，你将了解到是什么让机器运转。滑轮依靠人类的能量或运动来工作。电脑需要来自电的能量才能运行。能量还可以来自风或太阳，来自燃烧木材或汽油等燃料，或者来自叫作原子的微小粒子的运动。\n你还将学习到热是如何产生的，白光是如何分解成各种颜色的，以及声音是如何传播的。长大后，你可能会成为一名科学家，研究这一章中提到的各种知识。\n622",
+          "en": "Chapter 5\nThe Mysteries of Everything\n\nWe live in a busy world where many things are happening all around us. In this chapter, you will find answers to the questions you may ask every day—what is going on?\nPeople use machines to improve our lives and do some of our work for us. For example, a simple machine made of wheels and ropes can be used to draw water from deep wells. More complex machines, such as computers, can help people with mathematical calculations, writing, and other tasks related to work or study.\nVarious machines help us move objects, assemble things, disassemble parts, solve problems, and even bring joy.\nIn this chapter, you will learn what makes machines work. Pulleys work with the energy or motion of humans. Computers need electrical energy to function. Energy can also come from wind or the sun, from burning wood or gasoline, or from the movement of tiny particles called atoms.\nYou will also learn how heat is produced, how white light is broken down into various colors, and how sound travels. As you grow up, you might become a scientist, studying the knowledge mentioned in this chapter."
         }
       },
       "image": "chapter5.jpg",
-      "section": "chapter5.json"
+      "section": "chapter5.json",
+      "filename": "chapter5.JPG"
     },
     {
       "title": {
@@ -83,13 +85,14 @@
         "zh-TW": "第六章 - 身邊的發明",
         "en": "Chapter 6 - Inventions Around Us",
         "content": {
-          "zh": "",
-          "zh-TW": "",
-          "en": ""
+          "zh": "第六章\n身边的发明\n\n你平时可能很少意识到，自己身边充满了让生活变得更加便利的工具或机器。回想一下，在你上学的日子里，一天中会用到哪些小玩意和大发明？\n\n早晨闹钟响了，你从床上爬起来。你打开电灯，上了个厕所，然后洗了个澡。你拿起吹风机吹干头发，然后穿上衣服。你从冰箱里拿出一瓶牛奶，接过妈妈递来的一片烤面包。出门后，你坐上了校车。在课堂上，老师给你们放了一段录像，你用电脑做了一些数学题。放学后，家长开车带你去商场。在商场，你遇到了一些小伙伴\n\n伴，你们乘自动扶梯上下楼。晚上，你的父母用微波炉加热食物。吃过晚饭，你给朋友打电话，讨论第二天的拼写测试。\n\n想象一下，假如你生活在200年前，而不是现在，生活会是什么样子？你的“闹钟”是一只公鸡。你家里可能没有室内管道系统，所以你需要从井里打水。需要上厕所的时候，你得去户外。像电灯、电视、吹风机、冰箱、烤面包机、计算机、自动扶梯、手机、微波炉和固定电话这些东西根本不存在。如果你想去做一个地方，需要步行或者坐马车，因为那时还没有汽车。\n\n这一章将带领你仔细观察让生活更便利的各种各样的现代器具。你会明白家里用到的机器和带你四处移动的交通工具的工作原理，考察用来制作奇妙物品的原材料，知晓房屋、隧道和桥梁是怎样被设计和建造出来的，以及跟建造这些东西相关的职业。这一章里的示意图会帮助你理解过程，不过注意，有时这些图片会省略掉一些步骤。\n\n764\n765",
+          "zh-TW": "第六章\n身边的发明\n\n你平时可能很少意识到，自己身边充满了让生活变得更加便利的工具或机器。回想一下，在你上学的日子里，一天中会用到哪些小玩意和大发明？\n\n早晨闹钟响了，你从床上爬起来。你打开电灯，上了个厕所，然后洗了个澡。你拿起吹风机吹干头发，然后穿上衣服。你从冰箱里拿出一瓶牛奶，接过妈妈递来的一片烤面包。出门后，你坐上了校车。在课堂上，老师给你们放了一段录像，你用电脑做了一些数学题。放学后，家长开车带你去商场。在商场，你遇到了一些小伙伴\n\n伴，你们乘自动扶梯上下楼。晚上，你的父母用微波炉加热食物。吃过晚饭，你给朋友打电话，讨论第二天的拼写测试。\n\n想象一下，假如你生活在200年前，而不是现在，生活会是什么样子？你的“闹钟”是一只公鸡。你家里可能没有室内管道系统，所以你需要从井里打水。需要上厕所的时候，你得去户外。像电灯、电视、吹风机、冰箱、烤面包机、计算机、自动扶梯、手机、微波炉和固定电话这些东西根本不存在。如果你想去做一个地方，需要步行或者坐马车，因为那时还没有汽车。\n\n这一章将带领你仔细观察让生活更便利的各种各样的现代器具。你会明白家里用到的机器和带你四处移动的交通工具的工作原理，考察用来制作奇妙物品的原材料，知晓房屋、隧道和桥梁是怎样被设计和建造出来的，以及跟建造这些东西相关的职业。这一章里的示意图会帮助你理解过程，不过注意，有时这些图片会省略掉一些步骤。\n\n764\n765",
+          "en": "Chapter 6\nInventions Around You\n\nYou may not often realize it, but you are surrounded by tools and machines that make your life more convenient. Think back to your school days. What small gadgets and big inventions did you use during the day?\n\nThe alarm clock rang, and you got out of bed. You turned on the light, went to the bathroom, and took a shower. You picked up a hairdryer to dry your hair, then put on your clothes. You took a bottle of milk out of the fridge and accepted a slice of toast from your mother. After leaving home, you got on the school bus. In class, the teacher showed you a video, and you did some math problems on the computer. After school, your parents drove you to the mall. At the mall, you met some friends, and you took the escalator up and down the floors. At night, your parents heated up food in the microwave. After dinner, you called a friend to discuss the spelling test for the next day.\n\nImagine what life would be like if you lived 200 years ago instead of now. Your \"alarm clock\" would be a rooster. Your home might not have indoor plumbing, so you would need to draw water from a well. When you needed to go to the bathroom, you would have to go outdoors. Things like electric lights, televisions, hairdryers, refrigerators, toasters, computers, escalators, mobile phones, microwaves, and fixed telephones would not exist. If you wanted to go somewhere, you would need to walk or ride a horse-drawn carriage, as there were no cars at that time.\n\nThis chapter will guide you to carefully observe the various modern devices that make life more convenient. You will learn how the machines in your home and the vehicles that transport you work, examine the raw materials used to create amazing objects, understand how houses, tunnels, and bridges are designed and built, and the professions related to building these things. The diagrams in this chapter will help you understand the process, but be aware that sometimes these pictures may omit some steps.\n\n764\n765"
         }
       },
       "image": "chapter6.jpg",
-      "section": "chapter6.json"
+      "section": "chapter6.json",
+      "filename": "chapter6.JPG"
     }
   ]
 }
