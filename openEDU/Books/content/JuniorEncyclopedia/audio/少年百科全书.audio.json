@@ -213,6 +213,12 @@
         "voice": "zh-HK-HiuMaanNeural",
         "rate": "-8%",
         "generated_at": "2026-12-26T03:43:29.970Z"
+      },
+      "zh_content_normal": {
+        "ok": true,
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "-8%",
+        "generated_at": "2026-12-26T04:04:38.330Z"
       }
     },
     "12": {
@@ -227,6 +233,12 @@
         "voice": "zh-HK-HiuMaanNeural",
         "rate": "-8%",
         "generated_at": "2026-12-26T03:43:32.205Z"
+      },
+      "zh_normal": {
+        "ok": true,
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "-8%",
+        "generated_at": "2026-12-26T04:04:39.843Z"
       }
     },
     "13": {
@@ -241,6 +253,12 @@
         "voice": "zh-HK-HiuMaanNeural",
         "rate": "-8%",
         "generated_at": "2026-12-26T03:43:59.310Z"
+      },
+      "zh_content_normal": {
+        "ok": true,
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "rate": "-8%",
+        "generated_at": "2026-12-26T04:05:02.069Z"
       }
     }
   }
