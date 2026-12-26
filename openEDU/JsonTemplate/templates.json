@@ -1,5 +1,6 @@
 {
   "templates": [
-    "JuniorEncyclopedia/chapters.json"
+    "JuniorEncyclopedia/chapters.json",
+    "JuniorEncyclopedia/chapterDetail.json"
   ]
 }
