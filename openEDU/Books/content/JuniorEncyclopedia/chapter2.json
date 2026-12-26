@@ -1,0 +1,88 @@
+{
+     "sections": [
+        {
+            "title": {
+                "zh": "行星地球",
+                "zh-TW": "行星地球",
+                "en": "Planetary Earth",
+                "content": {
+                "zh": "如果你抬头看看天空，会看到星星、月亮，还有大片的“什么也没有”的地方。这种“什么也没有”的地方被称为“太空”。\n你知道吗，你现在正跟着地球这个巨大的蓝色球体，在太空中遨游。",
+                "zh-TW": "如果你抬头看看天空，会看到星星、月亮，还有大片的“什么也没有”的地方。这种“什么也没有”的地方被称为“太空”。\n你知道吗，你现在正跟着地球这个巨大的蓝色球体，在太空中遨游。",
+                "en": "If you look up at the sky, you will see stars, the moon, and vast expanses of \"nothing.\" These \"nothing\" places are called \"space.\"\n\nDid you know that you are currently traveling through the vastness of space, following this enormous blue sphere called Earth?"
+                }
+            },
+            "image": "行星地球.jpg",
+            "section": "行星地球.json"
+        },
+        {
+            "title": {
+                "zh": "地球上的陆地",
+                "zh-TW": "地球上的陆地",
+                "en": "The land on Earth",
+                "content": {
+                "zh": "地球是一个巨大的球体，但它的表面并不像你平时玩的皮球那么光滑。相反，地球的表面布满了高低不平的起伏，虽然某些地区相对较为平坦。没有水的地方便是陆地。\n\n地球表面的一部分位于海底，而你生活在地球的一块大陆或一个岛屿上。你可能居住在山上、山谷里、平原上，或者在沙漠里，每种地形都有其独有的特征与环境。\n\n190",
+                "zh-TW": "地球是一个巨大的球体，但它的表面并不像你平时玩的皮球那么光滑。相反，地球的表面布满了高低不平的起伏，虽然某些地区相对较为平坦。没有水的地方便是陆地。\n\n地球表面的一部分位于海底，而你生活在地球的一块大陆或一个岛屿上。你可能居住在山上、山谷里、平原上，或者在沙漠里，每种地形都有其独有的特征与环境。\n\n190",
+                "en": "The Earth is a huge sphere, but its surface is not as smooth as the ball you play with. Instead, the Earth's surface is covered with高低不平的起伏, although some areas are relatively flat. Where there is no water, there is land.\n\nPart of the Earth's surface is underwater, and you live on a continent or an island. You might live on a mountain, in a valley, on a plain, or in a desert, each type of terrain has its own unique features and environment.\n\n190"
+                }
+            },
+            "image": "地球上的陆地.jpg",
+            "section": "地球上的陆地.json"
+        },
+        {
+            "title": {
+                "zh": "海洋、湖泊和河流",
+                "zh-TW": "海洋、湖泊和河流",
+                "en": "oceans, lakes, and rivers",
+                "content": {
+                "zh": "从太空看，地球是蓝色的，因为大部分地方被海水\n覆盖着。你准备好探索地球的水域了吗？\n在水域中，有很多东西等着我们发现。广阔的海洋、\n蜿蜒的河流和小溪，以及大大小小的湖泊，都等着你去\n探索。",
+                "zh-TW": "从太空看，地球是蓝色的，因为大部分地方被海水\n覆盖着。你准备好探索地球的水域了吗？\n在水域中，有很多东西等着我们发现。广阔的海洋、\n蜿蜒的河流和小溪，以及大大小小的湖泊，都等着你去\n探索。",
+                "en": "From space, the Earth appears blue because most of its surface is covered by water. Are you ready to explore the Earth's waters?\n\nIn the waters, there are many things waiting for us to discover. There are vast oceans, winding rivers and streams, as well as lakes of all sizes, all waiting for you to explore."
+                }
+            },
+            "image": "海洋湖泊和河流.jpg",
+            "section": "海洋湖泊和河流.json"
+        },
+        {
+            "title": {
+                "zh": "空气、风与云",
+                "zh-TW": "空气、风与云",
+                "en": "Air, wind, and clouds",
+                "content": {
+                "zh": "人们在游泳时浮在水上。云朵浮在空气里，飘过天空。云是什么？为什么它们会飘在我们头顶上？是什么在推着它们移动？",
+                "zh-TW": "人们在游泳时浮在水上。云朵浮在空气里，飘过天空。云是什么？为什么它们会飘在我们头顶上？是什么在推着它们移动？",
+                "en": "People float on water when swimming. Clouds float in the air, drifting across the sky. What are clouds? Why do they drift above our heads? What pushes them to move?"
+                }
+            },
+            "image": "空气风与云.jpg",
+            "section": "空气风与云.json"
+        },
+          {
+            "title": {
+                "zh": "天气",
+                "zh-TW": "天气",
+                "en": "Weather",
+                "content": {
+                "zh": "在地球的某个地方，此刻正在下雨；而在另一个地方，则是阳光明媚的晴天；还有一些地方，天阴沉沉的，刮着风，下着雪。\n\n你所在的地方今天天气怎么样？下雨了吗？看来要下雪了吗？还是阳光明媚？\n\n你有没有跟别人讨论过天气？许多人都会谈论这个话题，几乎每个人都关心天气的变化。",
+                "zh-TW": "在地球的某个地方，此刻正在下雨；而在另一个地方，则是阳光明媚的晴天；还有一些地方，天阴沉沉的，刮着风，下着雪。\n\n你所在的地方今天天气怎么样？下雨了吗？看来要下雪了吗？还是阳光明媚？\n\n你有没有跟别人讨论过天气？许多人都会谈论这个话题，几乎每个人都关心天气的变化。",
+                "en": "In some place on Earth, it is raining; in another place, it is sunny; and in some other places, it is cloudy, windy, and snowing.\n\nHow is the weather in the place where you are today? Is it raining? Is it going to snow? Or is it sunny?\n\nHave you discussed the weather with others? Many people talk about this topic, and almost everyone is concerned about changes in the weather."
+                }
+            },
+            "image": "天气.jpg",
+            "section": "天气.json"
+        },
+        {
+            "title": {
+                "zh": "为什么要保护地球?",
+                "zh-TW": "为什么要保护地球?",
+                "en": "Why protect the Earth?",
+                "content": {
+                "zh": "地球充满了各种自然资源——水、空气和土地。同时，地球也是生命的家园，充满了生命——包括植物、动物和人类。\n我们都依赖水、空气、土地、植物和动物来生存。因此，保护地球和它上面的一切，对于人类而言至关重要。",
+                "zh-TW": "地球充满了各种自然资源——水、空气和土地。同时，地球也是生命的家园，充满了生命——包括植物、动物和人类。\n我们都依赖水、空气、土地、植物和动物来生存。因此，保护地球和它上面的一切，对于人类而言至关重要。",
+                "en": "The Earth is abundant with various natural resources—water, air, and land. At the same time, the Earth is the home of life, teeming with life—plants, animals, and humans.\n\nWe all depend on water, air, land, plants, and animals for survival. Therefore, protecting the Earth and everything on it is crucial for humanity."
+                }
+            },
+            "image": "为什么要保护地球.jpg",
+            "section": "为什么要保护地球.json"
+        }
+     ]
+}
