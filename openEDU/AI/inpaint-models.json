@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "tag": "lama",
+      "label": {
+        "zh-CN": "LaMa（通用擦除）",
+        "zh-TW": "LaMa（通用擦除）",
+        "en": "LaMa (general erase)"
+      },
+      "hint": {
+        "zh-CN": "通用擦除模型，适合文字、水印与小范围杂物；权重由本机服务在切换时下载。",
+        "zh-TW": "通用擦除模型，適合文字、浮水印與小範圍雜物；權重由本機服務在切換時下載。",
+        "en": "General erase model for text, watermarks and small objects. The local service downloads the weights when you switch to it."
+      },
+      "prompt": false
+    },
+    {
+      "tag": "mat",
+      "label": {
+        "zh-CN": "MAT（大面积移除）",
+        "zh-TW": "MAT（大面積移除）",
+        "en": "MAT (large areas)"
+      },
+      "hint": {
+        "zh-CN": "适合较大面积的移除与填补，可与 LaMa 比较后再决定。",
+        "zh-TW": "適合較大面積的移除與填補，可與 LaMa 比較後再決定。",
+        "en": "Better for larger removed areas; compare with LaMa and pick whichever looks right."
+      },
+      "prompt": false
+    },
+    {
+      "tag": "fcf",
+      "label": {
+        "zh-CN": "FCF（局部细节）",
+        "zh-TW": "FCF（局部細節）",
+        "en": "FCF (local detail)"
+      },
+      "hint": {
+        "zh-CN": "另一种擦除模型，偏重局部细节，可用来比较修补效果。",
+        "zh-TW": "另一種擦除模型，偏重局部細節，可用來比較修補效果。",
+        "en": "Another erase model focused on local detail; try it to compare results."
+      },
+      "prompt": false
+    },
+    {
+      "tag": "manga",
+      "label": {
+        "zh-CN": "Manga（漫画线稿）",
+        "zh-TW": "Manga（漫畫線稿）",
+        "en": "Manga (comics & line art)"
+      },
+      "hint": {
+        "zh-CN": "针对漫画与线稿类图片的擦除模型。",
+        "zh-TW": "針對漫畫與線稿類圖片的擦除模型。",
+        "en": "Erase model tuned for comics and line art."
+      },
+      "prompt": false
+    },
+    {
+      "tag": "cv2",
+      "label": {
+        "zh-CN": "CV2（免下载权重）",
+        "zh-TW": "CV2（免下載權重）",
+        "en": "CV2 (no weights to download)"
+      },
+      "hint": {
+        "zh-CN": "传统 OpenCV 修补算法，不需要下载模型权重，最轻量；复杂背景效果较有限。",
+        "zh-TW": "傳統 OpenCV 修補演算法，不需要下載模型權重，最輕量；複雜背景效果較有限。",
+        "en": "Classic OpenCV inpainting: no model weights to download and the lightest option, but less capable on complex backgrounds."
+      },
+      "prompt": false
+    },
+    {
+      "tag": "migan",
+      "label": {
+        "zh-CN": "Migan（轻量生成式）",
+        "zh-TW": "Migan（輕量生成式）",
+        "en": "Migan (lightweight generative)"
+      },
+      "hint": {
+        "zh-CN": "轻量生成式擦除模型，适合需要重新生成纹理的区域。",
+        "zh-TW": "輕量生成式擦除模型，適合需要重新生成紋理的區域。",
+        "en": "Lightweight generative erase model for areas that need new texture."
+      },
+      "prompt": false
+    },
+    {
+      "tag": "ldm",
+      "label": {
+        "zh-CN": "LDM（扩散式）",
+        "zh-TW": "LDM（擴散式）",
+        "en": "LDM (diffusion)"
+      },
+      "hint": {
+        "zh-CN": "扩散式擦除模型，处理较慢，可作为效果比较用。",
+        "zh-TW": "擴散式擦除模型，處理較慢，可作為效果比較用。",
+        "en": "Diffusion-based erase model; slower, useful when comparing results."
+      },
+      "prompt": false
+    },
+    {
+      "tag": "zits",
+      "label": {
+        "zh-CN": "ZITS（结构线辅助）",
+        "zh-TW": "ZITS（結構線輔助）",
+        "en": "ZITS (structure guided)"
+      },
+      "hint": {
+        "zh-CN": "带结构线辅助的修补模型，适合有明显线条或边缘的画面。",
+        "zh-TW": "帶結構線輔助的修補模型，適合有明顯線條或邊緣的畫面。",
+        "en": "Structure-guided inpainting for images with clear lines or edges."
+      },
+      "prompt": false
+    }
+  ]
+}
