@@ -1,0 +1,74 @@
+{
+  "sections": [
+    {
+      "title": {
+        "zh": "家里的发明",
+        "zh-TW": "家裡的發明",
+        "en": "Inventions at home",
+        "content": {
+          "zh": "我们每天都在使用让生活变得更加便利的东西。轻轻拨动开关，就能开关电灯。拧开水龙头，就能接一杯水。拉上拉链或者扣上扣子，就能轻松地穿好衣服。设置好闹钟，我们就会在固定的时间被唤醒。\n\n如果没有电灯和拉链，生活会是什么样的？如果没有牙刷或者牙线，你要怎样清洁牙齿呢？我们家里充满了各种各样有用的发明，\n\n你能列举出其中一些发明的名字吗？",
+          "zh-TW": "我們每天都在使用讓生活變得更加便利的東西。輕輕撥動開關，就能開關電燈。擰開水龍頭，就能接一杯水。拉上拉鍊或者扣上扣子，就能輕鬆地穿好衣服。設置好鬧鐘，我們就會在固定的時間被喚醒。\n\n如果沒有電燈和拉鍊，生活會是什麼樣的？如果沒有牙刷或者牙線，你要怎樣清潔牙齒呢？我們家裡充滿了各種各樣有用的發明，\n\n你能列舉出其中一些發明的名字嗎？",
+          "en": "We use things every day that make our lives more convenient. Just flick a switch, and the lights turn on. Turn on a faucet, and you get a glass of water. Pull a zipper or button, and you can easily put on your clothes. Set an alarm, and you'll be woken up at the same time every day.\n\nIf there were no lights and zippers, what kind of life would we have? How would you clean your teeth without a toothbrush or dental floss? Our homes are full of various useful inventions,\n\nCan you name some of these inventions?"
+        }
+      },
+      "image": "家里的发明.jpg",
+      "section": "家里的发明.json"
+    },
+    {
+      "title": {
+        "zh": "移动中的生活",
+        "zh-TW": "移動中的生活",
+        "en": "Life on the Move",
+        "content": {
+          "zh": "机器在家庭中很实用，不仅如此，有些机器还能将物品和人从一个地方运输或移动到另一个地方，在机器的帮助下，人们几乎可以去到任何地方！这些机器可以在建筑物里把人移来移去，还可以让我们跨越大陆和海洋。\n这些机器使用轮子、螺旋桨、发动机等部件。请继续往下阅读，了解一下这些机器是怎样工作的吧！",
+          "zh-TW": "機器在家庭中很實用，不僅如此，有些機器還能將物品和人從一個地方運輸或移動到另一個地方，在機器的幫助下，人們幾乎可以去到任何地方！這些機器可以在建築物裡把人移來移去，還可以讓我們跨越大陸和海洋。\n這些機器使用輪子、螺旋槳、發動機等部件。請繼續往下閱讀，了解一下這些機器是怎樣工作的吧！",
+          "en": "The machines are very useful in the home, and not only that, some machines can transport or move objects and people from one place to another. With the help of these machines, people can almost go anywhere! These machines can move people around inside buildings and also allow us to cross continents and oceans.\n\nThese machines use wheels, propellers, engines, and other parts. Please continue reading to learn how these machines work!"
+        }
+      },
+      "image": "移动中的生活.jpg",
+      "section": "移动中的生活.json"
+    },
+    {
+      "title": {
+        "zh": "空中的信号",
+        "zh-TW": "空中的信號",
+        "en": "The signal in the air",
+        "content": {
+          "zh": "往水坑或湖泊中扔一块石头，你看到波纹了吗？这些波纹是小小的波动，它们在水面上扩散开来。声音也是波动，虽然我们看不见声波，但我们能听到它们。\n\n机器能帮助我们听到远处传来的声音。它们把声波转换成信号，然后再将信号转换成我们能听到的声音。\n\n收音机、电视、遥控器和安全系统都使用信号，空中充满了信号。想象一下，如果我们能看见所有这些信号，会是什么情景？",
+          "zh-TW": "往水坑或湖泊中扔一塊石頭，你看到波紋了嗎？這些波紋是小小的波動，它們在水面上擴散開來。聲音也是波動，雖然我們看不見聲波，但我們能聽到它們。\n\n機器能幫助我們聽到遠處傳來的聲音。它們把聲波轉換成信號，然後再將信號轉換成我們能聽到的聲音。\n\n收音機、電視、遙控器和安全系統都使用信號，空中充滿了信號。想像一下，如果我們能看見所有這些信號，會是什麼情景？",
+          "en": "Throwing a stone into a puddle or a lake, do you see ripples? These ripples are small waves that spread out on the surface of the water. Sound is also a wave, although we cannot see sound waves, but we can hear them.\n\nMachines can help us hear sounds from far away. They convert sound waves into signals and then convert these signals back into sounds that we can hear.\n\nRadios, TVs, remote controls, and security systems all use signals. The air is filled with signals. Imagine what it would be like if we could see all these signals?"
+        }
+      },
+      "image": "空中的信号.jpg",
+      "section": "空中的信号.json"
+    },
+    {
+      "title": {
+        "zh": "原材料",
+        "zh-TW": "原材料",
+        "en": "Raw Material",
+        "content": {
+          "zh": "你知道纸和一些药物是用植物做成的吗？你知道制作塑料碗、塑料玩偶的材料来自石油吗？人们购买的许多物品一开始是别的东西，它们起初是原材料。木材、黏土和沙子都是原材料，人们找到了利用这些原材料让生活变得更便利的方法。就像制作食物的原料一样，原材料被组合或加工成其他有用的东西。\n继续阅读，了解一下你用的东西是用什么原材料制成的吧！",
+          "zh-TW": "你知道紙和一些藥物是用植物做成的嗎？你知道製作塑膠碗、塑膠玩偶的材料來自石油嗎？人們購買的許多物品一開始是別的東西，它們起初是原材料。木材、黏土和沙子都是原材料，人們找到了利用這些原材料讓生活變得更便利的方法。就像製作食物的原料一樣，原材料被組合或加工成其他有用的東西。\n繼續閱讀，了解一下你用的東西是用什麼原材料製成的吧！",
+          "en": "Do you know that paper and some medicines are made from plants? Do you know that the materials used to make plastic bowls and plastic toys come from petroleum? Many of the items people buy initially were something else, and they began as raw materials. Wood, clay, and sand are all raw materials that people have found ways to use to make life more convenient. Just as with the raw materials used to make food, raw materials are combined or processed into other useful things.\n\nContinue reading to learn what raw materials your things are made from!"
+        }
+      },
+      "image": "原材料.jpg",
+      "section": "原材料.json"
+    },
+    {
+      "title": {
+        "zh": "创造与设计",
+        "zh-TW": "創造與設計",
+        "en": "Creation and Design",
+        "content": {
+          "zh": "问问你的父母是否喜欢免熨烫的衣服。这种衣服从烘干机里取出来就可以直接挂在衣架上，不需要熨烫。再问问他们是否喜欢无线电钻。他们可以给电钻的电池充电，然后在任何地方钻孔。你的学校有计算机吗？计算机有没有让你做作业更快更容易？\n\n这些东西都是由人们设计和创造的。从建造水坝到设计电子产品，人们充分发挥了创造力。他们让科学服务于我们的生活，他们的创意帮助我们完成工作。",
+          "zh-TW": "問問你的父母是否喜歡免熨燙的衣服。這種衣服從烘乾機裡取出來就可以直接掛在衣架上，不需要熨燙。再問問他們是否喜歡無線電鑽。他們可以給電鑽的電池充電，然後在任何地方鑽孔。你的學校有計算機嗎？計算機有沒有讓你做作業更快更容易？\n\n這些東西都是由人們設計和創造的。從建造水壩到設計電子產品，人們充分發揮了創造力。他們讓科學服務於我們的生活，他們的創意幫助我們完成工作。",
+          "en": "Ask your parents if they like clothes that don't need ironing. These clothes can be hung on a hanger right out of the dryer without needing to be ironed. Also ask them if they like electric drills that can be charged and used anywhere to drill holes. Does your school have computers? Have computers made your homework faster and easier?\n\nAll these things were designed and created by people. From building dams to designing electronic products, people have used their creativity. They have made science serve our lives, and their creativity has helped us accomplish tasks."
+        }
+      },
+      "image": "创造与设计.jpg",
+      "section": "创造与设计.json"
+    }
+  ]
+}

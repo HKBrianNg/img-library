@@ -1,27 +1,27 @@
 {
   "sections": [
-      {
+    {
       "title": {
         "zh": "你的外表",
         "zh-TW": "你的外表",
         "en": "Your appearance",
         "content": {
           "zh": "这个世界上生活着数十亿人，但是没有人\n会与你长得一模一样，你的外表真的很特别。\n没有人有和你一模一样的鼻子或肤色，没\n有人有和你完全相同的微笑或指纹。你可能看\n起来有点像或者很像其他人，特别是你家里的\n人。但是没有任何人在每一个方面都和你完全\n一样，即使你有孪生兄弟姐妹也是如此。你就\n是独一无二的。",
-          "zh-TW": "这个世界上生活着数十亿人，但是没有人\n会与你长得一模一样，你的外表真的很特别。\n没有人有和你一模一样的鼻子或肤色，没\n有人有和你完全相同的微笑或指纹。你可能看\n起来有点像或者很像其他人，特别是你家里的\n人。但是没有任何人在每一个方面都和你完全\n一样，即使你有孪生兄弟姐妹也是如此。你就\n是独一无二的。",
+          "zh-TW": "這個世界上生活著數十億人，但是沒有人\n會與你長得一模一樣，你的外表真的很特別。\n沒有人有和你一模一樣的鼻子或膚色，沒\n有人有和你完全相同的微笑或指紋。你可能看\n起來有點像或者很像其他人，特別是你家裡的\n人。但是沒有任何人在每一個方面都和你完全\n一樣，即使你有孿生兄弟姐妹也是如此。你就\n是獨一無二的。",
           "en": "This world is home to billions of people, but no one will ever look exactly like you. Your appearance is truly special. No one has the same nose or skin tone as you, no one has the same smile or fingerprints as you. You might look a little like or very much like others, especially those in your family. But no one is exactly the same as you in every way, not even if you have twin siblings. You are unique."
         }
       },
       "image": "你的外表.jpg",
       "section": "你的外表.json"
     },
-   {
+    {
       "title": {
         "zh": "你的体内",
-        "zh-TW": "你的体内",
+        "zh-TW": "你的體內",
         "en": "In your body",
         "content": {
           "zh": "你的外表大家都看得见，但你的体内有什么呢？你很清楚体内流淌着血液，因为有时你割伤了自己就会流血。你还知道体内有心脏，因为你能感受到它的跳动。此外，体内还有什么东西呢？它们是怎么一起工作，让你能移动、思考和呼吸的呢？",
-          "zh-TW": "你的外表大家都看得见，但你的体内有什么呢？你很清楚体内流淌着血液，因为有时你割伤了自己就会流血。你还知道体内有心脏，因为你能感受到它的跳动。此外，体内还有什么东西呢？它们是怎么一起工作，让你能移动、思考和呼吸的呢？",
+          "zh-TW": "你的外表大家都看得見，但你的體內有什麼呢？你很清楚體內流淌著血液，因為有時你割傷了自己就會流血。你還知道體內有心臟，因為你能感受到它的跳動。此外，體內還有什麼東西呢？它們是怎麼一起工作，讓你能移動、思考和呼吸的呢？",
           "en": "You can see what you look like on the outside, but what is inside you? You know that your body has blood because sometimes when you cut yourself, it flows. You also know that your body has a heart because you can feel it beating. What else is inside you? How do all these things work together to allow you to move, think, and breathe?"
         }
       },
@@ -31,25 +31,25 @@
     {
       "title": {
         "zh": "你的感觉",
-        "zh-TW": "你的感觉",
+        "zh-TW": "你的感覺",
         "en": "Your feeling",
         "content": {
           "zh": "感觉是你用来感知你周围或体内发生的事情的能力。\n有些感觉会告诉你身体外面正在发生的事情。你能通过听觉、视觉、触觉、嗅觉和味觉去了解这个世界。\n其他一些感觉会告诉你身体内部的变化。\n它们会告诉你饿了、渴了、累了或者受伤了。\n无论它们感知的是你体内还是体外的环境，\n都可以给你提示并保护你。",
-          "zh-TW": "感觉是你用来感知你周围或体内发生的事情的能力。\n有些感觉会告诉你身体外面正在发生的事情。你能通过听觉、视觉、触觉、嗅觉和味觉去了解这个世界。\n其他一些感觉会告诉你身体内部的变化。\n它们会告诉你饿了、渴了、累了或者受伤了。\n无论它们感知的是你体内还是体外的环境，\n都可以给你提示并保护你。",
+          "zh-TW": "感覺是你用來感知你周圍或體內發生的事情的能力。\n有些感覺會告訴你身體外面正在發生的事情。你能通過聽覺、視覺、觸覺、嗅覺和味覺去了解這個世界。\n其他一些感覺會告訴你身體內部的變化。\n它們會告訴你餓了、渴了、累了或者受傷了。\n無論它們感知的是你體內還是體外的環境，\n都可以給你提示並保護你。",
           "en": "It is the ability you use to perceive what is happening around you or within your body.\nSome of these senses will tell you what is happening outside your body. You can understand the world through hearing, sight, touch, smell, and taste.\nOther senses will tell you about changes happening inside your body.\nThey will tell you when you are hungry, thirsty, tired, or injured.\nNo matter whether they perceive what is happening inside or outside your body,\nthey can give you warnings and protect you."
         }
       },
       "image": "你的感觉.jpg",
       "section": "你的感觉.json"
     },
-     {
+    {
       "title": {
         "zh": "成长和变化",
-        "zh-TW": "成长和变化",
+        "zh-TW": "成長和變化",
         "en": "growth and change",
         "content": {
           "zh": "今天你是个孩子。有一天，你会长大成人。在你成长为大人的过程中，你不会注意到你每天的变化，但你会注意到几年、几个月甚至是几周内的变化。\n\n有时候，当你穿衣服或鞋子时，你可能会注意到这种变化，因为曾经很合适的东西可能变得太小了。你也可能会在测量身高或体重时注意到。随着时间的推移，你会看到自己长高了、变重了。\n\n特别是当你看旧照片时，你会注意到自己的成长。你会看到自己的脸庞和身体发生了变化。你看起来比以前更高大、更强壮、更成熟了。",
-          "zh-TW": "今天你是个孩子。有一天，你会长大成人。在你成长为大人的过程中，你不会注意到你每天的变化，但你会注意到几年、几个月甚至是几周内的变化。\n\n有时候，当你穿衣服或鞋子时，你可能会注意到这种变化，因为曾经很合适的东西可能变得太小了。你也可能会在测量身高或体重时注意到。随着时间的推移，你会看到自己长高了、变重了。\n\n特别是当你看旧照片时，你会注意到自己的成长。你会看到自己的脸庞和身体发生了变化。你看起来比以前更高大、更强壮、更成熟了。",
+          "zh-TW": "今天你是個孩子。有一天，你會長大成人。在你成長為大人的過程中，你不會注意到你每天的變化，但你會注意到幾年、幾個月甚至是幾週內的變化。\n\n有時候，當你穿衣服或鞋子時，你可能會注意到這種變化，因為曾經很合適的東西可能變得太小了。你也可能會在測量身高或體重時注意到。隨著時間的推移，你會看到自己長高了、變重了。\n\n特別是當你看舊照片時，你會注意到自己的成長。你會看到自己的臉龐和身體發生了變化。你看起來比以前更高大、更強壯、更成熟了。",
           "en": "Today you are a child. One day, you will grow up to be an adult. As you grow up, you won't notice the changes happening to you every day, but you will notice changes over the course of years, months, or even weeks.\n\nSometimes, when you put on clothes or shoes, you might notice these changes, because something that used to fit well might have become too small. You might also notice these changes when measuring your height or weight. Over time, you will see yourself growing taller and heavier.\n\nEspecially when you look at old photos, you will notice your growth. You will see how your face and body have changed. You will look taller, stronger, and more mature than you used to."
         }
       },
@@ -63,7 +63,7 @@
         "en": "Thoughts and feelings",
         "content": {
           "zh": "除了骨头和血液，你体内还有思想和\n感受。它们看不见摸不着，但非常重要，\n因为它们让你成为独一无二的你。\n没有人比你更了解你自己。只有你知\n道自己所有的思想、感受和梦想。",
-          "zh-TW": "除了骨头和血液，你体内还有思想和\n感受。它们看不见摸不着，但非常重要，\n因为它们让你成为独一无二的你。\n没有人比你更了解你自己。只有你知\n道自己所有的思想、感受和梦想。",
+          "zh-TW": "除了骨頭和血液，你體內還有思想和\n感受。它們看不見摸不著，但非常重要，\n因為它們讓你成為獨一無二的你。\n沒有人比你更了解你自己。只有你知\n道自己所有的思想、感受和夢想。",
           "en": "Besides bones and blood, you have thoughts and feelings inside you. They are invisible and intangible, but very important, because they make you unique. No one knows you better than you do. Only you know all your thoughts, feelings, and dreams."
         }
       },
@@ -73,11 +73,11 @@
     {
       "title": {
         "zh": "爱护你自己",
-        "zh-TW": "爱护你自己",
+        "zh-TW": "愛護你自己",
         "en": "Take care of yourself.",
         "content": {
           "zh": "你可能很爱护自己的玩具、书和自行车，\n但最重要的是要爱护自己的身体。\n你可以做很多事情来保持健康。\n你可以锻炼身体，吃适量的健康食物，\n保证充足睡眠。\n你越爱护自己的身体，可能就会越幸福。",
-          "zh-TW": "你可能很爱护自己的玩具、书和自行车，\n但最重要的是要爱护自己的身体。\n你可以做很多事情来保持健康。\n你可以锻炼身体，吃适量的健康食物，\n保证充足睡眠。\n你越爱护自己的身体，可能就会越幸福。",
+          "zh-TW": "你可能很愛護自己的玩具、書和自行車，\n但最重要的是要愛護自己的身體。\n你可以做很多事情來保持健康。\n你可以鍛鍊身體，吃適量的健康食物，\n保證充足睡眠。\n你越愛護自己的身體，可能就會越幸福。",
           "en": "You may take great care of your toys, books, and bicycles,\nbut the most important thing is to take care of your body.\nYou can do many things to stay healthy.\nYou can exercise, eat适量 healthy food,\nand get enough sleep.\nThe more you take care of your body, the happier you may become."
         }
       },
