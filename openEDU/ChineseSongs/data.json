@@ -166,7 +166,7 @@
         },
         {
           "name": "不必在乎我是谁",
-          "en": "",
+          "en": "Don't care who I am",
           "artist": "林忆莲",
           "audio": "/audio/不必在乎我是谁.mp3",
           "lyric": "/lyric/不必在乎我是谁.lrc"
@@ -177,6 +177,34 @@
           "artist": "孙燕姿",
           "audio": "/audio/我怀念的.m4a",
           "lyric": "/lyric/我怀念的.lrc"
+        },
+        {
+          "name": "红豆",
+          "en": "Read Bean",
+          "artist": "王菲",
+          "audio": "/audio/红豆.mp3",
+          "lyric": "/lyric/红豆.lrc"
+        },
+        {
+          "name": "只对你有感觉",
+          "en": "I’m only into you.",
+          "artist": "飞轮海&田馥甄",
+          "audio": "/audio/只对你有感觉.mp3",
+          "lyric": "/lyric/只对你有感觉.lrc"
+        },
+        {
+          "name": "还是要幸福",
+          "en": "Be happy, no matter what",
+          "artist": "田馥甄",
+          "audio": "/audio/还是要幸福.mp3",
+          "lyric": "/lyric/还是要幸福.lrc"
+        },
+        {
+          "name": "刻在我心底的名字 (Live)",
+          "en": "The name engraved in my heart",
+          "artist": "蔡依林&田馥甄",
+          "audio": "/audio/刻在我心底的名字 (Live).mp3",
+          "lyric": "/lyric/刻在我心底的名字 (Live).lrc"
         }
       ]
     }
