@@ -1701,5 +1701,365 @@
         "generated_at": "2027-01-01T09:14:30.999Z"
       }
     }
+  },
+  "slugs": {
+    "face-to-face_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T04:59:07.361Z"
+    },
+    "face-to-face_content_zh.mp3": {
+      "ok": false,
+      "error": "Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated."
+    },
+    "on-your-sides_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T04:59:21.636Z"
+    },
+    "on-your-sides_content_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T04:59:26.327Z"
+    },
+    "lets-talk-about-teeth_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T04:59:32.494Z"
+    },
+    "lets-talk-about-teeth_content_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T04:59:41.251Z"
+    },
+    "talk-about-hair_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T04:59:44.305Z"
+    },
+    "talk-about-hair_content_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T04:59:51.545Z"
+    },
+    "wrap-your-skin_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T04:59:52.911Z"
+    },
+    "wrap-your-skin_content_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T04:59:59.079Z"
+    },
+    "why-does-the-skin-has-different-colors_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:00:05.349Z"
+    },
+    "why-does-the-skin-has-different-colors_content_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:00:14.407Z"
+    },
+    "the-functions-of-hands-and-feet_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:00:19.544Z"
+    },
+    "the-functions-of-hands-and-feet_content_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:00:29.924Z"
+    },
+    "why-will-you-have-nails-and-toenails_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:00:31.892Z"
+    },
+    "why-will-you-have-nails-and-toenails_content_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:00:42.110Z"
+    },
+    "your-exclusive-mark_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:00:43.702Z"
+    },
+    "your-exclusive-mark_content_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:00:51.866Z"
+    },
+    "blind-men-touching-an-elephant_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:00:53.421Z"
+    },
+    "blind-men-touching-an-elephant_content_zh.mp3": {
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:10.842Z"
+    },
+    "face-to-face_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:12.463Z"
+    },
+    "face-to-face_content_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:16.022Z"
+    },
+    "on-your-sides_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:17.255Z"
+    },
+    "on-your-sides_content_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:20.930Z"
+    },
+    "lets-talk-about-teeth_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:22.012Z"
+    },
+    "lets-talk-about-teeth_content_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:25.881Z"
+    },
+    "talk-about-hair_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:27.061Z"
+    },
+    "talk-about-hair_content_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:29.602Z"
+    },
+    "wrap-your-skin_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:30.731Z"
+    },
+    "wrap-your-skin_content_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:36.988Z"
+    },
+    "why-does-the-skin-has-different-colors_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:38.347Z"
+    },
+    "why-does-the-skin-has-different-colors_content_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:49.956Z"
+    },
+    "the-functions-of-hands-and-feet_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:51.684Z"
+    },
+    "the-functions-of-hands-and-feet_content_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:55.944Z"
+    },
+    "why-will-you-have-nails-and-toenails_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:01:58.124Z"
+    },
+    "why-will-you-have-nails-and-toenails_content_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:02:03.484Z"
+    },
+    "your-exclusive-mark_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:02:04.749Z"
+    },
+    "your-exclusive-mark_content_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:02:11.622Z"
+    },
+    "blind-men-touching-an-elephant_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:02:12.835Z"
+    },
+    "blind-men-touching-an-elephant_content_en.mp3": {
+      "ok": true,
+      "voice": "en-US-JennyNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:02:21.432Z"
+    },
+    "face-to-face_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:02:24.110Z"
+    },
+    "face-to-face_content_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:02:41.783Z"
+    },
+    "on-your-sides_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:02:43.830Z"
+    },
+    "on-your-sides_content_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:02:59.707Z"
+    },
+    "lets-talk-about-teeth_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:03:01.678Z"
+    },
+    "lets-talk-about-teeth_content_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:03:11.449Z"
+    },
+    "talk-about-hair_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:03:13.030Z"
+    },
+    "talk-about-hair_content_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:03:22.017Z"
+    },
+    "wrap-your-skin_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:03:23.589Z"
+    },
+    "wrap-your-skin_content_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:03:47.568Z"
+    },
+    "why-does-the-skin-has-different-colors_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:03:49.528Z"
+    },
+    "why-does-the-skin-has-different-colors_content_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:04:11.254Z"
+    },
+    "the-functions-of-hands-and-feet_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:04:13.041Z"
+    },
+    "the-functions-of-hands-and-feet_content_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:04:34.033Z"
+    },
+    "why-will-you-have-nails-and-toenails_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:04:39.021Z"
+    },
+    "why-will-you-have-nails-and-toenails_content_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:05:10.489Z"
+    },
+    "your-exclusive-mark_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:05:12.311Z"
+    },
+    "your-exclusive-mark_content_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:05:24.036Z"
+    },
+    "blind-men-touching-an-elephant_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:05:26.878Z"
+    },
+    "blind-men-touching-an-elephant_content_yue.mp3": {
+      "ok": true,
+      "voice": "zh-HK-HiuMaanNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:06:13.036Z"
+    }
   }
 }
