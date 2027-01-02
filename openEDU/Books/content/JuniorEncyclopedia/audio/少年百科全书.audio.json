@@ -1710,8 +1710,10 @@
       "generated_at": "2027-01-02T04:59:07.361Z"
     },
     "face-to-face_content_zh.mp3": {
-      "ok": false,
-      "error": "Stream closed before the synthesis completed (no turn.end received). The audio is likely truncated."
+      "ok": true,
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "rate": "-8%",
+      "generated_at": "2027-01-02T05:34:45.815Z"
     },
     "on-your-sides_zh.mp3": {
       "ok": true,
